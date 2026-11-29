@@ -18,14 +18,15 @@ Site de travail : https://politiques-educatives.github.io/ (non indexé). Source
 | `_data/sections.yml` | Les sections de chaque thème, dans l'ordre de lecture (En bref, Le chiffre clé, Ce que nous proposons, Pour aller plus loin) ; depuis le 23/11/2026, « Ce que font les autres pays » est la dernière section de chaque thème : la carte internationale limitée aux onglets du thème (clé `ailleurs` du thème) et les études étrangères, et tout ce qui est rattaché à chacune. À éditer à la main ; vérifier avec `python3 scripts/check_sections.py`. Ce qui n'est rattaché nulle part s'affiche dans « Tout le reste du thème » |
 | `_data/sources.yml` | Base de preuves : une fiche par source, résumé détaillé, chiffre à citer, statut de vérification |
 | `scripts/build_recherche.py` | Publie les dossiers de recherche sous `/recherche/` (noms et sections de travail retirés) et l'index de recherche |
-| `scripts/build_note_ia.py` | Reprend le texte de la note IA et jeunes dans `_data/note_ia.yml` (le PDF n'est pas publié) |
+| `scripts/build_note_ia.py` | Reprend le texte de la note « L'IA et les jeunes » dans `_data/note_ia.yml`, depuis l'export Markdown du Google Doc (`../notes/ia-jeunes-emploi/*-gdoc.md`, le plus récent par défaut) ; les phrases inachevées du brouillon sont laissées de côté |
+| `scripts/build_preuves_ia.py` | Registre des sources de la note, une phrase chacune (`../notes/ia-jeunes-emploi/2026-11-28-registre-sources-une-phrase.md`) → `_data/preuves_ia.json`, bloc « Toutes les preuves de la note » filtrable par thème ; sans les positions des candidats ni les notes privées |
 | `assets/modele/` | Modèle de note (.md et .docx, construit par `scripts/build_note.py`) |
 | `scripts/sync_boussole.sh` | Copie la Boussole (`../site/boussole-pipeline/`, index.html et tous les .js) dans `boussole/` |
 | `.github/workflows/charts.yml` | Actualise les graphiques InserSup le 3 de chaque mois |
 | `routines/routine-hebdomadaire.md` | Consigne de la veille hebdomadaire (pull request le lundi) |
 | `.github/ISSUE_TEMPLATE/feedback.yml` | Formulaire « Signaler une correction » relié à chaque fiche |
 
-Construire localement : `sh scripts/sync_boussole.sh && python3 scripts/build_politiques.py && python3 scripts/build_voie_pro.py && python3 scripts/charts.py && python3 scripts/build_cartes.py && python3 scripts/build_recherche.py && python3 scripts/build_note_ia.py` puis `jekyll build` (ou GitHub Pages).
+Construire localement : `sh scripts/sync_boussole.sh && python3 scripts/build_politiques.py && python3 scripts/build_voie_pro.py && python3 scripts/charts.py && python3 scripts/build_cartes.py && python3 scripts/build_recherche.py && python3 scripts/build_note_ia.py && python3 scripts/build_preuves_ia.py` puis `jekyll build` (ou GitHub Pages).
 Les scripts adaptés au candidat (note comms) ne sont pas publiés ici, par choix.
 
 ## Générateur de notes (« Rédiger une note », page d'accueil)

@@ -96,10 +96,10 @@
   var fileUrl = function (u) { return /^https?:/.test(u) ? u : BASE + (u.charAt(0) === "/" ? u : "/" + u); };
   function noteHTML(n, gen) {
     if (gen && n.dossier) { n.pdf = n.pdf || n.dossier + "/note.pdf"; n.docx = n.docx || n.dossier + "/note.docx"; }
-    var href = gen ? (n.pdf ? fileUrl(n.pdf) : "") : BASE + "/assets/notes/" + n.fichier;
+    var href = gen ? (n.pdf ? fileUrl(n.pdf) : "") : n.lien ? n.lien : BASE + "/assets/notes/" + n.fichier;
     return item("li", "", [n.titre, n.resume].join(" "),
       (href ? '<a href="' + esc(href) + '">' + esc(n.titre) + "</a>" : esc(n.titre)) +  ' <span class="meta">' + esc(frDate(n.date)) + (n.pages ? " · " + esc(n.pages) + " p." : "") +
-      (gen && n.docx ? ' · <a href="' + esc(fileUrl(n.docx)) + '">Word</a>' : "") + (gen ? " · brouillon généré, non relu" : " · PDF") + (n.gdoc ? ' · <a href="' + esc(n.gdoc) + '" target="_blank" rel="noopener">Google Doc</a>' : "") + "</span>" +
+      (gen && n.docx ? ' · <a href="' + esc(fileUrl(n.docx)) + '">Word</a>' : "") + (gen ? " · brouillon généré, non relu" : n.lien ? " · Google Doc, version de travail" : " · PDF") + (n.gdoc ? ' · <a href="' + esc(n.gdoc) + '" target="_blank" rel="noopener">Google Doc</a>' : "") + "</span>" +
       (n.resume ? '<div class="sub">' + md(n.resume) + "</div>" : ""));
   }
   function polNoteHTML(n) {   // a one-page note on a foreign policy, listed with the theme's notes
@@ -125,14 +125,38 @@
   var ul = function (list, cls) { return '<ul class="' + (cls || "ev") + '">' + list.map(function (x) { return item("li", "", x, md(x)); }).join("") + "</ul>"; };
 
 
-  function noteIA() {
-    var NI = W.NOTE_IA; if (!NI) return "";
+  function noteIA() {   // the note « L'IA et les jeunes », from the Google Doc export (scripts/build_note_ia.py)
+    var NI = W.NOTE_IA; if (!NI || !NI.propositions) return "";
     var r = function (c) { return row('<span class="pt">' + md(c.titre) + "</span>", "<p>" + md(c.texte) + "</p>", c.titre + " " + c.texte); };
-    return sec("La note IA et jeunes : les recommandations", item("p", "lead", NI.intro, md(NI.intro)) + NI.conditions.map(r).join(""),
-        "Texte de la note « " + esc(NI.titre) + " » (GT Éducation, novembre 2026), repris sans changement.", "s-note-ia") +
-      sec("Éléments de langage", '<ol class="msgs">' + NI.messages.map(function (m) { return item("li", "", m, md(m)); }).join("") + "</ol>" +
-        item("p", "argu", NI.argumentaire, "<strong>Argumentaire.</strong> " + md(NI.argumentaire))) +
-      sec("Le constat de la note IA et jeunes", item("p", "", NI.pourquoi, "<strong>Pourquoi maintenant.</strong> " + md(NI.pourquoi)) + NI.constat.map(r).join(""));
+    var links = '<p class="note-src">Version ' + esc(NI.version) + " du " + esc(frDate(NI.date)) + ", version de travail, texte repris sans changement. " +
+      '<a href="' + esc(NI.gdoc) + '" target="_blank" rel="noopener">Lire et commenter la note (Google Doc)</a>' +
+      (NI.edl_outil ? ' · <a href="' + esc(NI.edl_outil) + '" target="_blank" rel="noopener">Composer le discours d\'une minute</a>' : "") + "</p>";
+    return sec("La note « " + esc(NI.titre) + " »", links +
+        '<h3>Le message en une minute</h3><div class="minute">' + NI.minute.map(function (p) { return item("p", "", p, md(p)); }).join("") + "</div>" +
+        "<h3>Nos propositions</h3>" + NI.propositions.map(r).join("") +
+        (NI.programme && NI.programme.lignes.length ? "<h3>Comment elles s'inscrivent dans le programme</h3>" + table(NI.programme, null, "programme livret") : "") +
+        (NI.conclusion ? item("p", "lead", NI.conclusion, "<strong>" + md(NI.conclusion) + "</strong>") : ""), "", "s-note-ia") +
+      sec("Le constat de la note", NI.constat.map(r).join("") + (NI.figure ? '<p class="note-src">' + md(NI.figure) + "</p>" : "") +
+        NI.remedier.map(function (p) { return item("p", "", p, md(p)); }).join(""), "Le constat, puis « Comment y remédier » : ce que nous apprennent les révolutions techniques passées.");
+  }
+  // « Toutes les preuves de la note, en une phrase » : the source register of the note (scripts/build_preuves_ia.py)
+  function blocPreuvesIA() {
+    var P = W.PREUVES_IA; if (!P || !P.preuves) return "";
+    var chips = '<p class="pv-f" role="group" aria-label="Filtrer par thème"><button type="button" class="pv-b on" data-pv="">Tous les thèmes (' + P.preuves.length + ")</button>" +
+      P.themes.map(function (t) { var n = P.preuves.filter(function (p) { return p.theme === t; }).length;
+        return '<button type="button" class="pv-b" data-pv="' + esc(t) + '">' + esc(t.replace(/^[A-Z]\.\s*/, "")) + " (" + n + ")</button>"; }).join("") +
+      ' <label class="pv-v"><input type="checkbox" data-pv-ver> vérifiées seulement</label></p>';
+    var rows = P.preuves.map(function (p) {
+      var dos = (p.dossiers || []).map(function (d) { return '<a href="' + esc(BASE + "/recherche/" + d + ".html") + '">' + esc((dosBySlug[d] || {}).titre || d) + "</a>"; }).join(" · ");
+      return item("li", "pv", [p.theme, p.source, p.phrase, p.type, p.statut].join(" "),
+        '<span class="badge v-' + slug(p.statut) + '" title="' + esc(p.detail_statut) + '">' + esc(p.statut) + "</span> " + md(p.phrase) +
+        '<span class="sub"> ' + esc(p.source) + (p.type ? " · " + esc(p.type) : "") + (dos ? " · dossier : " + dos : "") + "</span>",
+        ' data-pvt="' + esc(p.theme) + '" data-pvs="' + esc(p.statut) + '"');
+    }).join("");
+    var trous = (P.trous || []).map(function (t) { return item("li", "", t.affirmation + " " + t.verdict, "<strong>« " + esc(t.affirmation) + " »</strong> : " + md(t.verdict)); }).join("");
+    return sec("Toutes les preuves de la note, en une phrase", chips + '<ul class="ev pv-l">' + rows + "</ul>" +
+      (trous ? '<h3>Ce que les preuves ne disent pas (à ne pas affirmer)</h3><ul class="ev">' + trous + "</ul>" : ""),
+      "Une phrase par source, avec son chiffre clé et son repère, et le niveau de vérification (survoler l'étiquette pour le détail). « À vérifier » : source primaire non ouverte, ne pas citer sans relire. La recherche en haut de page filtre aussi cette liste.", "s-preuves-ia");
   }
   function blocMilburn() {
     var M = W.MILBURN || [];
@@ -198,7 +222,7 @@
       '<div class="tiles">' + t.join("") + "</div>" +
       '<p class="note-src">Chiffres lus dans les séries publiques le ' + esc(S.lu_le ? S.lu_le.split("-").reverse().join("/") : "") + ", actualisés chaque jour. Le chômage couvre tout le marché du travail et n\'isole pas l\'effet de l\'IA ; les offres en IA mesurent la demande de spécialistes, pas l\'effet de l\'IA sur les autres emplois.</p>", "", "s-suivi");
   }
-  var BLOCS = { masters: blocMasters, comms: blocComms, note_ia: noteIA, suivi: blocSuivi };
+  var BLOCS = { masters: blocMasters, comms: blocComms, note_ia: noteIA, preuves_ia: blocPreuvesIA, suivi: blocSuivi };
 
 
   // ---------------- « Voie pro et technologies de pointe »: blocks of _data/voie_pro.yml, placed by sections.yml (voiepro / voiepro_plus)
@@ -251,7 +275,7 @@
     if (!x) return "";
     if (x.source) return srcById[x.source] ? srcById[x.source].cle : "";
     if (x.vp) return VP ? getPath(VP, x.vp) || "" : "";
-    if (x.note_ia) { var c = getPath(W.NOTE_IA, x.note_ia); return c ? "**" + c.titre + ".** " + c.texte.charAt(0).toUpperCase() + c.texte.slice(1) : ""; }
+    if (x.note_ia) { var c = getPath(W.NOTE_IA, x.note_ia); return c ? "**" + c.titre + (/[.?!]$/.test(c.titre) ? "" : ".") + "** " + c.texte.charAt(0).toUpperCase() + c.texte.slice(1) : ""; }
     if (x.graphique) return gById[x.graphique] ? gById[x.graphique].note : "";
     return "";
   }
@@ -331,7 +355,8 @@
         (aj.length ? "<h4>Ce que nos travaux ajoutent au livret</h4>" + '<ul class="ajouts">' + aj.map(function (a) { return item("li", "", a.texte, md(a.texte)); }).join("") + "</ul>" : ""), "qprop");
     if ((q.edl || []).length) h += blk("Éléments de langage", '<ul class="edl">' + q.edl.map(function (e) {
       return item("li", "", e.amorce + " " + e.texte, '<b>' + esc(e.amorce) + '.</b> « ' + esc(e.texte) + ' »' + '<span class="note-src"> ' + esc(e.source) + "</span>"); }).join("") +
-      '</ul><p class="note-src">À dire tels quels, sans chiffres. Les chiffres qui les appuient sont dans la section.</p>', "qedl");
+      '</ul><p class="note-src">À dire tels quels, sans chiffres. Les chiffres qui les appuient sont dans la section.</p>' +
+      (q.edl_outil ? '<p class="edl-tool"><a href="' + esc(q.edl_outil.url) + '" target="_blank" rel="noopener">' + esc(q.edl_outil.texte) + "</a>" + (q.edl_outil.detail ? " : " + esc(q.edl_outil.detail) : "") + "</p>" : ""), "qedl");
     h += plusHTML(q, "Pour aller plus loin");
     return h + "</section>";
   }
@@ -587,6 +612,17 @@
     var c = e.target.closest && e.target.closest("a.tocard, a.perma");
     if (c) { e.preventDefault(); openCard(c.getAttribute("data-card")); }
   });
+  // « Toutes les preuves » : filter by theme and verification status
+  function pvApply(box) {
+    var on = box.querySelector(".pv-b.on"), t = on ? on.getAttribute("data-pv") : "";
+    var ver = box.querySelector("[data-pv-ver]"); ver = ver && ver.checked;
+    $$("li.pv", box).forEach(function (li) { li.classList.toggle("pv-off", !!((t && li.getAttribute("data-pvt") !== t) || (ver && li.getAttribute("data-pvs") !== "vérifié"))); });
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".pv-b"); if (!b) return;
+    var box = b.closest("[data-sec]"); $$(".pv-b", box).forEach(function (x) { x.classList.toggle("on", x === b); }); pvApply(box);
+  });
+  document.addEventListener("change", function (e) { if (e.target.matches && e.target.matches("[data-pv-ver]")) pvApply(e.target.closest("[data-sec]")); });
   // charts inside a folded block are drawn when it opens
   document.addEventListener("toggle", function (e) { if (e.target.open) drawCharts(e.target); }, true);
 

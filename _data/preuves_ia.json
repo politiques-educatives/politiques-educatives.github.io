@@ -1,0 +1,1355 @@
+{
+ "source": "2026-11-28-registre-sources-une-phrase.md",
+ "themes": [
+  "A. Constat embauche des jeunes et IA",
+  "B. Ce que l'IA change dans les tâches et les métiers",
+  "C. Les jeunes et l'IA",
+  "D. Égalité des chances, orientation",
+  "E. Université, lycée-licence, filières techniques, voie pro",
+  "F. Signaux d'embauche, congestion, PME",
+  "G. Contre le chômage des jeunes",
+  "H. Croissance, conjoncture, fiscalité"
+ ],
+ "preuves": [
+  {
+   "n": 1,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Stanford Digital Economy Lab avec ADP, AI Economic Indicators, novembre 2026 (données à octobre 2026, États-Unis)",
+   "phrase": "Chez les 22-25 ans dans les métiers les plus exposés à l'IA, l'emploi est de -4,2 % sur un an en octobre 2026, et sous son niveau de l'année précédente chaque mois depuis octobre 2023 ; tous les 22-34 ans -2,2 %, les 35 ans et plus +0,4 % (le texte du brief dit aussi « près de 4 % » pour les deux groupes les plus exposés : citer le chiffre exact utilisé)",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "lu à la source, non marqué UNVERIFIED ; le brief dit lui-même que le motif ne prouve pas que l'IA cause la baisse ; tweet d'Aguirre du 19/11 UNVERIFIED",
+   "dossiers": [
+    "23-veille-ia-jeunes"
+   ]
+  },
+  {
+   "n": 2,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Frank et al. 2026 ; Iscenko et Curto Millet 2026, cités dans le dossier 23",
+   "phrase": "Autres travaux : l'écart entre jeunes et aînés commence avant ChatGPT et se réduit après contrôle du télétravail (pas de chiffre donné dans le dossier)",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (cités par renvoi, non ouverts)",
+   "dossiers": [
+    "23-veille-ia-jeunes"
+   ]
+  },
+  {
+   "n": 3,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Domnisoru et Heikkinen (2026), IZA DP 19056, Finlande",
+   "phrase": "Chez les jeunes diplômés de master de moins de 30 ans en informatique, le chômage passe de 2,7 % à 5,6 % ; +1 écart-type d'exposition = -1 point de taux d'emploi des jeunes diplômés en 2026",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "lu à la source, non marqué UNVERIFIED ; les auteurs disent « not causal »",
+   "dossiers": [
+    "23-veille-ia-jeunes"
+   ]
+  },
+  {
+   "n": 4,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Resolution Foundation (Clegg et al.), Lost in transition, avril 2026, Royaume-Uni",
+   "phrase": "Le taux de jeunes de 18-24 ans sans emploi ni formation (NEET) passe de 13 % (2019) à 15 % (2025), près de 900 000 ; sur la hausse, un peu plus de la moitié vient du marché du travail général (+2,8 points constatés contre +1,6 attendus)",
+   "type": "rapport public",
+   "statut": "à vérifier",
+   "detail_statut": "lu à la source, non marqué UNVERIFIED ; limites : enquête LFS, comparaisons non causales",
+   "dossiers": [
+    "23-veille-ia-jeunes"
+   ]
+  },
+  {
+   "n": 5,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Resolution Foundation (Diniz et Murphy), False starts, octobre 2025, Royaume-Uni",
+   "phrase": "940 000 NEET de 16-24 ans en 2024-25, +195 000 depuis 2022-23 ; taux des 22-24 ans : environ 10 % pour les diplômés du supérieur contre 30 % pour le niveau GCSE ou moins",
+   "type": "rapport public",
+   "statut": "à vérifier",
+   "detail_statut": "lu à la source, non marqué UNVERIFIED",
+   "dossiers": [
+    "23-veille-ia-jeunes"
+   ]
+  },
+  {
+   "n": 6,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Insee, Informations rapides n° 270, 10 novembre 2026, France",
+   "phrase": "Part des 15-29 ans ni en emploi ni en formation : 13,3 % au T3 2026, +0,4 point sur un an ; chômage des 15-24 ans : 21,0 %",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (source primaire Insee)",
+   "dossiers": [
+    "12-milburn-review"
+   ]
+  },
+  {
+   "n": 7,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Observatoire France Travail, première étude, 17 novembre 2026 (module IA de l'enquête BMO 2026)",
+   "phrase": "Sur plus de 16 000 employeurs : 38 % utilisent ou testent l'IA, 6 % pensent qu'elle pourrait concurrencer des personnes dans leur métier principal d'ici 5 ans, 22 % ont formé leurs salariés ; rien sur les jeunes ni sur les postes de débutants",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (source primaire France Travail)",
+   "dossiers": [
+    "12-milburn-review"
+   ]
+  },
+  {
+   "n": 8,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Hosseini et Lichtinger (2026), Generative AI and Occupational Entry Barriers, SSRN 6059674 (mesure du site : avg_auto_hl_bi)",
+   "phrase": "Mesure : part des tâches d'un métier qu'une IA sait faire à plus de 80 % ; le dossier 23 cite aussi leur lecture du changement favorable aux postes seniors (non chiffré dans ces fichiers)",
+   "type": "causal",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier dans ces fichiers (mesure citée, résultats non extraits)",
+   "dossiers": [
+    "23-veille-ia-jeunes"
+   ]
+  },
+  {
+   "n": 9,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Friebel, Huang, Li, Shukla et Zhang (10/04/2026), Pyramids, Diamonds, and Oscillations",
+   "phrase": "Théorie sur la forme des organisations quand l'IA remplace des débutants ; résumé et introduction lus, aucun chiffre relevé",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (théorie, pas de chiffre)",
+   "dossiers": []
+  },
+  {
+   "n": 10,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Brynjolfsson, Chandar et Chen, 2026, « Canaries in the Coal Mine? » (Stanford, paie ADP à juin 2026)",
+   "phrase": "Emploi des 22-25 ans dans les métiers exposés 19 % sous la trajectoire qu'il aurait suivie comme les métiers peu exposés (15 % en juillet 2025) ; en niveau −11 % contre +10 % (nov. 2022 à juin 2026) ; rien de tel pour les expérimentés ; canal : moins d'embauches, pas plus de départs",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (source primaire, p. 1-2, tableau 3 ; réserves des auteurs : descriptif, effets atténués en contrôlant l'éducation)",
+   "dossiers": [
+    "18-ia-embauches-exposition",
+    "19-indice-risque-filieres-techniques"
+   ]
+  },
+  {
+   "n": 11,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Palladino, Bergeaud, Bertheau, Bunel et Degos, 2026, Banque de France, Bloc-notes Éco n° 463 (8 oct. 2026)",
+   "phrase": "Embauches en CDI des 21-29 ans dans le quintile de métiers le plus exposé : environ −28 % entre nov. 2022 et mars 2026, contre −8 % dans le quintile le moins exposé ; fins de contrat −23 % contre −6 %, donc pas de licenciements ; causalité non établie (taux d'intérêt, correction de la tech, télétravail)",
+   "type": "rapport public",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (repris du ledger volume 1, non relu dans ce dossier)",
+   "dossiers": [
+    "18-ia-embauches-exposition"
+   ]
+  },
+  {
+   "n": 12,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Genre et Parpais, 2026, Banque de France, Bulletin 266/1 (sept.-oct. 2026)",
+   "phrase": "Plus des deux tiers des entreprises de 20 salariés et plus utilisent l'IA générative début 2026 ; seules 2 % (solde net) des utilisatrices lui imputent une baisse d'effectifs (3 % pour l'IA non générative) ; à trois ans elles anticipent un effet modérément négatif",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (lu dans le PDF local ; URL publique à confirmer)",
+   "dossiers": [
+    "18-ia-embauches-exposition"
+   ]
+  },
+  {
+   "n": 13,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Lichtinger et Hosseini, 2025-2026, « Generative AI as Seniority-Biased Technological Change »",
+   "phrase": "Après adoption de l'IA générative, l'emploi junior chute dans les adoptants (environ −9 % en 6 trimestres, version de 2025), par moins d'embauches ; l'emploi senior est inchangé (62 M de CV, 285 000 entreprises américaines, 2015-2025)",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "UNVERIFIED (résumé seulement ; chiffre à revérifier, la version de mai 2026 ne donne pas de chiffre dans les extraits vus)",
+   "dossiers": [
+    "18-ia-embauches-exposition"
+   ]
+  },
+  {
+   "n": 14,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Massenkoff et McCrory, 2026, Anthropic, « Labor market impacts of AI » (5 mars 2026)",
+   "phrase": "Pas de hausse du chômage des plus exposés depuis fin 2022 ; entrées des 22-25 ans dans les métiers les plus exposés environ −14 % par rapport à 2022, « à peine » significatif",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (page primaire lue à travers un résumé automatique, à relire avant citation)",
+   "dossiers": [
+    "19-indice-risque-filieres-techniques"
+   ]
+  },
+  {
+   "n": 15,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Tracker LIFT (HEC), suivi trimestriel des embauches de débutants",
+   "phrase": "Outil proposé pour suivre les embauches de débutants par métier, à faire reprendre par la Dares ; aucun chiffre dans le fichier",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier",
+   "dossiers": []
+  },
+  {
+   "n": 16,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "CAE, Focus n° 142 (Bunel, Lapeyre et Lopes), sept. 2026",
+   "phrase": "La plupart des études montrent que la hausse de la demande de travail liée à la productivité l'emporte sur les tâches remplacées ; aucune étude n'a encore mesuré les pertes des concurrents ; gains de temps de +25 % à +56 % selon la tâche",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (p. 4)",
+   "dossiers": [
+    "18-ia-embauches-exposition"
+   ]
+  },
+  {
+   "n": 17,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Adzuna, rapport du 30 sept. 2026, offres pour diplômés au Royaume-Uni",
+   "phrase": "7 826 offres pour diplômés, -43,1 % sur un an (de 13 754) ; offres totales -11,9 %.",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 18,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "ISE, enquête 2026 (via Wonkhe), recrutement de diplômés",
+   "phrase": "Embauches de diplômés des grands employeurs +4 % en 2025-26 après -8 % en 2024-25 (+0,8 % hors quelques très grands) ; candidatures +27 % ; les annonces baissent car les entreprises reçoivent trop de candidatures.",
+   "type": "descriptif",
+   "statut": "secondaire",
+   "detail_statut": "secondaire",
+   "dossiers": []
+  },
+  {
+   "n": 19,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Banque de France, Bloc-notes Éco n° 463, 2026, p. 4-5, réserve de causalité",
+   "phrase": "La causalité IA n'est pas établie : resserrement monétaire, correction de la tech et télétravail touchent les mêmes métiers",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "page citée (base v6)",
+   "dossiers": []
+  },
+  {
+   "n": 20,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Bergeaud, Bertheau et al., 2026, emploi des jeunes et IA en France (via une revue de littérature)",
+   "phrase": "Embauches en CDI des 21-29 ans -28,3 % dans le cinquième des métiers les plus exposés, contre -7,5 % dans le cinquième le moins exposé ; environ 600 entreprises utilisatrices intensives d'IA réduisent de 17 à 25 % leurs CDI de 21-29 ans par rapport à leur secteur.",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier ([S], papier non relu, lu via la revue vivante)",
+   "dossiers": [
+    "30-seniors-juniors"
+   ]
+  },
+  {
+   "n": 21,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "NY Fed, « The Labor Market for Recent College Graduates » (données ACS 2024, mises à jour février 2026)",
+   "phrase": "Chômage des diplômés de 22 à 27 ans en informatique : 7,0 %, parmi 73 filières ; rang 4e ou 5e selon les reprises ; chômage d'ensemble des jeunes diplômés environ 5,6 à 5,7 % (2026, trimestriel).",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "UNVERIFIED (tableau non lu directement ; chiffres via VnExpress et Fortune)",
+   "dossiers": []
+  },
+  {
+   "n": 22,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Cour des comptes, janvier 2025 (p. 14-15)",
+   "phrase": "Taux d'emploi des 15-24 ans : 35,2 % en 2023, +6 points depuis 2017, dont environ la moitié due à l'alternance ; 61,4 % des nouveaux contrats d'aide à l'apprentissage de 2023 sont dans le supérieur.",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié ([P] d'après research/25)",
+   "dossiers": [
+    "30-seniors-juniors"
+   ]
+  },
+  {
+   "n": 23,
+   "theme": "A. Constat embauche des jeunes et IA",
+   "source": "Ghisletta 2026, « The Tasks They Are a-Changin' » (Cornell ILR Labor Hub, DP 29, Suisse)",
+   "phrase": "Offres de premier niveau -23,3 % contre -14,6 % pour les autres (entre métiers), par écart-type d'exposition à l'IA, après GPT-3.5 (nov. 2022), offres 2021T3-2026T3 ; pas encore de baisse visible de l'emploi total",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (lu en entier ; offres d'emploi, pas emploi ; Suisse, pas France)",
+   "dossiers": []
+  },
+  {
+   "n": 24,
+   "theme": "B. Ce que l'IA change dans les tâches et les métiers",
+   "source": "Eloundou et al., 2024, Science",
+   "phrase": "80 % des actifs américains ont au moins 10 % de tâches exposées, 19 % au moins la moitié ; exposé = tâche faisable deux fois plus vite",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (repris de research/06, non relu)",
+   "dossiers": [
+    "18-ia-embauches-exposition"
+   ]
+  },
+  {
+   "n": 25,
+   "theme": "B. Ce que l'IA change dans les tâches et les métiers",
+   "source": "Manning et Aguirre (2026), NBER WP 34705, How Adaptable are American Workers to AI-Induced Job Displacement?",
+   "phrase": "6,1 millions de travailleurs (4,2 % des actifs américains) sont très exposés et dans le quart le moins capable de s'adapter, surtout employés administratifs (secrétaires : exposition 59, capacité 14)",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "lu à la source, non marqué UNVERIFIED",
+   "dossiers": [
+    "23-veille-ia-jeunes"
+   ]
+  },
+  {
+   "n": 26,
+   "theme": "B. Ce que l'IA change dans les tâches et les métiers",
+   "source": "Hyman, Lahey, Ni et Pilossoph, NBER WP 34174 (révisé août 2026), How Retrainable are AI-Exposed Workers?",
+   "phrase": "Rendement trimestriel d'une formation pour les travailleurs venant de métiers très exposés : environ 1 000 $ avant 2020, environ 3 000 $ en 2022-2024",
+   "type": "causal",
+   "statut": "à vérifier",
+   "detail_statut": "lu à travers un résumé du résumé ; PDF non ouvert ; indice AIR et mesure d'exposition UNVERIFIED",
+   "dossiers": [
+    "23-veille-ia-jeunes"
+   ]
+  },
+  {
+   "n": 29,
+   "theme": "B. Ce que l'IA change dans les tâches et les métiers",
+   "source": "Deming et Noray, 2020, QJE ; Deming, 2017, QJE",
+   "phrase": "Prime des diplômés de sciences appliquées 44 % à 24 ans contre 14 % à 35 ans ; compétences sociales jointes à l'analyse : +12 points d'emploi aux États-Unis 1980-2012",
+   "type": "causal",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (repris du memo Deming, non relu)",
+   "dossiers": [
+    "18-ia-embauches-exposition"
+   ]
+  },
+  {
+   "n": 30,
+   "theme": "B. Ce que l'IA change dans les tâches et les métiers",
+   "source": "Anthropic Economic Index, rapport de janvier 2026",
+   "phrase": "Sur Claude.ai, 52 % des conversations relèvent de l'augmentation et 45 % de l'automatisation en nov. 2025, contre 56 % et 41 % en janv. 2025 ; trois quarts des usages par API sont de l'automatisation",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (source primaire)",
+   "dossiers": [
+    "18-ia-embauches-exposition"
+   ]
+  },
+  {
+   "n": 31,
+   "theme": "C. Les jeunes et l'IA",
+   "source": "Brynjolfsson, Li et Raymond, 2025, NBER WP 31161 (QJE 140(2)), centre de support client",
+   "phrase": "5 179 agents, déploiement échelonné : productivité +14 % en moyenne et +34 % chez les novices ; deux mois d'ancienneté avec l'IA valent plus de six mois sans IA ; effet minime chez les plus expérimentés.",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié ([P], p. 2 et 4, version NBER) ; la version QJE donne 15 % en moyenne, vérifier le 34 % avant citation",
+   "dossiers": [
+    "30-seniors-juniors",
+    "28-ia-recherche-acces"
+   ]
+  },
+  {
+   "n": 32,
+   "theme": "C. Les jeunes et l'IA",
+   "source": "Dell'Acqua et al., 2025, NBER WP 33641, Procter & Gamble (776 professionnels)",
+   "phrase": "Qualité +0,37 écart-type pour un individu avec IA, +0,39 pour une équipe avec IA, +0,24 pour une équipe sans IA, par rapport à un individu sans IA ; temps réduit de 16,4 % (individus) et 12,7 % (équipes) ; un non-spécialiste avec IA égale une équipe avec spécialiste.",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié ([P], p. 14-15 et 20)",
+   "dossiers": [
+    "30-seniors-juniors"
+   ]
+  },
+  {
+   "n": 33,
+   "theme": "C. Les jeunes et l'IA",
+   "source": "Dell'Acqua et al., 2023, HBS WP 24-013, BCG (758 consultants)",
+   "phrase": "Dans la « frontière » de l'IA : +43 % pour les consultants sous la moyenne et +17 % au-dessus ; +12,2 % de tâches, 25,1 % plus vite, qualité supérieure de plus de 40 % ; hors frontière : 19 points de moins de bonnes réponses avec l'IA.",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié ([P], p. 4, version de travail)",
+   "dossiers": [
+    "30-seniors-juniors",
+    "28-ia-recherche-acces"
+   ]
+  },
+  {
+   "n": 34,
+   "theme": "C. Les jeunes et l'IA",
+   "source": "Bick, Blandin, Deming et al., NBER w34995 (via CAE Note 94)",
+   "phrase": "28 % des actifs français utilisent l'IA générative au travail contre 43 % aux États-Unis, sur 7 % contre 13 % des heures travaillées ; environ 55 % de l'écart vient de la structure des secteurs et de la taille des entreprises",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (CAE p. 6-7 ; NBER non relu)",
+   "dossiers": [
+    "18-ia-embauches-exposition"
+   ]
+  },
+  {
+   "n": 35,
+   "theme": "C. Les jeunes et l'IA",
+   "source": "Bastani et al., 2025, PNAS 122(26) (Turquie)",
+   "phrase": "Près de 1 000 lycéens : notes d'exercice +48 % (ChatGPT simple) et +127 % (tuteur), mais -17 % à l'examen sans IA pour le groupe ChatGPT simple ; le tuteur évite la perte sans créer de gain.",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié ([P], résumé ; repris de research/07)",
+   "dossiers": [
+    "30-apprendre-plus-vite",
+    "28-ia-recherche-acces"
+   ]
+  },
+  {
+   "n": 36,
+   "theme": "C. Les jeunes et l'IA",
+   "source": "Kosmyna et al., 2025, « Your Brain on ChatGPT », arXiv 2506.08872 (MIT Media Lab)",
+   "phrase": "54 adultes, trois groupes de 18 : en séance 1, environ 83 % (15 sur 18) du groupe ChatGPT n'ont pas pu citer une phrase de leur essai, contre environ 11 % dans les deux autres groupes ; prépublication non relue par les pairs.",
+   "type": "causal (laboratoire, petit échantillon)",
+   "statut": "à vérifier",
+   "detail_statut": "UNVERIFIED pour le chiffre exact et la page (PDF non lu) ; apprendre-plus-vite écrit au contraire qu'aucun des 18 du groupe ChatGPT ne cite correctement une phrase (contre 15 sur 18 et 16 sur 18 dans les autres groupes) : deux versions contradictoires, à trancher dans le PDF",
+   "dossiers": [
+    "30-apprendre-plus-vite"
+   ]
+  },
+  {
+   "n": 37,
+   "theme": "C. Les jeunes et l'IA",
+   "source": "METR, juillet 2025 (essai randomisé, 16 développeurs expérimentés, 246 tâches)",
+   "phrase": "Avec l'IA, les développeurs mettent 19 % de temps en plus alors qu'ils prévoyaient -24 % et croyaient avoir gagné 20 % ; le carrousel note qu'une mise à jour de METR de février 2026 juge ce résultat dépassé",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (page METR lue dans le dossier 39) ; résultat daté, jugé dépassé par METR en fév. 2026 selon le carrousel",
+   "dossiers": [
+    "39-signaux-embauche"
+   ]
+  },
+  {
+   "n": 38,
+   "theme": "C. Les jeunes et l'IA",
+   "source": "Tableau « équivalents français » de l'usage des chatbots par les adolescents (CNIL, Génération numérique, Ipsos 2025-2026)",
+   "phrase": "Aucun chiffre lu sur la santé mentale ni sur l'usage ; pas d'essai randomisé français de tuteur IA publié ; MIA Seconde (Éducation nationale, 2024-2025) sans évaluation d'impact connue.",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "UNVERIFIED",
+   "dossiers": []
+  },
+  {
+   "n": 39,
+   "theme": "C. Les jeunes et l'IA",
+   "source": "Bergeaud et Bunel, 2026 (LIFT), adoption de l'IA",
+   "phrase": "18 % des entreprises françaises de 10 salariés ou plus utilisaient l'IA en 2025 contre 26 % en Allemagne ; 69 % des travailleurs français ne reçoivent de leur employeur ni encouragement, ni outils, ni formation à l'IA, contre 44 % aux États-Unis",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "page citée (base v6/v7)",
+   "dossiers": []
+  },
+  {
+   "n": 40,
+   "theme": "C. Les jeunes et l'IA",
+   "source": "Youth Voice Census 2026 (via rapport Milburn p. 37), Royaume-Uni",
+   "phrase": "69 % des jeunes ont utilisé l'IA ; 55 % disent que le progrès technique les rend incertains ; 19 % pensent qu'il créera plus d'opportunités",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (rapport Milburn p. 37, recensement lui-même non ouvert)",
+   "dossiers": [
+    "12-milburn-review"
+   ]
+  },
+  {
+   "n": 41,
+   "theme": "C. Les jeunes et l'IA",
+   "source": "RAND, Stein, Cantor et al., JAMA Network Open (nov. 2025) puis JAMA Pediatrics (3 juin 2026)",
+   "phrase": "12-21 ans : 13,1 % ont utilisé une IA générative pour un conseil de santé mentale (févr.-mars 2025, 1 058 jeunes) ; 19,2 % en novembre 2025 (1 009 jeunes) ; 63 % n'en ont parlé à personne ; 92 % jugent les conseils utiles.",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "vérifié pour 2026 (communiqué RAND [P]) ; détail 2025 en [S] ; deux panels et deux formulations différentes, écart de 8 mois, pas « un an »",
+   "dossiers": []
+  },
+  {
+   "n": 42,
+   "theme": "D. Égalité des chances, orientation",
+   "source": "Cour des comptes, Rapport public annuel 2025 sur l'orientation (via Banque des Territoires)",
+   "phrase": "8 000 équivalents temps plein et environ 400 millions d'euros par an ; 40 % ressentent leur orientation comme subie ; 25 à 30 % n'obtiennent pas leur premier vœu ; à notes et vœux équivalents l'orientation amplifie le déterminisme social",
+   "type": "rapport public",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (résumé de presse, non le rapport)",
+   "dossiers": [
+    "05-orientation"
+   ]
+  },
+  {
+   "n": 43,
+   "theme": "D. Égalité des chances, orientation",
+   "source": "Goux, Gurgand et Maurin (2017), Economic Journal",
+   "phrase": "Essai randomisé en 3e (4 291 élèves, Versailles) : deux rencontres avec le chef d'établissement et les parents réduisent redoublement et décrochage de 25 à 40 % chez ceux au projet irréaliste ; décrochage environ -5 points sur 20 %",
+   "type": "causal",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (source secondaire, IDEAS et J-PAL)",
+   "dossiers": [
+    "05-orientation"
+   ]
+  },
+  {
+   "n": 44,
+   "theme": "D. Égalité des chances, orientation",
+   "source": "Resnjanskij, Ruhose, Wiederhold et Woessmann (2021), Rock Your Life!, Allemagne",
+   "phrase": "Mentorat individuel : +0,5 écart-type pour les élèves de milieu modeste, aucun effet pour les autres",
+   "type": "causal",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (publication JPE 2024 UNVERIFIED)",
+   "dossiers": [
+    "05-orientation"
+   ]
+  },
+  {
+   "n": 45,
+   "theme": "D. Égalité des chances, orientation",
+   "source": "Breda, Grenet, Monnet et Van Effenterre (2023), Economic Journal",
+   "phrase": "Une heure de rencontre avec une scientifique : filles de terminale dans les filières scientifiques sélectives de 11 % à 14,5 %",
+   "type": "causal",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (source secondaire HAL)",
+   "dossiers": [
+    "05-orientation"
+   ]
+  },
+  {
+   "n": 46,
+   "theme": "D. Égalité des chances, orientation",
+   "source": "OCDE, PISA 2022, notes pays France, États-Unis, Royaume-Uni (2023)",
+   "phrase": "Le milieu social explique 21 % des écarts de score en maths en France contre 15 % aux États-Unis, 11 % au Royaume-Uni, 15 % en moyenne OCDE ; écart quart favorisé contre quart défavorisé : 113 points en France, 102 aux États-Unis, 86 au Royaume-Uni, 93 OCDE, stable depuis 2012",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "vérifié ([lu] source primaire)",
+   "dossiers": [
+    "35-egalite-chances-orientation"
+   ]
+  },
+  {
+   "n": 47,
+   "theme": "D. Égalité des chances, orientation",
+   "source": "DEPP, IPS des lycées 2022-2023, calcul GT Éducation",
+   "phrase": "Indice de position sociale moyen de 89 en voie professionnelle contre 115 en voie générale et technologique (3 598 lycées, pondéré par les effectifs) ; ne pas présenter comme « 11 points sous la moyenne »",
+   "type": "descriptif",
+   "statut": "secondaire",
+   "detail_statut": "calcul maison [données], à vérifier",
+   "dossiers": [
+    "35-egalite-chances-orientation"
+   ]
+  },
+  {
+   "n": 48,
+   "theme": "D. Égalité des chances, orientation",
+   "source": "Kenedi et Sirugue, 2023, WIL 2023/28",
+   "phrase": "9,7 % des enfants du quintile bas atteignent le quintile haut en France contre 7,5 % aux États-Unis et 12,3 % en Australie ; pente rang-rang 0,303 contre 0,341 : la France n'est pas moins mobile que les États-Unis",
+   "type": "descriptif",
+   "statut": "secondaire",
+   "detail_statut": "chiffres lus dans la colonne VoxEU, pas dans l'article ; publication en revue non confirmée",
+   "dossiers": [
+    "35-egalite-chances-orientation"
+   ]
+  },
+  {
+   "n": 49,
+   "theme": "D. Égalité des chances, orientation",
+   "source": "Insee Références, 2023, p. 50 (testing Dares, IPP, ISM Corum, 9 600 candidatures, déc. 2019 à avril 2021)",
+   "phrase": "22,8 % de rappels pour un nom maghrébin contre 33,3 % pour un nom français, soit 31,5 % de moins",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié [P]",
+   "dossiers": []
+  },
+  {
+   "n": 50,
+   "theme": "D. Égalité des chances, orientation",
+   "source": "Challe, Chareyron, L'Horty et Petit, 2020, TEPP, p. 19 (103 très grandes entreprises, 17 163 demandes, oct. 2018 à janv. 2019)",
+   "phrase": "Environ 20 % de réponses en moins pour le candidat d'origine maghrébine, près de 30 % à offres contrôlées ; SBF 120 première vague : 9,3 % contre 12,5 % de réponses positives",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "vérifié [P] ; SBF 120 : réponse ministérielle JO 10/11/2020 [P]",
+   "dossiers": []
+  },
+  {
+   "n": 51,
+   "theme": "D. Égalité des chances, orientation",
+   "source": "INJEP, rapport final, juin 2025, « 1 jeune, 1 mentor »",
+   "phrase": "135 000 jeunes accompagnés en 2023 (160 000 par an selon un autre passage), environ 700 euros par jeune ; aucun groupe témoin, donc aucun effet mesuré.",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié ([P], p. 9, 12, 31) ; écart 135 000 contre 160 000 à clarifier",
+   "dossiers": [
+    "30-seniors-juniors"
+   ]
+  },
+  {
+   "n": 52,
+   "theme": "E. Université, lycée-licence, filières techniques, voie pro",
+   "source": "SIES, Note flash n° 29, novembre 2025, réussite en licence des bacheliers 2020",
+   "phrase": "40,3 % des inscrits en L1 obtiennent la licence en 3 ou 4 ans (-5,4 points sur les bacheliers 2019) ; bac général 46,1 %, techno 14,0 %, pro 6,5 % ; très bien 69,7 % contre passable 21,6 % ; passage en L2 des néobacheliers 49,1 % à la session 2024",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (source primaire, SIES)",
+   "dossiers": []
+  },
+  {
+   "n": 53,
+   "theme": "E. Université, lycée-licence, filières techniques, voie pro",
+   "source": "DEPP NI 26.33, juillet 2026, baccalauréat 2026 (provisoire)",
+   "phrase": "Taux de réussite global 91,4 % (-0,4 point sur 2025) : général 95,9 %, techno 90,3 %, pro 84,3 % ; 79,0 % d'une génération a le bac",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (source primaire)",
+   "dossiers": []
+  },
+  {
+   "n": 54,
+   "theme": "E. Université, lycée-licence, filières techniques, voie pro",
+   "source": "Assemblée nationale, rapport d'information n° 2638 (Sitzenstuhl), 22 mai 2024, réussite en licence",
+   "phrase": "Les sorties après la L1 (32 938 étudiants en 2021-2022) coûtent 307,9 millions d'euros par an à l'État (base 9 348 euros par étudiant), plus 42,14 millions de bourses ; la DGESIP n'a pas d'outil pour chiffrer le coût des « accidents de parcours ».",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié ([P], p. 33-34)",
+   "dossiers": []
+  },
+  {
+   "n": 55,
+   "theme": "E. Université, lycée-licence, filières techniques, voie pro",
+   "source": "IGÉSR (cité par AN n° 2638, p. 12), réorientation après la L1",
+   "phrase": "Plus de 90 % des étudiants en réorientation commencent une nouvelle L1 sans conserver un crédit ECTS (échantillon de trois universités).",
+   "type": "rapport public",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier ([S])",
+   "dossiers": []
+  },
+  {
+   "n": 56,
+   "theme": "E. Université, lycée-licence, filières techniques, voie pro",
+   "source": "AN n° 2638, p. 24-25, dispositif « oui si »",
+   "phrase": "27 570 étudiants ont accepté un « oui si » en 2023, sur 111 029 propositions ; seuls 21 % des néo-bacheliers en parcours aménagé en 2018 sont passés en L2 un an après, contre 45,4 % en moyenne ; public plus fragile, impact « difficile à établir ».",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié ([P])",
+   "dossiers": []
+  },
+  {
+   "n": 57,
+   "theme": "E. Université, lycée-licence, filières techniques, voie pro",
+   "source": "SIES, NI 20.16, 2020, loi ORE et Parcoursup (cité par AN n° 2638, p. 15-16)",
+   "phrase": "Taux de passage en L2 de 41,6 % (cohorte 2017, corrigé) à 45,4 % (cohorte 2018) ; hausse de 3,8 points « due pour moitié » à la loi.",
+   "type": "rapport public",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier ([S], méthode du SIES non relue)",
+   "dossiers": []
+  },
+  {
+   "n": 58,
+   "theme": "E. Université, lycée-licence, filières techniques, voie pro",
+   "source": "Cour des comptes, référé « Le lycée professionnel », 10 janv. 2020",
+   "phrase": "Offre « trop statique », formations à faibles débouchés maintenues « à raison de l'existence des personnels enseignants » ; coût d'un lycéen professionnel 15 % plus élevé qu'un lycéen général ou technologique",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (source primaire, 2020) ; rapports 2022-2023 sur la voie pro et les BTS non trouvés",
+   "dossiers": []
+  },
+  {
+   "n": 59,
+   "theme": "E. Université, lycée-licence, filières techniques, voie pro",
+   "source": "Dares, 2026, « Les tensions sur le marché du travail en 2024 »",
+   "phrase": "Indicateur synthétique à trois dimensions et sept indicateurs complémentaires ; tension 1,49 pour les couvreurs ; 60 FAP sur 226 avec valeur propre",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (méthode lue dans la déclinaison DREETS Nouvelle-Aquitaine ; classeur résumé téléchargé)",
+   "dossiers": [
+    "19-indice-risque-filieres-techniques"
+   ]
+  },
+  {
+   "n": 60,
+   "theme": "E. Université, lycée-licence, filières techniques, voie pro",
+   "source": "France Travail, BMO 2026 (21 avr. 2026)",
+   "phrase": "2,28 millions de projets de recrutement, 43,8 % jugés difficiles (50,1 % en 2025) ; couvreurs 79,7 %, chaudronniers et tôliers 77,7 %, conducteurs d'équipements d'usinage 80,6 % (416 588 établissements)",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (fichiers BMO 2025 et 2026 téléchargés ; page web via résumé)",
+   "dossiers": [
+    "19-indice-risque-filieres-techniques"
+   ]
+  },
+  {
+   "n": 61,
+   "theme": "E. Université, lycée-licence, filières techniques, voie pro",
+   "source": "Hosseini et Lichtinger 2026 (exposition des spécialités de bac pro, repris dans la note)",
+   "phrase": "30 % des 186 796 élèves de terminale pro sont dans des spécialités où au moins 40 % des tâches du premier emploi sont exposées, contre 14 % au niveau CAP ; tertiaire (AGOrA, commerce, accueil) le plus exposé",
+   "type": "descriptif",
+   "statut": "secondaire",
+   "detail_statut": "déjà établi dans la note (non refait dans ce dossier)",
+   "dossiers": []
+  },
+  {
+   "n": 62,
+   "theme": "E. Université, lycée-licence, filières techniques, voie pro",
+   "source": "SIES, Note Flash n° 21, juillet 2026 (révisée octobre 2026), doctorat",
+   "phrase": "42 % des thèses soutenues en 2025 en moins de 40 mois ; en SHS 11 % en moins de 40 mois et 65 % en 52 mois ou plus ; 79 % des inscrits de 1re année financés (98 % sciences exactes, 50 % SHS) ; 69 971 doctorants.",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié ([P])",
+   "dossiers": []
+  },
+  {
+   "n": 63,
+   "theme": "E. Université, lycée-licence, filières techniques, voie pro",
+   "source": "InserJeunes, cumul 2023-2024 (calcul GT)",
+   "phrase": "Emploi à 12 mois des bacs pro : 74,1 % en apprentissage (393 CFA) contre 52,8 % en voie scolaire (1 789 lycées), soit 21,3 points d'écart ; forte sélection des apprentis.",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "vérifié ([P], calcul GT, moyenne non pondérée)",
+   "dossiers": []
+  },
+  {
+   "n": 64,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "Resolution Foundation (Moothan et Marston), 2026, Royaume-Uni",
+   "phrase": "71 % des entreprises britanniques utilisent un logiciel de suivi des candidatures et plus d'un tiers s'en servent pour écarter des candidats",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "lu à la source, non marqué UNVERIFIED (briefing, pas une enquête)",
+   "dossiers": [
+    "23-veille-ia-jeunes"
+   ]
+  },
+  {
+   "n": 65,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "Grandjean (20/11/2026), citation sur trois salariés au Smic et un cadre à 2,5 Smic",
+   "phrase": "« Embaucher trois salariés au Smic coûte moins cher … que de recruter un seul cadre à 2,5 Smic » ; mécanisme : réduction générale dégressive unique (RGDU) depuis le 1er janvier 2026, nulle à 3 Smic ; Smic brut 1 823,03 euros par mois",
+   "type": "position politique",
+   "statut": "à vérifier",
+   "detail_statut": "UNVERIFIED (citation, date, organe non retrouvés ; calcul à faire avec le simulateur Urssaf)",
+   "dossiers": [
+    "23-veille-ia-jeunes"
+   ]
+  },
+  {
+   "n": 66,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "Jean-Charles Simon, Les Echos, 9 novembre 2026, cotisations patronales presque nulles au Smic",
+   "phrase": "Le modèle de cotisations déforme l'économie vers les bas salaires ; progressivité des cotisations = trappe à bas salaires",
+   "type": "position politique",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (chronique)",
+   "dossiers": []
+  },
+  {
+   "n": 67,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "CAE, Note n° 94 (Bergeaud, Bunel, Jaravel, Roulet), sept. 2026",
+   "phrase": "18 % des entreprises françaises utilisent l'IA en 2025 contre 20 % dans l'UE ; 17 % des PME contre 58 % des entreprises de plus de 250 salariés ; Danemark 42 % ; productivité du travail +0,8 % par an en France contre +1,7 % aux États-Unis, 1995-2025 ; recommandation : aides à l'adoption à 0,02 % du PIB, environ 600 M€ par an",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (p. 1 et 6 ; PDF local)",
+   "dossiers": [
+    "18-ia-embauches-exposition"
+   ]
+  },
+  {
+   "n": 68,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "ISE, 25 août 2026, réponse aux chiffres Adzuna",
+   "phrase": "Une annonce n'est pas une embauche : les entreprises publient moins d'offres parce qu'elles reçoivent un très grand nombre de candidatures ; candidatures +27 % (ISE 2026, secondaire).",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 69,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "Galdin et Silbert 2025, Freelancer.com (arXiv 2511.08785)",
+   "phrase": "Candidatures par offre : 28,9 avant l'outil d'écriture IA (avril 2023) à 62,7 après ; sans signal écrit, le quintile le plus compétent est embauché 19 % moins, le moins compétent 14 % plus, salaires -5 % (modèle structurel, 61 000 offres, 2,7 millions de candidatures)",
+   "type": "causal",
+   "statut": "à vérifier",
+   "detail_statut": "vérifié (source primaire) ; doublement de la longueur des propositions UNVERIFIED",
+   "dossiers": [
+    "39-signaux-embauche"
+   ]
+  },
+  {
+   "n": 70,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "Cui, Dias et Ye 2025, outil IA de lettre de motivation (arXiv 2509.25054)",
+   "phrase": "La corrélation entre adéquation lettre-offre et taux de rappel baisse de 51 % ; les employeurs se reportent sur l'historique de travail (différence de différences)",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (résumé primaire)",
+   "dossiers": [
+    "39-signaux-embauche"
+   ]
+  },
+  {
+   "n": 71,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "Abbas Nejad, Musillo, Wicker et Zaccaria, Journal of Labor Economics (à paraître 2026)",
+   "phrase": "Deux expériences de terrain : les LLM améliorent surtout les lettres des candidats les plus faibles, sans hausse des invitations à l'entretien ; une lettre de qualité écrite à la main est davantage valorisée si le recruteur sait qu'un LLM a été utilisé",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (résumé primaire, pas de chiffres dans le résumé)",
+   "dossiers": [
+    "39-signaux-embauche"
+   ]
+  },
+  {
+   "n": 72,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "Wiles, Munyikwa et Horton, Management Science 71(12), 2025",
+   "phrase": "Aide à l'écriture non générative du CV (avant ChatGPT), près de 500 000 demandeurs d'emploi : +8 % d'embauches et +10 % de salaire pour le groupe traité",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (résumé primaire)",
+   "dossiers": [
+    "39-signaux-embauche"
+   ]
+  },
+  {
+   "n": 73,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "Apec, « Les cadres et l'IA », mai 2026",
+   "phrase": "31 % des cadres ayant récemment cherché un emploi ont utilisé l'IA contre 15 % fin 2024 ; 13 % des ETI et grandes entreprises ont utilisé l'IA pour recruter des cadres en 2025 contre 6 % en 2024",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (source primaire)",
+   "dossiers": [
+    "39-signaux-embauche"
+   ]
+  },
+  {
+   "n": 74,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "HelloWork, 17e enquête, via Le Monde Informatique du 27 oct. 2026 (2 532 candidats, 695 recruteurs)",
+   "phrase": "61,1 % des candidats ont utilisé l'IA (50 % en 2025) ; 65,6 % des recruteurs voient des CV plus standardisés ; 71,9 % jugent que moins d'un quart des candidatures correspondent ; 50,4 % disent que l'afflux nuit à la sélection ; candidatures par offre +18 % en un an ; 8,5 % utilisent l'IA pour trier",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (source secondaire, presse)",
+   "dossiers": [
+    "39-signaux-embauche"
+   ]
+  },
+  {
+   "n": 75,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "Greenhouse, AI in Hiring Report, 19 nov. 2025 (États-Unis)",
+   "phrase": "49 % des demandeurs d'emploi envoient plus de candidatures qu'un an plus tôt ; 41 % disent avoir utilisé des injections de prompt ; 91 % des recruteurs ont repéré une tromperie ; 34 % passent jusqu'à la moitié de leur semaine à filtrer ; 8 % des candidats jugent l'IA plus juste",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (source primaire, enquête d'éditeur de logiciel)",
+   "dossiers": [
+    "39-signaux-embauche"
+   ]
+  },
+  {
+   "n": 76,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "Institute of Student Employers, Student Recruitment Survey 2025 (Royaume-Uni, 155 employeurs)",
+   "phrase": "140 candidatures par poste de jeune diplômé, record depuis 1991 atteint en 2024 (+59 % sur un an) et maintenu en 2025, alors que les recrutements de diplômés baissent de 8 %",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (rapport lu, hausse de 59 % de source secondaire)",
+   "dossiers": [
+    "39-signaux-embauche"
+   ]
+  },
+  {
+   "n": 77,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "Apec, « Jeunes diplômé.es d'un Bac+5 », nov. 2025 (1 595 diplômés, juin 2025)",
+   "phrase": "57 % des bac+5 diplômés en 2024 ont envoyé plus de 30 candidatures contre 31 % pour la promotion 2022 ; 84 % jugent la recherche difficile (61 %) ; 38 % ont cherché 6 mois ou plus (+20 points) ; 24 % emploi « alimentaire » (+7 points) ; 70 % prêts à renoncer au CDI",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (source primaire)",
+   "dossiers": [
+    "39-signaux-embauche"
+   ]
+  },
+  {
+   "n": 78,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "LinkedIn, candidatures par minute (via NYT juin 2025, eWeek)",
+   "phrase": "11 000 candidatures par minute, +45 % sur un an ; un porte-parole dit près de 9 500 en octobre 2025",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "UNVERIFIED (non lu en source primaire)",
+   "dossiers": [
+    "39-signaux-embauche"
+   ]
+  },
+  {
+   "n": 80,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "Bergeaud et Bunel, 2026, adoption dans les PME",
+   "phrase": "18 % des entreprises françaises utilisent l'IA contre 26 % en Allemagne : la jeunesse formée est présentée comme levier de diffusion de l'IA dans les PME (lecture du dossier, pas un résultat de l'étude)",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "page citée (base v7) ; lien PME à vérifier",
+   "dossiers": []
+  },
+  {
+   "n": 81,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "Bick et al., 2026 (adoption par les firmes, via Note CAE n° 94)",
+   "phrase": "28 % des actifs français utilisent l'IA générative au travail contre 43 % aux États-Unis ; premier frein : manque de compétences des dirigeants et des salariés ; le volet formation du plan « Osez l'IA » « n'a pas été mis en place à ce jour ».",
+   "type": "descriptif",
+   "statut": "vérifié",
+   "detail_statut": "vérifié ([P], Note n° 94, p. 6-8) ; rien sur la taille des firmes hors « composition sectorielle et taille » (55 % de l'écart Europe/États-Unis)",
+   "dossiers": []
+  },
+  {
+   "n": 82,
+   "theme": "F. Signaux d'embauche, congestion, PME",
+   "source": "Curto Millet, MIT Sloan, octobre 2026",
+   "phrase": "Met en garde contre un écart d'adoption de l'IA entre PME et grandes entreprises ; pas de chiffre",
+   "type": "position politique",
+   "statut": "vérifié",
+   "detail_statut": "lu à la source (propos d'économiste d'employeur)",
+   "dossiers": [
+    "23-veille-ia-jeunes"
+   ]
+  },
+  {
+   "n": 83,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "DWP, 2024, évaluation de Kickstart, Royaume-Uni 2020-22",
+   "phrase": "Emploi non subventionné +11 points à 24 mois, Universal Credit -3 points ; coût de 6 850 £ par entrée pour le Trésor ; retour de 1,18 £ par £ pour la société à 2 ans et 3,15 £ à 5 ans, mais 0,27 £ et 0,49 £ pour le seul Trésor (tableau 4.4).",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 84,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "NAO, novembre 2021 (et non 2022), rapport sur Kickstart",
+   "phrase": "Le DWP \"ne pourra pas dire\" quelle part des emplois est additionnelle ; le dispositif reste socialement positif jusqu'à 30 % d'additionnalité (hypothèse du DWP : 50 %).",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 85,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Dares, rapport final Garantie jeunes (déc. 2018) et comité scientifique, rapport intermédiaire (nov. 2016)",
+   "phrase": "Garantie jeunes : +6,3 points de taux d'emploi à environ 14 mois (40,4 % contre 34,1 %) (CORRIGÉ : le +7,1 points à 16 mois n'est pas retrouvé en source primaire, ne pas l'utiliser) ; deuxième cohorte non significative.",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 86,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "IPP, rapport n° 63, janvier 2026, Contrat d'engagement jeune (CEJ)",
+   "phrase": "Effet de court terme \"globalement similaire\" à la Garantie jeunes et retour à l'emploi plus rapide (doubles différences, entrants janv.-fév. 2022 contre mars-avril 2022) ; ampleur chiffrée non lue (seul le résumé est vérifié).",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 87,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Cour des comptes, Rapport public annuel 2025, obligation de formation 16-18 ans",
+   "phrase": "58 % des jeunes concernés « sans solution effective » en 2023",
+   "type": "rapport public",
+   "statut": "à vérifier",
+   "detail_statut": "UNVERIFIED (presse, education.gouv.fr inaccessible)",
+   "dossiers": [
+    "12-milburn-review"
+   ]
+  },
+  {
+   "n": 88,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Décret n° 2026-168 du 6 mars 2026, aide à l'embauche d'apprentis",
+   "phrase": "Jusqu'à 5 000 euros (niveaux 3-4) pour les entreprises de moins de 250 salariés, 750 à 2 000 euros pour les niveaux supérieurs et les grandes entreprises ; contrats du 8 mars au 31 décembre 2026",
+   "type": "rapport public",
+   "statut": "à vérifier",
+   "detail_statut": "UNVERIFIED (presse, sources divergentes pour les niveaux 5-7)",
+   "dossiers": [
+    "12-milburn-review"
+   ]
+  },
+  {
+   "n": 89,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Dares, ruptures de contrats d'apprentissage CAP (entrants de 2018)",
+   "phrase": "42 % des contrats de niveau CAP rompus dans les 18 premiers mois (ruptures de contrat, pas décrochage)",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (extrait de recherche, source DREETS Nouvelle-Aquitaine)",
+   "dossiers": [
+    "05-orientation"
+   ]
+  },
+  {
+   "n": 90,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Résolution Foundation, \"Take a chance on me\", juin 2026, aides à l'embauche des jeunes",
+   "phrase": "Supprimer les cotisations employeur des moins de 25 ans : environ 38 000 emplois pour 5,1 Md£ (132 000 £ par emploi) ; rétablir seulement l'ancien seuil : environ 7 000 emplois pour 1 Md£ (137 000 £ par emploi) ; élasticité du coût du travail de 0,2.",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 91,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Milburn (DWP, 17 novembre 2026), From a Welfare State to a Working State, Royaume-Uni",
+   "phrase": "Propositions : NEET à environ 5 % en 2036, environ 270 000 apprentissages par an pour les moins de 25 ans (35 % d'une cohorte), prime de 3 000 £ à l'employeur après 6 mois, 5,8 Md£ par an en 2036/37 compensés par 3,6 Md£ d'économies sur les prestations ; seule la garantie légale est acceptée en principe",
+   "type": "exemple étranger",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (rapport lu, p. 8-25) ; statut : propositions, non politique évaluée",
+   "dossiers": [
+    "12-milburn-review"
+   ]
+  },
+  {
+   "n": 92,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "DWP, Jobs Guarantee, 14 novembre 2026, Royaume-Uni",
+   "phrase": "Emploi financé jusqu'à 25 heures par semaine pendant 6 mois pour les 18-24 ans au Universal Credit ; éligibilité à 12 mois de chômage dès avril 2027 (18 mois aujourd'hui) ; plus de 90 000 jeunes d'ici mars 2029",
+   "type": "exemple étranger",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (source primaire GOV.UK)",
+   "dossiers": [
+    "12-milburn-review"
+   ]
+  },
+  {
+   "n": 93,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Cahuc, Carcillo, Le Barbanchon, 2019 (REStud, IZA DP 8330), crédit \"zéro charges\" 2009",
+   "phrase": "Pour les entreprises de moins de 10 salariés, coût d'environ 700 € bruts par emploi créé et par mois, nul net des économies de prestations, mais effet d'aubaine de 84 % ; un crédit versé seulement sur les créations nettes aurait créé 4,4 fois plus d'emplois pour le même budget (comparaison : entreprises de 6-10 salariés contre 10-14, déc. 2008 à déc. 2009).",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 94,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Martin et Rathelot, 2021 (CAE Focus 060), aide à l'embauche des jeunes (AEJ) 2020-2021",
+   "phrase": "Embauches visées en hausse d'environ 8 % (CDD, août 2020 à fév. 2021), environ 5 000 € par embauche supplémentaire de 3 mois, élasticité d'environ -1, deux fois moindre que \"zéro charges\" ; recours d'environ 40 %.",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 95,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Dares (Analyses n° 22, 2021 ; DE n° 266, 2023) via Cour des comptes, AEJ",
+   "phrase": "+7 % d'emploi en CDI ou CDD long des 22-25 ans (environ 60 000 emplois) mais pas d'effet sur l'emploi total des jeunes (baisse de l'intérim et du non-salariat).",
+   "type": "causal",
+   "statut": "secondaire",
+   "detail_statut": "secondaire",
+   "dossiers": []
+  },
+  {
+   "n": 96,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Cour des comptes, rapport public annuel 2022, AEJ et plan \"1 jeune, 1 solution\"",
+   "phrase": "Plan d'environ 10 Md€ sur 18 mois ; AEJ \"plus de 900 M€\" (coût prévu 990 M€ au tableau 3) sans effet sur le volume total d'emploi ; recommande de cibler les jeunes les plus éloignés de l'emploi.",
+   "type": "rapport public",
+   "statut": "secondaire",
+   "detail_statut": "secondaire",
+   "dossiers": []
+  },
+  {
+   "n": 97,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Saez, Schoefer, Seim, 2019 (AER 109(5)), baisse de cotisations employeur pour les 19-25 ans, Suède",
+   "phrase": "Baisse de 16 points des cotisations employeur (2007-2009) : taux d'emploi sur population active +2,1 points (élasticité 0,21), dont 80 % par des emplois plus longs ; coût d'environ 0,8 % du PIB par an ; les auteurs ne donnent pas de coût par emploi (CORRIGÉ : \"pas une statistique pertinente\", p. 1760).",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 98,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Egebark et Kaunitz, 2013 (IFAU WP 2013:27), baisse de charges jeunes, Suède",
+   "phrase": "Emploi +0,6 point (2007) et +0,7 point (2008) des 25 ans contre les 26 ans ; coût de 1,0 à 1,6 million SEK bruts par emploi créé, \"plus de quatre fois\" le coût de payer ces emplois au salaire moyen.",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 99,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Cour des comptes, RPA 2018 (d'après Dares DE n° 192), contrats aidés marchands et non marchands",
+   "phrase": "À 2,5 ans après l'entrée (entrants 2002-07), le CIE (marchand) augmente l'emploi non aidé de 23 points et le CDI non aidé de 31 points ; le CAE (non marchand) les baisse de 5 et 8 points ; effet d'aubaine 0,72 (CUI-CIE) contre 0,28 (CUI-CAE) ; 0,1 emploi créé par CUI-CIE financé ; dépense de 3,3 Md€ en 2016.",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 100,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Dares DE n° 247, 2021, via Clés du social, emplois d'avenir",
+   "phrase": "55 % en emploi à 3 ans contre 53 % pour des non-participants appariés ; le +8 points à 4 ans est UNVERIFIED.",
+   "type": "causal",
+   "statut": "secondaire",
+   "detail_statut": "secondaire",
+   "dossiers": []
+  },
+  {
+   "n": 101,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Coquet, OFCE Policy Brief 117 (cité en A) et Policy Brief 135 (sept. 2024), aide exceptionnelle à l'apprentissage",
+   "phrase": "Apprentis +577 000 entre fin 2018 et fin 2023 ; environ 458 000 attribuables à l'aide, dont environ 252 000 créations nettes et 206 000 substitutions à des contrats classiques ; coût du travail réduit d'environ 90 % dans le supérieur ; chômage des 15-24 ans de 20,9 % à 17,5 % mais -26 000 jeunes chômeurs seulement.",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 102,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "OFCE, Policy Brief 157 (mai 2026), coût et stock de l'apprentissage",
+   "phrase": "Coût public total de l'apprentissage : 7,9 Md€ en 2019, 24,1 Md€ en 2024, 22,2 Md€ en 2025, 20,5 Md€ prévus en 2026 ; 847 000 nouveaux contrats en 2025 (-4,9 %), 1,017 million d'apprentis fin 2025 (-33 000 sur un an) ; apprentis 4,1 % de l'emploi salarié total en 2024 contre 3,2 % en Allemagne et 2,7 % en Autriche.",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 103,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Cour des comptes, janvier 2025, \"Les mesures d'aide exceptionnelles : une sortie de crise à achever\"",
+   "phrase": "Aide à l'embauche d'apprentis : \"effets d'aubaine majeurs\" dans le supérieur, part du supérieur de 33,9 % (2015) à 61,4 % (2023) ; propose de revenir au périmètre 2018 (niveau bac ou moins, moins de 250 salariés), économie de 2 936 M€ en 2026 et 2 857 M€ en 2027 par rapport à une aide de 6 000 €.",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 104,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "IGAS-IGF, 2024, revue de dépenses sur l'apprentissage",
+   "phrase": "Primes d'embauche d'apprentis : 4,8 Md€ en 2022 ; 62,4 % vont à des apprentis du supérieur (page non notée) ; reste à charge employeur de 350 à 733 € par mois (résumé).",
+   "type": "rapport public",
+   "statut": "secondaire",
+   "detail_statut": "secondaire",
+   "dossiers": []
+  },
+  {
+   "n": 105,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Trésor-Éco n° 376, novembre 2025, apprentissage France-Allemagne",
+   "phrase": "Dépense publique 2023 de 14,9 Md€ en France (14 700 € par apprenti) contre 7,1 Md€ en Allemagne (4 700 €) ; aides aux employeurs 4,3 Md€ (4 200 € par apprenti) contre 0,1 Md€ (76 €) ; écart d'insertion apprentis contre scolaires de 27 points (CAP) à 6 points (master).",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 106,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Cahuc et Hervelin, IZA DP 13154, apprentissage et emploi",
+   "phrase": "À diplôme égal, +15 points d'emploi à deux ans pour les apprentis, mais l'avantage passe par le maintien dans l'entreprise formatrice.",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 107,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Sénat, note PLF 2027 \"Travail et emploi\", nov. 2026, aides à l'alternance",
+   "phrase": "Alternance sur le budget de l'État : 4,3 Md€ en 2026, 3,2 Md€ en 2027 ; aide à l'embauche d'apprentis 2 003 M€ de CP en 2027 (-18,7 %) ; 636 000 étudiants apprentis contre 139 000 il y a dix ans.",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 108,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Cour des comptes, janvier 2025, CEJ",
+   "phrase": "Objectif de plus de 590 000 bénéficiaires en 2022-2023, cible de 300 000 puis 285 000 par an ; la Cour propose 150 000 ou 200 000 (économie de 255 à 454 M€ par an).",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 109,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Bozio et Wasmer, octobre 2024, rapport sur les allègements généraux",
+   "phrase": "Allègements de 75 Md€ en 2023 (2,7 points de PIB) ; scénario central à budget constant : +10 000 à +20 000 ETP ; supprimer les bandeaux sans recycler : -61 000 ETP ; la variante plus favorable aux moins de 26 ans \"donne de meilleurs résultats globaux sur l'emploi\" (p. 30).",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 110,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Card, Kluve, Weber, 2018 (JEEA, NBER w21431), méta-analyse",
+   "phrase": "Programmes pour les jeunes moins efficaces que pour les âges mixtes : +2,9 / +2,7 / +0,2 points à court, moyen, long terme, contre +1,7 / +6,7 / +10,5 (tableau 3b) ; écart jeunes non significatif pour les subventions du privé (+0,034, ET 0,037).",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 111,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Kluve et al., 2019 (World Development 114), 113 études sur les jeunes",
+   "phrase": "Effet moyen g = 0,05 écart-type ; emploi subventionné g = 0,02 (IC à 95 % de -0,01 à 0,05) ; effets inférieurs de 0,08 à 0,15 écart-type dans les pays à revenu élevé.",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 112,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Mesures d'aide à l'apprentissage 2026 (décret 2025-174 puis décret 2026-168), barème",
+   "phrase": "Contrats du 8 mars au 31 déc. 2026 : 4 500 € (bac+2), 2 000 € (bac+3 et plus), 1 500 € et 750 € pour les grandes entreprises ; montant PME niveaux 3-4 en 2026 NON VÉRIFIÉ ; 5 000 € (PME) pour les contrats après le 22 fév. 2025.",
+   "type": "rapport public",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier",
+   "dossiers": []
+  },
+  {
+   "n": 113,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "OFCE PB 157, p. 6-7, avantage socio-fiscal des apprentis",
+   "phrase": "Exonérations de cotisations salariales et CSG-CRDS de 3,1 Md€ en 2024 et 2,2 Md€ en 2025 ; exonération d'impôt de 533 M€ en 2025 ; à salaire brut égal, un apprenti gagne jusqu'à 27,5 % net de plus qu'un étudiant salarié.",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 114,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Cour des comptes, Rapport public annuel 2016, « Le contrat de génération : les raisons d'un échec » (t. I, p. 59-80)",
+   "phrase": "40 294 aides validées en juillet 2015 pour une cible d'environ 200 000, soit 20 % de l'objectif ; crédits engagés en 2014 : 254,9 millions d'euros sur 975 prévus ; près de deux tiers des jeunes recrutés occupaient déjà un emploi (23 % seulement cherchaient un emploi) ; binômes souvent « purement statistiques ».",
+   "type": "rapport public",
+   "statut": "à vérifier",
+   "detail_statut": "vérifié ([P], p. 61-73) ; suppression par les ordonnances de 2017 UNVERIFIED ; ecole-entreprise.md l'étiquette [S], PDF non lu, et cite 67 % au niveau bac ou plus",
+   "dossiers": [
+    "30-seniors-juniors"
+   ]
+  },
+  {
+   "n": 115,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "Kemple, MDRC, 2008, Career Academies",
+   "phrase": "Essai par tirage au sort, 9 lycées, plus de 1 400 jeunes : +11 % de salaire par an pendant 8 ans (2 088 dollars), +17 % pour les jeunes hommes (3 731 dollars) ; pas d'effet sur les diplômes ; l'essai ne sépare pas l'effet des employeurs de celui de la petite structure.",
+   "type": "causal",
+   "statut": "vérifié",
+   "detail_statut": "vérifié ([P], p. iii et 40)",
+   "dossiers": []
+  },
+  {
+   "n": 116,
+   "theme": "G. Contre le chômage des jeunes",
+   "source": "DEPP-Dares, Note d'information n° 26.27, juin 2026 (apprentis CAP à BTS sortis en 2023)",
+   "phrase": "73 % en emploi salarié deux ans après (juillet 2025), 48 % en CDI ou fonctionnaires ; la DEPP attribue une partie de l'avantage à l'embauche directe par l'entreprise formatrice",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (source primaire)",
+   "dossiers": [
+    "39-signaux-embauche"
+   ]
+  },
+  {
+   "n": 117,
+   "theme": "H. Croissance, conjoncture, fiscalité",
+   "source": "Stanford Digital Economy Lab, Transformation tracker, septembre 2026, États-Unis",
+   "phrase": "3 indicateurs macro sur 12 sont bien au-dessus de leur tendance d'avant 2020, tous liés au capital (part du capital 41,7 % du revenu national en 2024) ; PIB et productivité « au rythme habituel »",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "lu à la source, non marqué UNVERIFIED",
+   "dossiers": [
+    "23-veille-ia-jeunes"
+   ]
+  },
+  {
+   "n": 118,
+   "theme": "H. Croissance, conjoncture, fiscalité",
+   "source": "Rexecode, via Jean-Charles Simon (Les Echos, 2026)",
+   "phrase": "+8 points en 30 ans de la part des salariés du privé payés à moins de 80 % du salaire moyen, alors que le Smic montait plus vite",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "à vérifier (cité de seconde main)",
+   "dossiers": []
+  },
+  {
+   "n": 119,
+   "theme": "H. Croissance, conjoncture, fiscalité",
+   "source": "Banque d'Angleterre, Lombardelli, 10 nov. 2026, \"The low-gear labour market\"",
+   "phrase": "Ralentissement cyclique de l'embauche qui pèse \"particulièrement lourdement sur les jeunes, pour qui la première marche vers l'emploi est devenue plus difficile\".",
+   "type": "position politique",
+   "statut": "vérifié",
+   "detail_statut": "vérifié",
+   "dossiers": []
+  },
+  {
+   "n": 120,
+   "theme": "H. Croissance, conjoncture, fiscalité",
+   "source": "Rexecode, juillet 2026, « 1 jeune sur 4 contre 3 sur 4 aux Pays-Bas » (jeunes qui étudient et travaillent)",
+   "phrase": "Chiffre vu seulement dans un résumé de moteur de recherche.",
+   "type": "descriptif",
+   "statut": "à vérifier",
+   "detail_statut": "UNVERIFIED",
+   "dossiers": []
+  },
+  {
+   "n": 121,
+   "theme": "H. Croissance, conjoncture, fiscalité",
+   "source": "Banque de France, Garnier et Zuber, nov. 2023 ; Bunel, Clymo, Garnier et Zago, Bloc-notes Éco n° 391, février 2025",
+   "phrase": "Les taux d'emploi bas des 15-24 ans et des 55-64 ans « expliquent la plus grosse part » du retard d'emploi français ; écart de PIB par habitant France/États-Unis de 24 % en 2000 à 33 % en 2023 ; écart de PIB par heure de 14 % en 2023.",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié ([P], p. 2)",
+   "dossiers": []
+  },
+  {
+   "n": 122,
+   "theme": "H. Croissance, conjoncture, fiscalité",
+   "source": "Insee, Salaire minimum de croissance, juillet 2026 (Dares Acemo)",
+   "phrase": "12,4 % des salariés du privé (environ 2,2 millions) revalorisés au 1er nov. 2024 contre 14,6 % en janv. 2024 et 17,3 % en janv. 2023 ; 24,5 % des temps partiels",
+   "type": "rapport public",
+   "statut": "vérifié",
+   "detail_statut": "vérifié (source primaire)",
+   "dossiers": [
+    "39-signaux-embauche"
+   ]
+  }
+ ],
+ "trous": [
+  {
+   "affirmation": "La France est en récession en 2026",
+   "verdict": "Aucun support. Ne pas dire « récession ». Dire « chômage des jeunes en hausse de 1,6 point sur un an »."
+  },
+  {
+   "affirmation": "Les entreprises concentrent les candidatures sur les grandes / PME peu visibles sur les plateformes",
+   "verdict": "Non supporté pour la France. La congestion est documentée, pas la concentration sur les grands groupes."
+  },
+  {
+   "affirmation": "L'apprentissage est un système désordonné et coûteux",
+   "verdict": "Coût et aubaine : supportés. « Désordonné » (gouvernance, financement) : non documenté au-delà de la note Trésor sur les différences France-Allemagne."
+  },
+  {
+   "affirmation": "Les jeunes sont meilleurs que les plus âgés avec l'IA",
+   "verdict": "Non supporté. Dire « les moins expérimentés gagnent le plus », pas « les jeunes sont meilleurs »."
+  },
+  {
+   "affirmation": "Les entreprises qui n'embauchent plus de juniors le regretteront",
+   "verdict": "Non supporté comme fait. À présenter comme un risque, pas comme une certitude."
+  }
+ ]
+}

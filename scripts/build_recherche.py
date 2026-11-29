@@ -36,9 +36,24 @@ FILES = [  # (path under research/, slug, sujets)
     ("21-codifiabilite-portefeuille/2026-11-19-revue-codifiabilite.md", "21-codifiabilite-revue", []),
     ("21-codifiabilite-portefeuille/2026-11-19-donnees-publiques.md", "21-codifiabilite-donnees", []),
     ("22-comparaisons-propositions/2026-11-19-synthese.md", "22-cas-etrangers-propositions", ["formation", "orientation", "emploi", "ecrans"]),
+    # 29/11/2026 : dossiers de la note « L'IA et les jeunes » (v20 à v29)
+    ("23-veille-ia-jeunes-2026-11/sources.md", "23-veille-ia-jeunes", ["emploi", "orientation"]),
+    ("25-incitations-embauche-jeunes/A-international-causal-evidence.md", "25-incitations-embauche-preuves", ["emploi"]),
+    ("25-incitations-embauche-jeunes/C-institutions-francaises.md", "25-incitations-embauche-france", ["emploi"]),
+    ("27-fde-forward-deployed-engineers/README.md", "27-fde-synthese", ["emploi", "orientation"]),
+    ("27-fde-forward-deployed-engineers/fde-competences-seniorite.md", "27-fde-competences-seniorite", ["emploi", "orientation"]),
+    ("28-raccourcir-formations/ia-recherche-acces.md", "28-ia-recherche-acces", ["formation", "emploi"]),
+    ("29-calcul-universites/sources.md", "29-calcul-universites", ["formation", "emploi"]),
+    ("30-ecole-entreprise-juniors/seniors-juniors.md", "30-seniors-juniors", ["emploi"]),
+    ("30-ecole-entreprise-juniors/apprendre-plus-vite.md", "30-apprendre-plus-vite", ["formation", "ecrans"]),
+    ("35-egalite-des-chances-orientation/2026-11-27-egalite-chances-preuves.md", "35-egalite-chances-orientation", ["orientation"]),
+    ("38-liberal-arts-france/2026-11-27-liberal-arts-france.md", "38-liberal-arts-france", ["orientation"]),
+    ("39-signaux-embauche-niveau-de-vie/2026-11-27-signaux-embauche-niveau-de-vie.md", "39-signaux-embauche", ["emploi"]),
+    ("41-adoption-ia-embauche/2026-11-28-adoption-ia-entreprises-embauche.md", "41-adoption-ia-embauche", ["emploi"]),
+    ("42-revolutions-passees-jeunes/2026-11-28-revolutions-techniques-jeunes.md", "42-revolutions-passees-jeunes", ["emploi"]),
 ]
 NAMES = re.compile(r"gavini|rufenacht|virginie(?!-occidentale)|v[ée]ronique|\bmato\b|landau|lemesle|whatsapp\.com|slack\.com|drive\.google|docs\.google|"
-                   r"\b(du|le|la|au|notre|ligne de la) candidate?\b|édouard philippe|edouard philippe|\bphilippe\b|edouardphilippe|mélenchon|\badrien\b|échange privé|note de campagne|scratchpad|/private/tmp|~/|mis de côté", re.I)
+                   r"\b(du|le|la|au|notre|ligne de la) candidate?\b|édouard philippe|edouard philippe|lisnard|\bvillepin\b|wispr|sovane|\bpersonas?\b|\bphilippe\b|edouardphilippe|mélenchon|\badrien\b|échange privé|note de campagne|scratchpad|/private/tmp|~/|mis de côté", re.I)
 SUBS = [(re.compile(r"\s*\((amendé|amendée) par Adrien[^)]*\)", re.I), ""),
         (re.compile(r"\s+d'Adrien\b"), ""),
         (re.compile(r"calcul de session", re.I), "calcul du GT"),
@@ -48,11 +63,12 @@ SUBS = [(re.compile(r"\s*\((amendé|amendée) par Adrien[^)]*\)", re.I), ""),
         (re.compile(r"Horizons education group", re.I), "GT Éducation"),
         (re.compile(r"\s*\(?Préparer l'avenir\)?", re.I), ""),
         (re.compile(r"livret « Croire en nous »", re.I), "programme")]
-DROP_SECTIONS = re.compile(r"proposed insertions|pistes pour la note|insertions? propos|ce que le groupe peut reprendre|lecture pour le gt|reformuler la mesure|chiffres de la note de campagne|passer à la v1|prototype calculé aujourd|deming et le portefeuille", re.I)
+DROP_SECTIONS = re.compile(r"proposed insertions|pistes pour la note|insertions? propos|ce que le groupe peut reprendre|lecture pour le gt|reformuler la mesure|chiffres de la note de campagne|passer à la v1|prototype calculé aujourd|deming et le portefeuille|lien avec le livret|réformes candidates|propositions candidates|transposable to france|pour la boussole \(options", re.I)
 
 index, listing = [], []
 for path, slug, sujets in FILES:
     src = open(os.path.join(R, path), encoding="utf-8").read()
+    src = re.sub(r"\A---\n.*?\n---\n", "", src, flags=re.S)   # working front matter of the source file (paths, ledgers)
     out, skip, level = [], False, 0
     for line in src.splitlines():
         h = re.match(r"^(#+) ", line)

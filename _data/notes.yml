@@ -1,6 +1,12 @@
 # Notes finalisées du GT publiées en PDF (assets/notes/, copiées depuis out/). Pas de versions anglaises.
-# La note « L'IA et les jeunes » est publiée en PDF depuis la v5 (19/11/2026) ; la v18 (26/11/2026) remplace la v7, avec un lien vers le Google Doc ; la v7 (22/11/2026) remplace la v5, retirée de la liste le 23/11/2026 (le PDF reste dans assets/notes/).
+# La note « L'IA et les jeunes » : depuis le 29/11/2026, la version de travail (v30) est liée en Google Doc (entrée sans PDF : « fichier » sert d'identifiant, « lien » d'adresse), et son texte est repris dans la section par scripts/build_note_ia.py. Publiée en PDF depuis la v5 (19/11/2026) ; la v18 (26/11/2026) remplace la v7, avec un lien vers le Google Doc ; la v7 (22/11/2026) remplace la v5, retirée de la liste le 23/11/2026 (le PDF reste dans assets/notes/).
 notes:
+  - titre: "L'IA et les jeunes (version de travail)"
+    fichier: note-ia-jeunes-v30
+    lien: "https://docs.google.com/document/d/1dVSCyM8tyF9NKPhGybxTwEuFY_7stk4l7kdqGpwQj58/edit"
+    date: "29 novembre 2026"
+    sujets: [emploi]
+    resume: "Le message en une minute, le constat (les entreprises cessent d'embaucher des débutants alors qu'elles adoptent l'IA lentement), ce que nous apprennent les révolutions techniques passées et nos réformes de l'emploi des jeunes, puis six propositions : de bonnes bases pour tous, une boussole en direct dès le collège, une université qui change vite, les meilleurs outils pour nos chercheurs et nos étudiants, des ingénieurs de l'IA dans chaque université, rouvrir la porte du premier emploi ; et leur place dans le programme. Commentaires bienvenus dans le Google Doc."
   - titre: "Apprendre avec ceux qui savent : écoles, entreprises et seniors à l'heure de l'IA"
     fichier: EDUCATION-note-ecole-entreprise.pdf
     date: "22 novembre 2026"

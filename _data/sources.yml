@@ -1763,3 +1763,156 @@
   cle: "En Suède après 1992, l'essor des écoles indépendantes améliore la moyenne des résultats après environ dix ans par effet de concurrence et à dépenses constantes, sans chiffrage lu (Böhlmark et Lindahl, 2012, IFAU 2012:19)."
   propositions: []
   dossier: ""
+
+# ================= NOTE « L'IA ET LES JEUNES » v29 (ajouts du 29/11/2026, études citées par la note) =================
+- id: aghion-2025-ia-france
+  titre: "Aghion, Bunel, Jaravel, Mikaelsen, Roulet et Søgaard, les usages de l'IA et la demande de travail en France (2025)"
+  ref: "Aghion, P., S. Bunel, X. Jaravel, T. Mikaelsen, A. Roulet et J. Søgaard (2025), « How Different Uses of AI Shape Labor Demand: Evidence from France », AEA Papers and Proceedings 115, p. 62-67."
+  lien: https://researchonline.lse.ac.uk/id/eprint/128375/
+  sujets: [emploi]
+  type: étude causale
+  statut: vérifié
+  resume: "Enquête TIC de l'Insee sur l'usage de l'IA en 2017 et 2020, appariée aux fichiers de salariés et aux bilans. Double différence en étude d'événement : 232 entreprises adoptantes entre 2017 et 2020 contre 636 non adoptantes, sans tendance préalable. L'emploi et les ventes des adoptantes augmentent d'environ 5 % après quelques années, y compris dans les métiers exposés et substituables (comptables, télévendeurs, secrétaires). L'effet dépend de l'usage : positif pour la sécurité informatique, faiblement négatif pour les processus administratifs. Limites : 868 entreprises, IA d'avant l'IA générative, effet mesuré chez l'adoptant sans les concurrents évincés, aucune ventilation par âge."
+  cle: "En France, les entreprises qui adoptent l'IA voient leur emploi et leurs ventes progresser d'environ 5 % quelques années après, par rapport à des entreprises comparables (Aghion et al., 2025, IA d'avant les assistants conversationnels)."
+  propositions: []
+  dossier: 41-adoption-ia-embauche
+- id: cae-94-2026
+  titre: "CAE, Note n° 94, Comment lutter contre le décrochage de la productivité (septembre 2026)"
+  ref: "Bergeaud, A., S. Bunel, X. Jaravel et A. Roulet (2026), « Comment lutter contre le décrochage de la productivité », Les notes du CAE n° 94, septembre 2026."
+  sujets: [emploi]
+  type: rapport
+  statut: vérifié
+  resume: "La productivité du travail progresse de 0,8 % par an en France contre 1,7 % aux États-Unis sur 1995-2025, et 86 % du décrochage vient des secteurs du numérique (p. 1). En 2025, 18 % des entreprises françaises utilisent l'IA contre 20 % dans l'UE et 42 % au Danemark ; 17 % des PME contre 58 % des entreprises de plus de 250 salariés (p. 6). Recommandation : des aides à l'adoption de l'IA portées à 0,02 % du PIB, environ 600 M€ par an (p. 1)."
+  cle: "En 2025, 18 % des entreprises françaises utilisent l'IA, contre 42 % au Danemark (CAE, Note n° 94, 2026, p. 6, d'après Eurostat)."
+  propositions: []
+  dossier: 18-ia-embauches-exposition
+- id: feigenbaum-gross-2024
+  titre: "Feigenbaum et Gross, l'automatisation des standards téléphoniques (États-Unis, 1920-1940)"
+  ref: "Feigenbaum, J. et D. Gross (2024), « Answering the Call of Automation », Quarterly Journal of Economics 139(3), p. 1879-1939."
+  lien: https://www.nber.org/papers/w28061
+  sujets: [emploi]
+  type: étude causale
+  statut: vérifié
+  resume: "Les centraux téléphoniques passent à la commutation mécanique ville par ville. Dans les cohortes suivantes, le nombre de jeunes femmes de 16 à 25 ans opératrices baisse de 50 % à 80 %, mais leur taux d'emploi ne baisse pas : elles deviennent secrétaires, dactylos ou travaillent dans la restauration. Les opératrices déjà en poste, surtout les plus âgées, sont moins souvent en emploi dix ans plus tard. Introduction lue en texte intégral."
+  cle: "Lors de l'automatisation des standards téléphoniques aux États-Unis, les jeunes femmes se sont tournées vers d'autres emplois sans perdre l'accès au travail ; les opératrices en poste en ont payé le prix (Feigenbaum et Gross, 2024)."
+  propositions: []
+  dossier: 42-revolutions-passees-jeunes
+- id: dauth-2021-robots
+  titre: "Dauth, Findeisen, Suedekum et Woessner, les robots en Allemagne (1994-2014)"
+  ref: "Dauth, W., S. Findeisen, J. Suedekum et N. Woessner (2021), « The Adjustment of Labor Markets to Robots », Journal of the European Economic Association 19(6), p. 3104-3153."
+  lien: https://ideas.repec.org/p/fip/fedmoi/0013.html
+  sujets: [emploi]
+  type: étude causale
+  statut: vérifié
+  resume: "Données administratives allemandes, exposition aux robots instrumentée par les installations dans d'autres pays riches. Les emplois industriels supprimés sont compensés par des créations dans les services. La charge retombe sur les jeunes entrants, moins embauchés dans l'industrie ; les salariés en place restent et changent de tâches. Les jeunes des régions exposées délaissent l'apprentissage pour l'université. Introduction et sections 4 et 5 lues ; chiffres d'ampleur non extraits."
+  cle: "Face aux robots en Allemagne, l'industrie a moins embauché de jeunes, qui se sont orientés vers les études supérieures et les services (Dauth et al., 2021)."
+  propositions: []
+  dossier: 42-revolutions-passees-jeunes
+- id: goldin-katz-2008
+  titre: "Goldin et Katz, la course entre éducation et technologie (États-Unis, 1890-2005)"
+  ref: "Goldin, C. et L. Katz (2008), The Race between Education and Technology, Harvard University Press (version de travail : NBER WP 12984)."
+  lien: https://www.nber.org/papers/w12984
+  sujets: [emploi, formation]
+  type: étude causale
+  statut: secondaire
+  resume: "L'expansion des lycées américains à partir de 1910 a augmenté l'offre de qualifications et réduit les écarts de salaire de 1915 à 1980 ; le ralentissement de la croissance du nombre de diplômés après 1980 a fait remonter la prime au diplôme, revenue en 2005 à son niveau de 1915. Seul le résumé officiel de la version de travail a été lu."
+  cle: "Sur un siècle, le meilleur amortisseur du progrès technique a été d'élever le niveau d'éducation (Goldin et Katz, 2008)."
+  propositions: []
+  dossier: 42-revolutions-passees-jeunes
+# --- ajouts de la v30 (29/11/2026) : calcul et outils d'IA pour les universités ; ce qui a marché pour l'emploi des jeunes
+- id: ahmed-wahed-thompson-2023
+  titre: "Ahmed, Wahed et Thompson, l'influence croissante de l'industrie dans la recherche en IA (Science, 2023)"
+  ref: "Ahmed, N., M. Wahed et N. C. Thompson (2023), « The growing influence of industry in AI research », Science 379(6635)."
+  lien: https://www.brookings.edu/articles/what-should-be-done-about-the-growing-influence-of-industry-in-ai-research/
+  sujets: [emploi, formation]
+  type: étude descriptive
+  statut: secondaire
+  resume: "Selon le résumé de ses auteurs (Brookings, 5/12/2023), en 2020 près de 70 % des docteurs en IA sont recrutés par l'industrie, contre 21 % en 2004 ; l'industrie produit 96 % des plus gros modèles d'IA en 2021, contre 11 % en 2010, et ses modèles sont 29 fois plus grands que ceux du monde académique. L'article de Science (payant) n'a pas été lu."
+  cle: "En 2020, près de 70 % des docteurs en IA partent dans l'industrie, contre 21 % en 2004 (Ahmed, Wahed et Thompson, Science, 2023, d'après le résumé des auteurs)."
+  propositions: []
+  dossier: 29-calcul-universites
+- id: besiroglu-2024-compute-divide
+  titre: "Besiroglu et al., le fossé du calcul en apprentissage automatique (2024)"
+  ref: "Besiroglu, T., S. A. Bergerson, A. Michael, L. Heim, X. Luo et N. Thompson (2024), « The Compute Divide in Machine Learning », arXiv 2401.02452."
+  lien: https://arxiv.org/abs/2401.02452
+  sujets: [emploi, formation]
+  type: étude descriptive
+  statut: vérifié
+  resume: "Parmi les grands modèles (quartile supérieur de calcul), la part issue de laboratoires académiques passe d'environ 65 % au début des années 2010 à environ 10 % au début des années 2020 ; les équipes purement industrielles en font environ 81 % en 2022 (p. 2). Le plus gros modèle académique a utilisé moins de 1 % du calcul du plus gros modèle industriel (p. 2). À NeurIPS, les équipes industrielles déclarent un matériel 5 fois plus puissant (p. 3). Descriptif."
+  cle: "La part des grands modèles d'IA issus de laboratoires académiques passe d'environ 65 % au début des années 2010 à environ 10 % au début des années 2020 (Besiroglu et al., 2024, p. 2)."
+  propositions: []
+  dossier: 29-calcul-universites
+- id: ahmed-wahed-2020
+  titre: "Ahmed et Wahed, la « dé-démocratisation » de l'IA (2020)"
+  ref: "Ahmed, N. et M. Wahed (2020), « The De-democratization of AI », arXiv 2010.15581 (document de travail)."
+  lien: https://arxiv.org/abs/2010.15581
+  sujets: [emploi, formation]
+  type: étude causale
+  statut: vérifié
+  resume: "171 394 articles de 57 conférences d'IA, contrôle synthétique généralisé autour de l'essor de l'apprentissage profond (2012). Après 2012, les universités classées 1 à 50 publient 40 articles de plus par an et par conférence ; celles classées 301 à 500 environ 25 % de moins que leur contrefactuel (p. 4 et 24). Les auteurs l'attribuent à l'inégal accès au calcul. Document de travail non publié."
+  cle: "Avec l'apprentissage profond, les universités classées 301 à 500 publient environ 25 % d'articles de moins que leur contrefactuel dans les grandes conférences d'IA (Ahmed et Wahed, 2020, p. 4)."
+  propositions: []
+  dossier: 29-calcul-universites
+- id: gofman-jin-2024
+  titre: "Gofman et Jin, départ des professeurs d'IA et entrepreneuriat des étudiants (Journal of Finance, 2024)"
+  ref: "Gofman, M. et Z. Jin (2024), « Artificial Intelligence, Education, and Entrepreneurship », Journal of Finance 79(1), p. 631-667."
+  sujets: [emploi, formation]
+  type: étude causale
+  statut: vérifié
+  resume: "211 départs de professeurs d'IA d'universités nord-américaines entre 2004 et 2018 (149 vers l'industrie). Un écart-type de plus de départs de professeurs titulaires, 4 à 6 ans avant le diplôme, réduit d'environ 5 % la part d'entrepreneurs en IA parmi les diplômés et de 20 % les fonds levés en amorçage ; pas d'effet des départs récents ni des non-titulaires. Pages lues dans la version de travail du 31/07/2022 (p. 3-4, 14), pas dans la version publiée."
+  cle: "Quand des professeurs titulaires d'IA quittent l'université pour l'industrie, leurs étudiants créent moins de start-up d'IA et lèvent 20 % de fonds en moins (Gofman et Jin, 2024)."
+  propositions: []
+  dossier: 29-calcul-universites
+- id: cnrs-jean-zay-2024
+  titre: "CNRS et GENCI, extension du supercalculateur Jean Zay (mars 2024)"
+  ref: "CNRS (2024), « GENCI and CNRS choose Eviden to make the Jean Zay supercomputer one of the most powerful in France », communiqué du 28 mars 2024."
+  lien: https://www.cnrs.fr/en/press/genci-and-cnrs-choose-eviden-make-jean-zay-supercomputer-one-most-powerful-france
+  sujets: [formation]
+  type: texte officiel
+  statut: vérifié
+  resume: "L'extension de Jean Zay, financée par France 2030 pour 40 M€, ajoute 1 456 GPU H100 et porte la puissance de 36,85 à 125,9 PFlop/s ; plus de 1 000 projets d'IA y tournaient dès 2023. Base du chiffrage de la réserve de calcul de la note (13 à 20 M€ par an, soit une telle extension tous les deux à trois ans, calcul GT)."
+  cle: "L'extension de Jean Zay a ajouté 1 456 processeurs graphiques H100 pour 40 M€ (CNRS, 2024)."
+  propositions: []
+  dossier: 29-calcul-universites
+- id: pascal-2025-ia-superieur
+  titre: "Pascal, Taddei, de Falco et Gallié, rapport au ministère « IA et enseignement supérieur » (juillet 2025)"
+  ref: "Pascal, F., F. Taddei, M. de Falco et A. Gallié (2025), IA et enseignement supérieur, rapport au ministre de l'Enseignement supérieur et de la Recherche, juillet 2025."
+  sujets: [formation]
+  type: rapport
+  statut: vérifié
+  resume: "Les établissements n'ont pas la puissance de calcul pour donner des modèles à tous ; Jean Zay demande une réservation, « souvent avec des mois d'attente » pour les gros travaux (p. 80). Recommandation 17 : des centres de données d'inférence souverains, avec un regroupement de mutualisation (p. 80-81). La mission a exclu le doctorat de son champ (p. 15)."
+  cle: "Jean Zay impose une réservation, « souvent avec des mois d'attente » pour les gros travaux (Pascal et al., rapport au ministère, 2025, p. 80)."
+  propositions: []
+  dossier: 28-ia-recherche-acces
+- id: cahuc-carcillo-lebarbanchon-2019
+  titre: "Cahuc, Carcillo et Le Barbanchon, l'aide « zéro charges » de 2009 pour les très petites entreprises (REStud, 2019)"
+  ref: "Cahuc, P., S. Carcillo et T. Le Barbanchon (2019), Review of Economic Studies, 2019 ; version de travail IZA DP 8330."
+  lien: https://docs.iza.org/dp8330.pdf
+  sujets: [emploi]
+  type: étude causale
+  statut: vérifié
+  resume: "Double différence entre entreprises de 6 à 10 salariés (éligibles) et de 10 à 14 salariés, décembre 2008 à décembre 2009. L'aide, temporaire, non anticipée et réservée aux embauches sous 1,6 Smic, relève de 0,8 point la croissance de l'emploi des entreprises éligibles (PDF p. 16, tableau 2) ; coût d'environ 700 € bruts par emploi créé et par mois, nul net des économies de prestations. Mais 84 % des embauches aidées auraient eu lieu sans elle, et une aide versée seulement sur les créations nettes aurait créé 4,4 fois plus d'emplois pour le même budget."
+  cle: "L'aide « zéro charges » de 2009, temporaire et ciblée sur les très petites entreprises, a relevé de 0,8 point la croissance de l'emploi pour un coût net par emploi proche de zéro (Cahuc, Carcillo et Le Barbanchon, 2019)."
+  propositions: []
+  dossier: 25-incitations-embauche-preuves
+- id: coquet-ofce-135-2024
+  titre: "Coquet, OFCE Policy Brief n° 135, l'aide exceptionnelle à l'apprentissage (septembre 2024)"
+  ref: "Coquet, B. (2024), Policy Brief de l'OFCE n° 135, septembre 2024."
+  sujets: [emploi]
+  type: rapport
+  statut: vérifié
+  resume: "577 000 apprentis de plus entre fin 2018 et fin 2023, soit 38 % des créations d'emplois salariés marchands ; 458 000 attribuables à l'aide exceptionnelle, dont 252 000 qui « n'auraient pas existé » et 206 000 en substitution de contrats classiques (p. 1, 6-7). Coût du travail réduit d'environ 90 % pour les apprentis du supérieur."
+  cle: "Sur 458 000 emplois d'apprentis attribuables à l'aide exceptionnelle, environ 206 000 remplacent des contrats classiques (Coquet, OFCE, 2024, p. 6-7)."
+  propositions: []
+  dossier: 25-incitations-embauche-france
+- id: cahuc-hervelin-apprentissage
+  titre: "Cahuc et Hervelin, apprentissage et emploi des jeunes (IZA DP 13154)"
+  ref: "Cahuc, P. et J. Hervelin, IZA Discussion Paper n° 13154 (cité 2024 dans la note)."
+  lien: https://docs.iza.org/dp13154.pdf
+  sujets: [emploi]
+  type: étude causale
+  statut: vérifié
+  resume: "À diplôme égal, les apprentis ont 15 points d'emploi de plus à deux ans, mais l'avantage passe par le maintien dans l'entreprise formatrice. Chiffre lu dans la source lors de la vérification du dossier 17."
+  cle: "À diplôme égal, l'apprentissage donne 15 points d'emploi de plus à deux ans, surtout par le maintien chez l'employeur formateur (Cahuc et Hervelin)."
+  propositions: []
+  dossier: 17-orientation-apprentissage-preuves

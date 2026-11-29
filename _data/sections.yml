@@ -16,7 +16,8 @@
 #   ailleurs_sources : études étrangères de sources.yml, listées sous la carte de « Ce que font les autres pays » (bas du thème) : {id, pays}
 #   propositions : ids de propositions.yml (cartes dépliables, avec « Ailleurs : le cas le plus proche »)
 #   livret    : mesures du livret du programme (numéros) ; ajouts : ids de livret_ajouts.yml
-#   sources, dossiers (slugs de recherche.yml), notes (PDF de notes.yml ou politiques.yml), notes_generees (dossier), blocs (masters, comms, note_ia)
+#   sources, dossiers (slugs de recherche.yml), notes (PDF de notes.yml ou politiques.yml), notes_generees (dossier), blocs (masters, comms, note_ia, preuves_ia, suivi)
+#   edl_outil : {texte, url, detail} lien vers un outil de composition des éléments de langage, montré sous « Éléments de langage »
 #   voiepro / voiepro_plus : blocs de voie_pro.yml montrés dans la section / dans « Pour aller plus loin »
 #                 (portefeuille, indice, resultats, methode, batiment, limites, chine, donnees, carte)
 # Au niveau du thème, « ailleurs » : la dernière section, « Ce que font les autres pays » (depuis le 23/11/2026, à la place
@@ -142,7 +143,7 @@ themes:
     propositions: [orient-4e, orient-parents, orient-gatsby, ee-rencontres-pros]
     livret: ["75"]
     sources: [depp-reperes-orientation-2025, goux-2017, avvisati-2014, breda-2023, gatsby, berlioux-2020, resnjanskij-2024, cnesco-2018-orientation, sourdun-2017, energie-jeunes-2025, bechichi-kenedi-2025, filles-maths-2026]
-    dossiers: [05-orientation]
+    dossiers: [05-orientation, 35-egalite-chances-orientation]
     notes: [EDUCATION-note3-orienter.pdf]
   - id: bac
     titre: "Comment rendre au bac et à la licence leur valeur ?"
@@ -157,7 +158,7 @@ themes:
     ajouts: [a-bac, a-master]
     sources: [sies-licence-2025, insee-2109, ofer-2016, rers-2025, humburg-2015, apec-2024, indeed-diplomes-2024, cereq-generation-2021, zimmerman-2014, capes-2026]
     notes: [EDUCATION-note-temps-de-vie.pdf]
-    dossiers: [13-master-as-filter-evidence, 13-masters-job-market, 13-france-firms-master-filter-and-solutions, 17-orientation-apprentissage-preuves]
+    dossiers: [13-master-as-filter-evidence, 13-masters-job-market, 13-france-firms-master-filter-and-solutions, 17-orientation-apprentissage-preuves, 38-liberal-arts-france]
     blocs: [masters]
   - id: debouches
     edl:   # éléments de langage, repris tels quels des notes (à dire tels quels)
@@ -187,10 +188,11 @@ themes:
     propositions: [ia-garantie, ia-observatoire, ia-diplome-ia, ee-seul-puis-ia, tdv-ia-doctorants]
     livret: ["81", "119"]
     ajouts: [a-garantie]
-    sources: [lift-2026, canaries-2025, humlum-2025, insee-ic-2026, orr-2026, milburn-2026, kickstart-2024, garantie-jeunes-2016, insee-neet-2026, cae-91, lift-2026-01, autor-2026, mckinsey-competences-2025]
-    dossiers: [18-ia-embauches-exposition, 12-milburn-review]
-    notes: [EDUCATION-note-ia-jeunes-v18.pdf, EDUCATION-note-rapport-milburn.pdf]
-    blocs: [suivi, note_ia]
+    edl_outil: {texte: "Composer le discours d'une minute", url: "https://claude.ai/artifact/AfVnMRYT8GdaXnijxaC8Yp", detail: "toutes les phrases relevées, à glisser dans l'encadré ; le compteur donne la durée à l'oral"}   # 29/11/2026
+    sources: [lift-2026, canaries-2025, humlum-2025, insee-ic-2026, orr-2026, milburn-2026, kickstart-2024, garantie-jeunes-2016, insee-neet-2026, cae-91, lift-2026-01, autor-2026, mckinsey-competences-2025, aghion-2025-ia-france, cae-94-2026, feigenbaum-gross-2024, dauth-2021-robots, goldin-katz-2008, ahmed-wahed-thompson-2023, besiroglu-2024-compute-divide, ahmed-wahed-2020, gofman-jin-2024, cnrs-jean-zay-2024, pascal-2025-ia-superieur, cahuc-carcillo-lebarbanchon-2019, coquet-ofce-135-2024, cahuc-hervelin-apprentissage]
+    dossiers: [18-ia-embauches-exposition, 12-milburn-review, 41-adoption-ia-embauche, 42-revolutions-passees-jeunes, 23-veille-ia-jeunes, 30-seniors-juniors, 30-apprendre-plus-vite, 27-fde-synthese, 27-fde-competences-seniorite, 28-ia-recherche-acces, 29-calcul-universites]
+    notes: [note-ia-jeunes-v30, EDUCATION-note-rapport-milburn.pdf]
+    blocs: [note_ia, preuves_ia, suivi]   # note_ia : texte de la note v30 (scripts/build_note_ia.py) ; preuves_ia : registre des sources (scripts/build_preuves_ia.py)
   - id: jeunes
     titre: "Que proposer aux jeunes sur l'emploi, les stages, les études et les discriminations ?"
     bref:   # encadré « Ce que le programme ne dit pas encore aux jeunes », notes/parler-ia-jeunes/2026-11-21-outils-ia-jeunes.md (Gemini, vérifié)
@@ -199,6 +201,7 @@ themes:
       - "Salaire face au loyer : rien de spécifique pour les jeunes, les bourses ou le logement étudiant."
     propositions: [j-emploi-tutore, j-prime-conditionnelle, stages-garantie-rep, stages-superieur-boursiers, bourses-bareme-lineaire, residences-etudiantes-zones-tendues, emplois-etudiants-campus, disc-testing-grands-employeurs, disc-apprentissage-stages, ia-formation-smic]
     sources: [card-2018, ipp-cej-2026]
+    dossiers: [25-incitations-embauche-preuves, 25-incitations-embauche-france, 39-signaux-embauche]
   reste:
     blocs: [comms]
 
@@ -280,3 +283,17 @@ apports:
   21-codifiabilite-revue: "Revue de littérature : codifiabilité, faisceaux de tâches et portefeuille de carrières."
   21-codifiabilite-donnees: "Les données publiques pour mesurer la codifiabilité, et leur place dans la Boussole et l'indice."
   22-cas-etrangers-propositions: "Un cas étranger pour chaque proposition du GT : la source des encadrés « Ailleurs : le cas le plus proche »."
+  23-veille-ia-jeunes: "Veille de novembre 2026 : les dernières études sur l'IA, les jeunes, la voie pro et l'orientation."
+  25-incitations-embauche-preuves: "Les aides à l'embauche des jeunes dans le monde : ce que montrent les évaluations causales."
+  25-incitations-embauche-france: "Les aides à l'embauche des jeunes en France : rapports publics et dépense actuelle."
+  27-fde-synthese: "Les « forward deployed engineers » : un métier de l'IA en forte hausse, ses offres en France, sa séniorité."
+  27-fde-competences-seniorite: "Les « forward deployed engineers » vus de l'international : compétences, séniorité, durabilité du métier."
+  28-ia-recherche-acces: "Ce que l'IA change dans la formation à la recherche, et ce que coûterait l'accès des doctorants et des chercheurs à l'IA."
+  29-calcul-universites: "Calcul et outils d'IA pour les universités, ingénieurs de l'IA intégrés : pourquoi, précédents étrangers, chiffrage."
+  30-seniors-juniors: "Juniors et seniors à l'heure de l'IA : apprendre en binôme, inciter les entreprises, préparer les jeunes."
+  30-apprendre-plus-vite: "Apprendre plus vite avec l'IA : tuteurs, portfolios, apprendre avec et sans l'IA."
+  35-egalite-chances-orientation: "Égalité des chances et orientation : ce que disent les preuves."
+  38-liberal-arts-france: "Faut-il un premier cycle pluridisciplinaire (« liberal arts ») en France à l'heure de l'IA ?"
+  39-signaux-embauche: "Quand l'IA écrit les candidatures : les signaux d'embauche se brouillent, et les indicateurs d'un emploi qui fait vivre."
+  41-adoption-ia-embauche: "Les entreprises qui adoptent l'IA grandissent-elles et embauchent-elles plus ? Trois vérifications."
+  42-revolutions-passees-jeunes: "Les révolutions techniques passées : comment se sont adaptés les jeunes et les nouveaux entrants."

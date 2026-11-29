@@ -366,3 +366,15 @@ ol.tq{margin:2px 0 4px;padding-left:20px;font-size:.92rem}ol.tq li{margin:0 0 4p
 /* Mode d'emploi : modèles de consignes à copier, retour à la ligne */
 .doc pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f5f7;border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:.85rem;line-height:1.45}
 .doc pre code{white-space:inherit}
+/* Note « L'IA et les jeunes » et ses preuves (29/11/2026) */
+.minute{border-left:4px solid var(--accent,#7c3aed);background:#faf5ff;padding:6px 12px;margin:6px 0 10px}
+.minute p{margin:6px 0}
+.pv-f{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:6px 0 10px}
+.pv-b{border:1px solid var(--line,#cbd5e1);background:#fff;border-radius:12px;font-size:.8rem;padding:2px 9px;cursor:pointer}
+.pv-b.on{background:#1e293b;color:#fff;border-color:#1e293b}
+.pv-v{font-size:.8rem;margin-left:6px}
+li.pv{margin:5px 0}
+li.pv .sub{display:block;font-size:.8rem;color:var(--muted,#64748b)}
+li.pv.pv-off{display:none}
+.badge.v-a-verifier{background:#fef3c7;color:#92400e}
+.edl-tool{margin:6px 0 0;font-size:.9rem}

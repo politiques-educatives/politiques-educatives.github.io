@@ -2,7 +2,7 @@
 - slug: 01-england-governance-ors
   titre: "01 · England: school governance, teacher working time, benchmarks vs France"
   sujets: ["formation"]
-  mots: 3496
+  mots: 3495
 - slug: 02-groupes-niveau-tutorat
   titre: "02 — Groupes de niveau, groupes de besoins, tutorat : what the evidence says"
   sujets: ["formation"]
@@ -26,7 +26,7 @@
 - slug: 07-outil-ia-public
   titre: "07 — A public AI tool for pupils: what exists, who could bid, what the evidence says"
   sujets: ["ecrans"]
-  mots: 3016
+  mots: 2956
 - slug: 08-formation-enseignants
   titre: "08 · Formation initiale et continue des enseignants"
   sujets: ["formation"]
@@ -34,7 +34,7 @@
 - slug: 09-brief-sante-mentale-handicap-inclusion
   titre: "Brief de recherche : inclusion scolaire, santé scolaire et santé mentale des lycéens"
   sujets: ["inclusion", "ecrans"]
-  mots: 4511
+  mots: 4509
 - slug: 09-lecture-rapport-cianum-sortir-clandestinite
   titre: "Lecture : CIANum, « Sortir de la clandestinité. Mettre l'IA au service d'une nouvelle ambition pour le système éducatif » (juin 2026)"
   sujets: ["ecrans"]
@@ -62,7 +62,7 @@
 - slug: 14-why-scores-fall
   titre: "Why are French scores falling? Evidence on causes (18 Nov 2026)"
   sujets: ["ecrans"]
-  mots: 2130
+  mots: 2128
 - slug: 16-calendrier-formation-continue
   titre: "Quand placer la formation continue dans l'année ? Une semaine de vacances ou trois jours par trimestre"
   sujets: ["formation"]
@@ -74,7 +74,7 @@
 - slug: 18-ia-embauches-exposition
   titre: "IA, embauches et exposition : ce que disent les preuves, et ce que fait le Royaume-Uni"
   sujets: ["emploi"]
-  mots: 4192
+  mots: 4171
 - slug: 19-indice-risque-filieres-techniques
   titre: "19 · Du risque d'exposition au risque tout court : une mesure pour les filières techniques (CAP, bac pro, BTS, BUT)"
   sujets: []
@@ -91,3 +91,59 @@
   titre: "22 · Ailleurs : un cas étranger pour chaque proposition du GT"
   sujets: ["formation", "orientation", "emploi", "ecrans"]
   mots: 7396
+- slug: 23-veille-ia-jeunes
+  titre: "Veille IA, jeunes, voie pro et orientation (novembre 2026)"
+  sujets: ["emploi", "orientation"]
+  mots: 7208
+- slug: 25-incitations-embauche-preuves
+  titre: "A. Incentives for employers to hire young people: international and French causal evidence"
+  sujets: ["emploi"]
+  mots: 4778
+- slug: 25-incitations-embauche-france
+  titre: "C. Incitations à l'embauche des jeunes : rapports des institutions françaises et dépense actuelle"
+  sujets: ["emploi"]
+  mots: 5102
+- slug: 27-fde-synthese
+  titre: "27 · Les « Forward Deployed Engineers » (FDE) : offres en France, compétences, séniorité, conséquences pour l'orientation (22/11/2026)"
+  sujets: ["emploi", "orientation"]
+  mots: 989
+- slug: 27-fde-competences-seniorite
+  titre: "Les « Forward Deployed Engineers » (FDE) : compétences, séniorité, durabilité (vue internationale)"
+  sujets: ["emploi", "orientation"]
+  mots: 3322
+- slug: 28-ia-recherche-acces
+  titre: "Ce que l'IA change dans la formation à la recherche, et ce que coûterait l'accès des doctorants à l'IA"
+  sujets: ["formation", "emploi"]
+  mots: 3460
+- slug: 29-calcul-universites
+  titre: "29 · Calcul et outils d'IA pour les universités, ingénieurs IA intégrés (29/11/2026)"
+  sujets: ["formation", "emploi"]
+  mots: 3272
+- slug: 30-seniors-juniors
+  titre: "Juniors et seniors à l'heure de l'IA : former en binôme, inciter les entreprises, préparer les jeunes à compléter les seniors (GT Éducation, 22/11/2026)"
+  sujets: ["emploi"]
+  mots: 3434
+- slug: 30-apprendre-plus-vite
+  titre: "Apprendre plus vite à l'heure de l'IA : programmes, portfolios, apprendre avec et sans l'IA (GT Éducation, 22/11/2026)"
+  sujets: ["formation", "ecrans"]
+  mots: 1615
+- slug: 35-egalite-chances-orientation
+  titre: "Égalité des chances et orientation : ce que disent les preuves (27 novembre 2026)"
+  sujets: ["orientation"]
+  mots: 2399
+- slug: 38-liberal-arts-france
+  titre: "Faut-il un premier cycle « liberal arts » en France à l'heure de l'IA ?"
+  sujets: ["orientation"]
+  mots: 2544
+- slug: 39-signaux-embauche
+  titre: "Signaux d'embauche à l'ère de l'IA ; indicateurs d'un emploi qui fait vivre"
+  sujets: ["emploi"]
+  mots: 2732
+- slug: 41-adoption-ia-embauche
+  titre: "Adoption de l'IA, embauche des jeunes, PIB et licenciements : trois vérifications"
+  sujets: ["emploi"]
+  mots: 1801
+- slug: 42-revolutions-passees-jeunes
+  titre: "Les révolutions techniques passées : comment se sont adaptés les jeunes et les nouveaux entrants (28/11/2026)"
+  sujets: ["emploi"]
+  mots: 1917
