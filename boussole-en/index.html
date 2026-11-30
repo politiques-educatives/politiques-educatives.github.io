@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boussole des formations (English translation)</title>
+<meta name="description" content="From Year 8 (5e) to your first job, step by step, with the real figures: guidance, baccalaureate, courses, success rates, employment and AI.">
+<style>
+:root {
+  --bg: #f3f5fa; --card: #ffffff; --ink: #171f36; --ink-2: #49536f; --ink-3: #78819c; --rule: #dce1ec;
+  --accent: #2f46c9; --accent-ink: #ffffff; --accent-soft: #e7eafb; --tile: #f6f7fc;
+  --a: #13804a; --b: #4f9a2f; --c: #b98a00; --d: #d0662a; --e: #c23b3b;
+  --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", sans-serif;
+  --body: "Atkinson Hyperlegible", "Segoe UI", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11152a; --card: #1a2038; --ink: #edf0fa; --ink-2: #bcc3dc; --ink-3: #8c95b3; --rule: #2c3454;
+  --accent: #8c9bff; --accent-ink: #11152a; --accent-soft: #252d52; --tile: #141a30;
+  --a: #3fbf7f; --b: #86c25c; --c: #e0b23a; --d: #ec8a52; --e: #ee6d6d; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #11152a; --card: #1a2038; --ink: #edf0fa; --ink-2: #bcc3dc; --ink-3: #8c95b3; --rule: #2c3454;
+  --accent: #8c9bff; --accent-ink: #11152a; --accent-soft: #252d52; --tile: #141a30;
+  --a: #3fbf7f; --b: #86c25c; --c: #e0b23a; --d: #ec8a52; --e: #ee6d6d; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.5; padding: 24px 16px 64px; }
+.wrap { max-width: 840px; margin: 0 auto; display: grid; gap: 26px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
+h1 { font-size: clamp(30px, 6vw, 46px); line-height: 1.05; font-weight: 800; }
+h2 { font-size: 22px; font-weight: 800; }
+h3 { font-size: 17px; font-weight: 600; }
+p { margin: 0; }
+.tag { font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+.lead { font-size: 19px; color: var(--ink-2); max-width: 62ch; }
+.small { font-size: 14px; color: var(--ink-3); }
+.src { font-size: 13px; color: var(--ink-3); }
+header { display: grid; gap: 12px; }
+.map-wrap { display: grid; grid-template-columns: minmax(0, 3fr) minmax(260px, 2fr); gap: 14px; align-items: start; }
+.map-wrap { grid-template-columns: 1fr !important; }
+#lp-svg { max-height: 560px; }
+#lp-panel { max-height: none; }
+#lp-svg { width: 100%; height: auto; background: var(--bg); border-radius: 10px; touch-action: manipulation; }
+#lp-svg path { stroke: var(--card); stroke-width: 0.6; cursor: pointer; }
+#lp-svg path:hover, #lp-svg path.on { stroke: var(--ink); stroke-width: 1.6; }
+#lp-svg circle { stroke: var(--card); stroke-width: 0.5; cursor: pointer; }
+#lp-svg circle.on { stroke: var(--ink); stroke-width: 2; }
+.lp-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.lp-tools { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 10px; align-items: center; }
+.lp-tools label { white-space: nowrap; }
+.lp-tools select, .lp-tools input { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--rule); background: var(--card); color: var(--ink); width: 100%; min-width: 0; }
+.lp-tools input { grid-column: 1 / -1; }
+.lp-legend { display: flex; gap: 4px; align-items: center; font-size: 13px; color: var(--ink-3); flex-wrap: wrap; }
+.lp-legend i { width: 26px; height: 10px; display: inline-block; border-radius: 2px; }
+#lp-panel { background: var(--bg); border-radius: 10px; padding: 12px 14px; font-size: 15px; display: grid; gap: 8px; max-height: 640px; overflow: auto; }
+#lp-panel table { border-collapse: collapse; width: 100%; font-size: 13px; }
+#lp-panel td, #lp-panel th { padding: 4px 6px; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+#lp-panel th { color: var(--ink-3); font-weight: 600; }
+#lp-panel .pill { display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 12px; font-weight: 600; color: #fff; }
+#lp-panel button.link { background: none; border: none; color: var(--accent, #2a4d8f); text-decoration: underline; cursor: pointer; padding: 0; font: inherit; text-align: left; }
+.card { background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 18px; min-width: 0; display: grid; gap: 12px; }
+button, input, select { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+a { color: var(--accent); }
+
+/* Steps */
+.steps { display: flex; flex-wrap: wrap; gap: 6px; }
+.steps a { text-decoration: none; font-size: 14px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--rule); background: var(--card); color: var(--ink-2); }
+.step-h { display: flex; align-items: baseline; gap: 12px; }
+.step-n { font-family: var(--display); font-weight: 800; font-size: 30px; color: var(--accent); line-height: 1; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1px solid var(--rule); background: var(--card); border-radius: 999px; padding: 8px 14px; font-size: 15px; cursor: pointer; text-align: left; }
+.chip b { font-variant-numeric: tabular-nums; }
+.chip[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.chip.big { font-size: 17px; padding: 10px 18px; font-weight: 700; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; }
+.tile { background: var(--tile); border-radius: 10px; padding: 10px 12px; display: grid; gap: 2px; align-content: start; }
+.tile .num { font-family: var(--display); font-weight: 800; font-size: 22px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.tile .lab { font-size: 13px; color: var(--ink-3); }
+.tile.ia .num { color: var(--band); }
+.bars { display: grid; gap: 8px; }
+.barrow { display: grid; gap: 3px; }
+.barrow .lab { display: flex; justify-content: space-between; gap: 10px; font-size: 15px; }
+.barrow b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.track { height: 12px; background: var(--rule); border-radius: 6px; overflow: hidden; }
+.track i { display: block; height: 100%; border-radius: 6px; background: var(--accent); }
+@media (prefers-reduced-motion: no-preference) { .track i { transition: width .4s ease; } }
+.choice { border-top: 1px dashed var(--rule); padding-top: 12px; display: grid; gap: 10px; }
+.choice h3 { color: var(--accent); }
+.panel { display: grid; gap: 10px; margin-top: 8px; }
+table.t { border-collapse: collapse; width: 100%; font-size: 15px; }
+table.t th, table.t td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+table.t td.n, table.t th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.twrap { overflow-x: auto; }
+
+/* Family cards */
+.tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.tools input, .tools select { flex: 1 1 240px; min-width: 0; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--rule); background: var(--card); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; color: var(--ink-2); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.dot { width: 12px; height: 12px; border-radius: 4px; display: inline-block; }
+.list { display: grid; gap: 12px; }
+.fam { display: grid; gap: 12px; text-align: left; width: 100%; background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 16px; cursor: pointer; }
+.fam:hover, .fam[aria-expanded="true"] { border-color: var(--accent); }
+.fam-head { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 12px; align-items: start; }
+.letter { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; color: #fff; font-family: var(--display); font-weight: 800; font-size: 23px; }
+.fam .name { font-weight: 700; font-size: 19px; }
+.fam .word { font-size: 15px; color: var(--ink-2); }
+.fam .tiles { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 640px) { .fam .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.fam .tile .num { font-size: 19px; }
+.detail { display: grid; gap: 12px; border-top: 1px solid var(--rule); padding-top: 12px; cursor: auto; }
+.detail p { color: var(--ink-2); }
+.offers { display: grid; gap: 8px; }
+.offer { display: grid; gap: 2px; padding: 10px 12px; border-radius: 10px; background: var(--tile); }
+.offer a { font-weight: 700; text-decoration: none; }
+.offer a:hover { text-decoration: underline; }
+.offer .meta { font-size: 14px; color: var(--ink-3); }
+.offers-tools input { width: 100%; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--rule); background: var(--card); }
+.words { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 20px; }
+@media (max-width: 560px) { .words { grid-template-columns: minmax(0, 1fr); } }
+.words div { font-size: 15px; color: var(--ink-2); }
+.words b { color: var(--ink); }
+details { background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 14px 18px; }
+details summary { cursor: pointer; font-family: var(--display); font-weight: 600; font-size: 18px; }
+details[open] summary { margin-bottom: 10px; }
+details p, details li { color: var(--ink-2); font-size: 15px; }
+details ul { padding-left: 20px; margin: 6px 0; }
+
+/* Step 1 (5e-3e) and the outcome search */
+.years { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 640px) { .years { grid-template-columns: minmax(0, 1fr); } }
+.years > div { background: var(--tile); border-radius: 10px; padding: 12px 14px; display: grid; gap: 6px; align-content: start; }
+.years h3 { color: var(--accent); }
+.years ul, .parents ul { margin: 0; padding-left: 18px; color: var(--ink-2); font-size: 15px; display: grid; gap: 4px; }
+.parents { border: 1px solid var(--accent); background: var(--accent-soft); border-radius: 12px; padding: 12px 16px; display: grid; gap: 8px; }
+.golink { font-size: 15px; }
+.golink a { font-weight: 700; }
+.dres { display: grid; gap: 10px; }
+.dcard { display: grid; gap: 6px; padding: 12px 14px; border-radius: 12px; background: var(--tile); border: 1px solid var(--rule); }
+.dcard .t { font-weight: 700; }
+.dcard .meta { font-size: 14px; color: var(--ink-3); }
+.dcard .nums { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; color: var(--ink-2); }
+.dcard .nums b { font-family: var(--display); font-size: 20px; color: var(--ink); font-variant-numeric: tabular-nums; }
+.dcard .src { font-size: 12.5px; }
+.lvl { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 12.5px; font-weight: 700; color: #fff; }
+.lvl.f { background: var(--a); } .lvl.e { background: var(--c); } .lvl.n, .lvl.t { background: var(--d); } .lvl.fam, .lvl.x { background: var(--ink-3); }
+
+/* ---- programmes-2027 look (30/11/2026) ---- */
+:root, :root[data-theme] {
+  --bg:#F6F4EE; --card:#FFFFFF; --ink:#1B1D22; --ink-2:#444850; --ink-3:#74767C; --rule:rgba(27,29,34,.14);
+  --accent:#1F3F8F; --accent-ink:#FFFFFF; --accent-soft:rgba(31,63,143,.08); --tile:rgba(27,29,34,.035);
+  --display:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --body:-apple-system,"Segoe UI",Roboto,Arial,sans-serif; --serif:var(--display);
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace; color-scheme:light; }
+body { background:var(--bg); font:16.5px/1.6 var(--body); -webkit-font-smoothing:antialiased; padding:0 clamp(14px,4vw,32px) 64px; }
+.wrap { max-width:880px; gap:22px; }
+h1,h2,h3 { font-family:var(--display); font-weight:500; letter-spacing:-.008em; }
+h1 { font-size:clamp(2rem,4.6vw,3rem); line-height:1.06; font-weight:500; }
+h2 { font-size:1.5rem; font-weight:500; line-height:1.2; }
+h3 { font-size:1.1rem; font-weight:600; }
+.tag, .kick { font:500 .7rem/1.5 var(--mono); letter-spacing:.09em; text-transform:uppercase; color:var(--ink-3); }
+.lead { font-size:1.12rem; color:var(--ink-2); max-width:42em; }
+a { color:inherit; text-decoration:underline; text-decoration-thickness:1px; text-decoration-color:rgba(31,63,143,.45); text-underline-offset:.2em; }
+a:hover { color:var(--accent); text-decoration-color:var(--accent); }
+.card { background:#fff; border:1px solid #E3E3DE; border-left:5px solid #C9CBC6; border-radius:8px; padding:20px 22px; }
+.card.new { border-left-color:#C2423A; }
+.card.guide { border-left-color:var(--accent); }
+.step-n { font:500 .78rem/1 var(--mono); color:var(--accent); border:1px solid var(--accent); border-radius:20px; padding:4px 9px; letter-spacing:.04em; align-self:center; }
+.chip { border-radius:20px; font-size:14px; padding:6px 13px; background:#fff; }
+.chip[aria-pressed="true"] { background:var(--ink); border-color:var(--ink); color:#fff; }
+.chip.big { font-size:15px; font-weight:600; }
+.fam { border-radius:8px; border-left:5px solid #C9CBC6; }
+.fam:hover, .fam[aria-expanded="true"] { border-color:#E3E3DE; border-left-color:var(--accent); }
+.tile { border-radius:6px; }
+.flash { outline:3px solid var(--accent); outline-offset:3px; transition:outline .3s; }
+/* top navigation, as on programmes-2027 */
+.top { display:flex; justify-content:space-between; align-items:baseline; padding:1.2rem 0 .5rem; flex-wrap:wrap; gap:.4rem 1rem; }
+.brand { font:500 1.05rem/1.2 var(--display); text-decoration:none; }
+.top .tag a { text-decoration:none; }
+.pnav { display:flex; flex-wrap:wrap; gap:.35rem 1.6rem; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:.6rem 0; position:sticky; top:0; background:var(--bg); z-index:5; }
+.pnav a { font:400 .72rem/1.6 var(--mono); letter-spacing:.05em; text-transform:uppercase; text-decoration:none; color:var(--ink-2); }
+.pnav a:hover { color:var(--accent); }
+.part { margin:1.2rem 0 -.4rem; }
+.part h2 { font-size:clamp(1.6rem,3.4vw,2.1rem); }
+/* new sections */
+.hero { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; }
+.hero div { border-top:2px solid var(--ink); padding-top:8px; }
+.hero b { font:500 2rem/1.1 var(--display); display:block; font-variant-numeric:tabular-nums; }
+.hero div.hi { border-top-color:#C2423A; }
+.hero span { font-size:.86rem; color:var(--ink-2); }
+.src { font-size:.8rem; color:var(--ink-3); }
+.ch { display:block; overflow:visible; font-family:var(--body); }
+.ch text { font-variant-numeric:tabular-nums; }
+.ctl { display:flex; gap:10px; align-items:center; flex-wrap:wrap; font-size:.9rem; color:var(--ink-2); }
+.legend { display:flex; flex-wrap:wrap; gap:6px 16px; font-size:.84rem; color:var(--ink-2); margin:2px 0 6px; }
+.legend i, .tip i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:6px; vertical-align:-1px; }
+.two { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:18px 26px; }
+.hb h4 { margin:0 0 6px; font:600 .9rem var(--body); }
+.hbr { display:grid; grid-template-columns:130px 1fr 44px; align-items:center; gap:8px; font-size:.86rem; padding:3px 0; }
+.hbr.wide { grid-template-columns:minmax(150px,240px) 1fr 44px; }
+.hbr b { font-variant-numeric:tabular-nums; text-align:right; }
+.hbt { position:relative; height:14px; }
+.hbt .zero { position:absolute; left:50%; top:-3px; bottom:-3px; border-left:1px solid rgba(27,29,34,.35); }
+.hbt i { position:absolute; top:0; height:14px; border-radius:0 4px 4px 0; }
+.hbt i.neg { right:50%; border-radius:4px 0 0 4px; }
+.hbt i.pos { left:50%; }
+.hbt.one i { left:0; border-radius:0 4px 4px 0; }
+.ag { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+.agb { display:flex; gap:6px; height:150px; align-items:flex-start; justify-content:center; border-top:1px solid rgba(27,29,34,.35); }
+.agbar { width:34%; height:100%; display:flex; flex-direction:column; align-items:center; font-size:.78rem; font-variant-numeric:tabular-nums; }
+.agbar i { width:100%; border-radius:0 0 4px 4px; display:block; }
+.agbar span { margin-top:3px; }
+.agl { text-align:center; font-size:.84rem; color:var(--ink-2); margin-top:4px; }
+.pt { width:100%; border-collapse:collapse; font-size:.86rem; font-variant-numeric:tabular-nums; }
+.pt th, .pt td { padding:5px 8px; border-bottom:1px solid #EEEEEA; text-align:right; }
+.pt th:first-child, .pt td:first-child { text-align:left; }
+.pt th { font-weight:600; color:var(--ink-2); font-size:.8rem; vertical-align:bottom; }
+.pt tr.tot td { font-weight:700; border-top:1px solid var(--rule); }
+.tblw { overflow-x:auto; }
+.tv summary { font:400 .74rem var(--mono); letter-spacing:.04em; text-transform:uppercase; color:var(--ink-3); cursor:pointer; }
+.tvw { max-height:320px; overflow:auto; margin-top:6px; }
+.tvw table { width:100%; border-collapse:collapse; font-size:.8rem; }
+.tvw td, .tvw th { border-bottom:1px solid #EEEEEA; padding:3px 6px; text-align:left; }
+.tip { position:fixed; z-index:50; max-width:300px; background:#fff; border:1px solid #E3E3DE; border-radius:6px; box-shadow:0 6px 20px rgba(0,0,0,.12); padding:8px 10px; font:13px/1.45 var(--body); color:var(--ink); pointer-events:none; }
+.tip .mut { color:var(--ink-3); font-size:12px; }
+.guide-form { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:8px; }
+.guide-form label { font-size:.8rem; color:var(--ink-2); display:grid; gap:3px; }
+.guide-form input, .guide-form select { font:inherit; font-size:.95rem; padding:6px 8px; border:1px solid #D8D8D2; border-radius:6px; background:#fff; }
+.chain { margin:0; padding-left:1.3rem; display:grid; gap:8px; } .chain li { padding-left:4px; }
+.caveat { border-left:3px solid var(--ink); padding:4px 0 4px 14px; font-size:.95rem; color:var(--ink-2); }
+.hbr .ex { font-size:.8rem; color:var(--ink-3); }
+.hbr.wide:has(.ex) { grid-template-columns:minmax(150px,240px) 1fr 44px 28px; }
+.hbt .avg { position:absolute; top:-3px; bottom:-3px; border-left:1.5px dashed var(--ink); }
+.stk { display:grid; grid-template-columns:210px 1fr; gap:8px; align-items:center; font-size:.86rem; padding:3px 0; }
+.stb { display:flex; height:20px; gap:2px; }
+.stb i { display:flex; align-items:center; justify-content:center; height:100%; border-radius:3px; }
+.stb em { font-style:normal; color:#fff; font-size:.74rem; font-weight:600; }
+.framing { margin:.4rem 0 0; padding:.2rem 0 .2rem 1rem; border-left:3px solid #C2423A; font:italic 1.12rem/1.5 var(--display); color:var(--ink-2); max-width:44em; }
+.fig { margin:0; } .fig img { width:100%; border:1px solid #EEEEEA; border-radius:6px; background:#fff; } .fig figcaption { font-size:.8rem; color:var(--ink-3); margin-top:4px; }
+.helps { background:var(--accent-soft); border-radius:6px; padding:10px 14px; }
+.foot { font-size:.82rem; color:var(--ink-3); border-top:1px solid var(--rule); padding-top:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a class="brand" href="../">Education working group</a><span class="tag">The Compass of courses · <a href="../boussole/">Version française</a></span></div>
+<nav class="pnav" aria-label="Sections"><a href="#origin">Background and success</a><a href="#ai-now">AI and hiring</a><a href="#ai-courses">Courses and AI</a><a href="#guide">Voice guide</a><a href="#e0">Steps 1 to 5</a><a href="#uni-success">Success by course</a><a href="#uni-selection">Who enters</a><a href="#e5">Jobs and AI</a></nav>
+  <header>
+    <p class="kick">Education working group · Updated 30 November 2026</p>
+    <h1>From Year 8 (5e) to your first job: the numbers at every step</h1>
+    <p class="small" id="en-notice">This is an English translation of the Boussole des formations (French original: <a href="https://politiques-educatives.github.io/boussole/">https://politiques-educatives.github.io/boussole/</a>). Course, occupation and school names come from French official data and are shown in French. <a href="https://politiques-educatives.github.io/boussole/">Version française</a></p>
+    <p class="lead">At every step, you see what pupils really do, how many succeed, what they earn afterwards, and what an artificial intelligence can already do of their work. Choose your route, then your baccalaureate (bac): what follows adapts to your choices.</p>
+    <p class="small">Figures from the Ministry of National Education, the Ministry of Higher Education and published studies. They show a trend, not a certainty. What you enjoy matters just as much: talk to your form tutor (professeur principal).</p>
+    <div class="choice" id="profil-box">
+      <h3>Where are you now?</h3>
+      <div class="chips" id="profil">
+        <button class="chip big" type="button" data-p="college" aria-pressed="false">In lower secondary school (collège)</button>
+        <button class="chip big" type="button" data-p="lycee" aria-pressed="false">In upper secondary school (lycée)</button>
+        <button class="chip big" type="button" data-p="sup" aria-pressed="false">After the bac: keep studying or start work?</button>
+        <button class="chip big" type="button" data-p="tout" aria-pressed="false">Parent or teacher: show everything</button>
+      </div>
+      <p class="small" id="profil-msg"></p>
+    </div>
+
+  </header>
+<div class="part"><p class="kick">Part one</p><h2>Where you start, what you choose, and who gets through</h2></div>
+<blockquote class="framing">To anticipate the distributional effects of AI, we have to foresee how the relative scarcity of certain skills will change. It is a difficult exercise while the limits of the technology are not yet known. We must venture there all the same.</blockquote>
+<section class="card new" id="origin" aria-labelledby="h-or">
+  <h2 id="h-or">From family background to first job: the chain, step by step</h2>
+  <p>Where you start shapes which course you choose, whether you finish it, and which first job you aim for. Here we follow that chain step by step, using the latest official figures. Each step is a fact about groups of students, not a prediction for you.</p>
+  <ol class="chain"><li>Family background shapes the bac. In 2025, among children of managers and professionals who passed the bac, 77.6% took a general bac and 8.5% took a vocational one. For children of manual workers, the shares were 38.5% and 37.7% (DEPP). The bac matters most at university. 81% of new students with the top bac grade move up to year 2 in one year, against 26% with a pass grade. 54% of general bac holders move up in one year, against 14% of vocational bac holders.</li><li>The bac shapes the choice of course. Children of manual workers make up 20.3% of students in two-year BTS courses, against 6.4% in prep classes and 3.7% in engineering schools (2025-26). Grant holders, who come from the least well-off families, make up 39.6% of new students in two-year office management diplomas and 32.6% in accounting, against 11.6% in science prep classes. In university bachelor&#x27;s degrees, they are most common in foreign languages (32.4%), economics (28.8%) and computer science (28.3%), where target jobs are among the most exposed to AI, and least common in sport science (17.9%).</li><li>Family income and course choice go hand in hand with pass rates. In law, 54.5% of students without a grant pass into year 2 in one year, compared with 43.2% of grant holders. Over three or four years, 49.5% get their licence, against 36.5% of grant holders. Across all subjects, the gap is smaller: 51.6% against 46.9% for year 2, and 42.8% against 38.4% for the licence.</li><li>Fewer grant holders reach a master&#x27;s, and AI is changing first jobs. Grant holders make up 49.4% of first-year licence students, but only 31% of master&#x27;s graduates. The drop is steepest in economics and management (from 50.3% to 23.2%) and in law (from 46.0% to 29.1%). Students who leave without a degree, or with a short one, look for entry-level office and sales jobs. That is where hiring of young people has fallen most since 2022 (Part two).</li></ol>
+  <h3>Which bac, by family background</h3>
+  <div id="o-bac"></div>
+  <p class="src">Bac holders of the 2025 session by parent's occupation and type of bac. Source: DEPP, RERS 2026, fiche 8.03, table 4.</p>
+  <h3>Who chooses which bachelor's degree, and how exposed to AI its jobs are</h3>
+  <div id="o-choice-a"></div>
+  <details class="tv"><summary>By type of course</summary><div id="o-choice-c"></div></details>
+  <p class="src">Each circle is a university bachelor&#x27;s degree. Higher up means more grant holders admitted. Further right means the jobs it leads to are more exposed to AI. Within university degrees, the two go together loosely (rank correlation 0.48 across 12 degrees, not statistically significant). Two-year courses show a similar link (0.54 across 13 courses), and take more grant holders overall. Tick the box to add them. Grant holders: share of admitted new bac holders who held a needs-based grant at lycée, Parcoursup 2021 to 2025. Exposure: LIFT (HEC Paris).</p>
+  <h3>Out of 100 students starting a licence, by family income</h3>
+  <div id="o-succ-a"></div>
+  <p class="src">Grant holders get a needs-based grant (bourse sur critères sociaux) awarded on household income. In the open data, this is how family income is measured. Grant holders make up about half of first-year licence students, so this compares the less well-off half with the better-off half. Switch to parent&#x27;s occupation to compare the extremes (top third against bottom fifth), where the gap is wider. Year 2 figures cover students who started a licence in 2023. Licence figures cover students who started in 2020. Source: MESR-SIES, Note Flash 2025-29, national tables.</p>
+  <h3>From first year to master's degree: the share of grant holders</h3>
+  <div id="o-income-pipe"></div>
+  <p class="src">This compares grant holders among students who started a licence in 2023 with grant holders among 2020 master&#x27;s graduates surveyed 30 months later. These are two different groups of students, a few years apart, because the ministry does not publish how many grant holders go from a licence to a master&#x27;s. Masters in teaching (MEEF) are left out, and sport science has no separate master&#x27;s figure. Sources: MESR-SIES, Note Flash 2025-29; MESR, survey of master's graduates (insertion professionnelle des diplômés de master, 2020).</p>
+  <details class="tv"><summary>Master's admissions in 2025 (Mon Master)</summary><div id="o-monmaster"></div><p class="src">Candidates can apply in several disciplines, so candidates per place is an upper bound. Source: RERS 2026, fiche 7.23, table 3 (SIES, Mon Master). Mon Master publishes no data by family background.</p></details>
+  <details class="tv"><summary>By parent's occupation: licence, master's, doctorate</summary><div id="o-levels"></div><p class="src">Share of French university students by parent&#x27;s occupation in 2025-26, where background is known. This compares different groups at each level, not the same students over time. The ministry does not publish how many students move from licence to master&#x27;s by background. Source: RERS 2026, fiche 7.15, table 3 (DEPP, SIES).</p></details>
+  <h3>Step 5: AI exposure of the course chosen, along the income distribution</h3>
+  <p>Grant holders are somewhat more likely than other students to enter courses whose target jobs are among the most exposed to AI. This holds for 41% of grant holders against 35% of other students in university bachelor&#x27;s degrees, and 65% against 57% in two-year BTS and BUT courses. The main reason is the type of course chosen. Some 37% of grant holders enter a two-year course, against 27% of other students, and these courses lead to the most exposed office, accounting and sales jobs. Across all post-bac courses together, the gap is small (47% against 46%).</p>
+  <div id="o-inc-expo"></div>
+  <p class="src">Share of new bac holders admitted (Parcoursup 2021 to 2025) in courses whose target jobs are in the most AI-exposed third (LIFT exposure centile 67 or more), by grant status at lycée.</p>
+  <h3>Step 6: Technical fields, AI and Chinese competition</h3>
+  <p>Family background weighs most on choosing the vocational route in the first place. At the end of Year 10, 52.2% of grant holders are directed towards the vocational route, against 33.3% of other pupils (DGESCO, Repères 2025). Among pupils who pass the bac, 37.7% of manual workers&#x27; children take a vocational bac, against 8.5% of managers&#x27; children (DEPP). Within vocational lycées, the exposure of specialities does not rise steadily with the social position of the lycée. It is just as high in the most advantaged quarter as in the most disadvantaged one. Technical fields face two shocks at once, namely AI in office, accounting and sales specialities, and Chinese import competition in some industrial ones, such as electricity and electronics.</p>
+  <figure class="fig"><img src="figures/tracker-formations-en.png" alt="Bac pro, BTS and post-bac families: AI exposure of target jobs (LIFT centile) against the change in permanent hires of 21 to 29 year olds" loading="lazy"><figcaption>AI exposure of target jobs (LIFT centile) against the change in permanent hires of 21 to 29 year olds, March 2026 against November 2022. Left: vocational bac and BTS specialities (size: final-year pupils); right: post-bac families. Source: LIFT (HEC Paris), Boussole.</figcaption></figure>
+  <div class="two"><figure class="fig"><img src="figures/chine-familles-en.png" alt="Chinese imports per worker, by technical family" loading="lazy"><figcaption>Rise in imports from China 2018-2024 per worker in the industries each technical family leads to (manufacturing average = 1). Comext; China shock 2 paper.</figcaption></figure>
+  <figure class="fig"><img src="figures/cartes-deux-chocs-en.png" alt="Maps: share of vocational pupils in AI-exposed specialities, and exposure of the employment area to Chinese imports" loading="lazy"><figcaption>Left: share of final-year vocational pupils in specialities where AI can do 40% or more of the tasks of first jobs (Hosseini and Lichtinger, 2026), by employment area. Right: the area's exposure to Chinese imports (centile of 287 areas). <a href="#carte">Open the interactive map of lycées</a>.</figcaption></figure></div>
+  <div class="tblw" id="o-voc-ips"></div>
+  <p class="src">Final-year vocational pupils (rentrée 2023) by IPS quarter of their lycée (DEPP, IPS 2022); speciality exposure: LIFT centile of target jobs; China: industries at 1.2 times the manufacturing average or more.</p>
+  <h3>Step 7: What to do</h3>
+  <div class="helps"><p>We propose an information campaign in schools and universities, aimed first at pupils without a network. Information works when it is targeted and personal. In the United States, personalised information costing about 6 dollars per pupil raised enrolment of high-achieving low-income pupils in selective colleges by 46% (Hoxby and Turner, 2013). In France, two meetings with the parents of struggling Year 10 pupils cut grade repetition and dropout by 25% to 40% (Goux, Gurgand and Maurin, 2017). Information alone is not always enough, though. In Bogotá, a general presentation in over 100 public schools changed neither enrolment nor grades (Bonilla, Bottan and Ham, 2017). That is why the information must be specific to each course: we propose to show beginner hiring, AI exposure and first-year success for every course in Affelnet and Parcoursup.</p></div>
+  <div class="caveat"><p>How to read this chain. Each step is a fact, not a cause, and each step uses figures from different groups of students. Also, AI exposure describes the jobs a course leads to, not what will happen to its graduates. Tracking the same students by household income from their course choice to their first job and its AI exposure would need restricted administrative data, which is not open. Even so, the chain shows where support would matter most: before the bac, when choosing a course, and in the first year.</p></div>
+  <div class="helps"><p>What you can do with this. Check a course&#x27;s first-year figures before choosing it, not just its reputation. If no one at home can help you find a placement or explain how a course works, ask early. Speak to your form tutor, the school&#x27;s guidance psychologist, or Claire below. Work experience is unevenly shared because placements often come through parents&#x27; contacts. Courses with real placements or work-study from the first years help most. Universities like Waterloo in Canada, and French business schools, already place students from year one.</p></div>
+  <p class="src"><a href="variants.html">Other ways of drawing these two charts</a></p>
+</section>
+
+<div class="part"><p class="kick">Part two</p><h2>What AI is already changing for young people</h2></div>
+<section class="card new" id="ai-now" aria-labelledby="h-ai">
+  <h2 id="h-ai">Hiring of young people is falling in the jobs most exposed to AI</h2>
+  <div class="hero">
+    <div class="hi"><b>−30%</b><span>permanent hires of 21 to 29 year olds, most exposed fifth of jobs, March 2026 against November 2022</span></div>
+    <div><b>−8%</b><span>the same, least exposed fifth</span></div>
+    <div><b>21.0%</b><span>unemployment of 15 to 24 year olds, Q3 2026 (19.3% a year earlier)</span></div>
+  </div>
+  <p>French firms have slowed down hiring without mass lay-offs. This slowdown hits the jobs where AI can do the most tasks. Between November 2022 and March 2026, permanent-contract (CDI) hires of 21 to 29 year olds fell 30% in the fifth of jobs most exposed to AI, compared with 8% in the least exposed fifth (LIFT, HEC Paris). Before 2022, the two groups moved together. Unemployment for 15 to 24 year olds reached 21.0% in the third quarter of 2026, up from 19.3% a year earlier (Insee).</p>
+  <div class="ctl"><label><input type="checkbox" id="lift-all"> Show all five fifths</label></div>
+  <div class="legend"><span><i style="background:#2F5DB8"></i>Least exposed fifth</span><span><i style="background:#C2423A"></i>Most exposed fifth</span><span><i style="background:#B9B7B0"></i>Middle fifths</span></div>
+  <div id="ch-lift-line"></div><div id="tv-lift-line"></div>
+  <div class="src">Each line shows one fifth of private-sector employees, ranked by how much of their job&#x27;s tasks AI could do. It shows the smoothed trend and the change since November 2022. The dashed line marks the launch of ChatGPT. These figures are descriptive: the data do not prove that AI caused the fall.</div>
+  <div class="two"><div><h3>By fifth of exposure, 21 to 29 year olds</h3><div id="ch-lift-fifths"></div><p class="src">Fixed-term hires (CDD) rose 7% in the least exposed fifth and fell 14% in the most exposed. Firms are not swapping permanent posts for short contracts. They are simply hiring less in exposed jobs altogether.</p></div>
+  <div><h3>By age, March 2026</h3><div id="ch-lift-age"></div><p class="src">The fall is as big for 30 to 49 year olds as it is for 21 to 29 year olds, and smaller after 50. What is falling is hiring into exposed jobs. Young people are hit hardest because they rely on hiring to get a first job, whereas older workers already have one.</p></div></div>
+  <h3>What AI could do, and what people already use it for</h3>
+  <div id="ch-lift-scatter"></div><div id="tv-lift-scatter"></div>
+  <p class="src">Exposure measures what AI could do in a job&#x27;s tasks. Observed use measures what people already ask Gemini to do. The two go together: accounts clerks and secretaries score high on both, while care assistants and bricklayers score low on both. Circle size shows the number of employees.</p>
+  <h3>Who works in these jobs</h3>
+  <div class="tblw" id="tb-lift-profile"></div>
+  <p class="src">The most exposed fifth is younger and has more women than the least exposed. These are office, sales and service jobs where many young people, and many young women, start out.</p>
+  <p class="src">Source: LIFT (HEC Paris), tracker of occupations exposed to generative AI, delivery of 24 November 2026, data to March 2026, CC BY 4.0, <a href="https://heclift.github.io/website/data/ai-trackers/metiers-exposes/">heclift.github.io</a>; private-sector employees ranked into fifths by their occupation's exposure index. Unemployment: Insee. Descriptive, not a forecast; the cause is not established (Banque de France, 2026). In the United States, where adoption is faster, employment of 22 to 25 year olds is already falling in the most exposed occupations (Brynjolfsson, Chandar and Chen, 2025).</p>
+</section>
+<section class="card new" id="ai-courses" aria-labelledby="h-aic">
+  <h2 id="h-aic">Which courses lead to these jobs?</h2>
+  <p>For each course, the Boussole lists the jobs it leads to and checks the LIFT tracker for those jobs. For university computer science, permanent hires of 21 to 29 year olds in the target jobs fell 39%. For nursing, they fell 3%. This describes the jobs today, not what will happen to the course&#x27;s graduates.</p>
+  <div class="chips" id="courses-chips"></div>
+  <div id="ch-courses"></div><div id="tv-courses"></div>
+  <p class="src">Change in permanent hires of 21 to 29 year olds, March 2026 against November 2022, in the occupations each course leads to, weighted by employees. Source: LIFT (HEC Paris); course-to-occupation links: Boussole des formations, GT Éducation.</p>
+</section>
+<section class="card guide" id="guide" aria-labelledby="h-guide">
+  <h2 id="h-guide">Talk it through with Claire, the voice guide</h2>
+  <p>Claire is a voice guide. Tell her your school year, what you enjoy and roughly where you live. She will ask a few questions, open the course cards on this page, find real Parcoursup courses near you and explain what the numbers mean. She is a prototype and can make mistakes, so she does not replace your form tutor or the school&#x27;s guidance psychologist.</p>
+  <div class="guide-form">
+    <label>I am<select id="t-prof"><option value="pupil">a pupil</option><option value="parent">a parent</option><option value="teacher">a teacher</option></select></label>
+    <label>School year<select id="t-year"><option value="unknown">Choose</option><option>Year 7 (6e)</option><option>Year 8 (5e)</option><option>Year 9 (4e)</option><option>Year 10 (3e)</option><option>Year 11 (seconde)</option><option>Year 12 (première)</option><option>Year 13 (terminale)</option><option>After the bac</option></select></label>
+    <label>What I enjoy<input id="t-int" placeholder="maths, drawing, helping people"></label>
+    <label>Town or département<input id="t-place" placeholder="Lyon"></label>
+  </div>
+  <div id="tutor-slot"></div>
+  <p class="src">Voice by ElevenLabs. Speak to Claire only if you agree to the conversation being processed by ElevenLabs; do not give your name, address or school.</p>
+</section>
+<div class="part"><p class="kick">Part three</p><h2>Step by step, from Year 8 to your first job</h2></div>
+
+
+  <section class="card" id="e0" aria-labelledby="h0-">
+    <div class="step-h"><span class="step-n">1</span><h2 id="h0-">From Year 8 to Year 10 (5e to 3e): explore before you choose</h2></div>
+    <p>You choose your route at 15, at the end of Year 10 (3e). Before that, there is nothing to choose: you have three years to explore occupations, schools and courses. Nobody should put you into a track in Year 8 (5e) or Year 9 (4e).</p>
+    <div class="years">
+      <div><h3>In Year 8 (5e)</h3><ul>
+        <li>Explore families of occupations: health, industry, digital, sales, construction, social work.</li>
+        <li>Talk to your family about what the adults around you do, and about what you enjoy.</li>
+        <li>Note the subjects where you are making progress, not only your marks.</li>
+      </ul></div>
+      <div><h3>In Year 9 (4e)</h3><ul>
+        <li>Go to the open days of a general lycée and of a vocational lycée.</li>
+        <li>Look at what becomes of the pupils of each course: <a href="#debouches" data-go="affelnet">outcomes of each course</a>.</li>
+        <li>Ask your questions to your form tutor and to the National Education psychologist at your collège.</li>
+      </ul></div>
+      <div><h3>In Year 10 (3e)</h3><ul>
+        <li>Do your one-week observation placement in an occupation that intrigues you.</li>
+        <li>Compare the lycées and specialisms near you (<a href="#carte">map of vocational lycées</a>).</li>
+        <li>Make your choices on Affelnet in the spring: this is where you choose your route.</li>
+      </ul></div>
+    </div>
+    <div class="parents">
+      <h3>For parents</h3>
+      <ul>
+        <li><b>What to ask a lycée</b>: how many pupils are in work 6 months later, how many continue their studies, where the placements take place, and how you can change route along the way.</li>
+        <li><b>What to ask the collège</b>: a meeting with the form tutor (professeur principal) as early as Year 9 (4e), without waiting for the Year 10 (3e) class council.</li>
+        <li><b>Where to look</b>: the <a href="#debouches" data-go="affelnet">outcomes search</a> on this page (InserJeunes and InserSup figures, course by course), the <a href="https://www.onisep.fr/">Onisep</a> website, lycée open days.</li>
+      </ul>
+    </div>
+    <p class="small"><b>Why inform early and choose at 15.</b> Informing parents works: two meetings with the parents of struggling Year 10 (3e) pupils cut grade repetition and dropping out by 25 to 40% (Goux, Gurgand and Maurin, 2017, <i>Economic Journal</i>). Sorting pupils too early increases inequality: in Finland, postponing the choice of track from age 11 to age 16 reduced the link between parents' income and their children's income by 23% (Pekkarinen, Uusitalo and Kerr, 2009, <i>Journal of Public Economics</i>). Comparisons between countries point the same way (Hanushek and Woessmann, 2006).</p>
+  </section>
+
+  <section class="card" id="e1" aria-labelledby="h1-">
+    <div class="step-h"><span class="step-n">2</span><h2 id="h1-">At the end of Year 10 (3e), where do pupils go?</h2></div>
+    <div class="bars">
+      <div class="barrow"><div class="lab"><span>General and technological seconde (lycée)</span><b>61.4%</b></div><div class="track"><i style="width:61.4%"></i></div></div>
+      <div class="barrow"><div class="lab"><span>Vocational seconde (bac pro, 3 years)</span><b>19.1%</b></div><div class="track"><i style="width:19.1%"></i></div></div>
+      <div class="barrow"><div class="lab"><span>First year of a CAP (vocational certificate, 2 years)</span><b>5.8%</b></div><div class="track"><i style="width:5.8%"></i></div></div>
+      <div class="barrow"><div class="lab"><span>Other: repeating the year, apprenticeship, other courses</span><b>13.7%</b></div><div class="track"><i style="width:13.7%;background:var(--ink-3)"></i></div></div>
+    </div>
+    <p class="small">Year 10 (3e) pupils at the start of the 2025 school year (DEPP, information note 25.59). When pupils ask for the general and technological seconde as their first choice, they get it in 87% of cases; for the vocational route, 58% (DGESCO, Repères 2025). One pupil in fifteen (6.8%) chooses an apprenticeship straight after Year 10 (3e).</p>
+    <p class="golink"><a href="#debouches" data-go="affelnet">See the outcomes of each bac pro and CAP, lycée by lycée (Affelnet)</a></p>
+    <div class="choice">
+      <h3>Choose your route</h3>
+      <div class="chips" id="voie">
+        <button class="chip big" type="button" data-v="gt" aria-pressed="false">General and technological lycée</button>
+        <button class="chip big" type="button" data-v="pro" aria-pressed="false">Vocational lycée: bac pro or CAP</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="carte" aria-labelledby="h-carte">
+    <div class="step-h"><span class="step-n">⌖</span><h2 id="h-carte">The vocational route near you: lycées, local industries, AI and Chinese competition</h2></div>
+    <p class="small">Each dot is a lycée that prepares a vocational baccalaureate (bac pro) or a CAP; each area is a local labour market area (zone d'emploi). Tap a lycée to see its specialisms (final-year pupils, employment 6 months later, share of tasks that AI can do, Chinese competition on the factories where these graduates work) and the main industries around it. Tap an area to see its industry and its lycées.</p>
+    <details class="why-cn"><summary><b>Why look at China?</b></summary>
+      <ul class="small">
+        <li><b>What France buys from China has changed in nature.</b> For manufactured goods, it rose from €29 billion in 2018 to €42 billion in 2024 (+45% in current euros, about +7% once corrected for prices and the dollar). The rise is concentrated: ten products account for 43% of it, first batteries (from €0.2 billion to €1.6 billion), electrical equipment (from 0.7 to 1.8), household appliances (from 1.5 to 2.3) and electronic components, including solar cells (from 0.4 to 1.1).</li>
+        <li><b>These are the factories where graduates of the industrial vocational route work.</b> The electrical and electronics industries, where the BTS (two-year higher technician diploma) and BUT (university technology bachelor) graduates of the sector go, receive 3.9 times the average rise of manufacturing per employee; those where the fashion and textile bac pro graduates go, 1.4 times. 19,900 final-year bac pro or CAP pupils (11%) are preparing an industrial specialism. AI, for its part, affects these specialisms little (1.3 tasks out of 10 on average, against 2.8 in the others): the two risks do not weigh on the same pupils.</li>
+        <li><b>The first China shock cost jobs.</b> In the 2000s, $1,000 of additional Chinese imports per worker reduced manufacturing employment growth in a local labour market area (zone d'emploi) by 6.2 points over six years (Malgouyres, 2017). But firms that bought cheaper Chinese parts did hire (Aghion et al., 2023).</li>
+        <li><b>For the second shock, no loss has yet been established.</b> Private-sector manufacturing employment rose from 2.70 to 2.80 million between 2017 and 2024 (Urssaf), and the gap between more and less exposed areas has been small since 2018 and follows earlier trends. Ongoing work cannot yet isolate an effect of these imports on employment. The map therefore shows a risk to watch when choosing a specialism, not an observed loss.</li>
+      </ul>
+    </details>
+    <div class="lp-tools">
+      <label class="small" for="lp-layer">Colour by</label>
+      <select id="lp-layer"><option value="cn">Chinese competition on the area's industry (2018-2024)</option><option value="ai">AI: share of the area's pupils in specialisms where AI can do at least 4 tasks out of 10</option><option value="mfg">Weight of industry in the area's employment</option></select>
+      <label class="small" for="lp-spec">Specialism</label>
+      <select id="lp-spec"><option value="">All specialisms</option></select>
+      <input id="lp-q" type="search" placeholder="Your town or your lycée" list="lp-dl" aria-label="Town or lycée"><datalist id="lp-dl"></datalist>
+    </div>
+    <div class="lp-legend" id="lp-legend"></div>
+    <div class="map-wrap">
+      <svg id="lp-svg" role="img" aria-label="Map of local labour market areas (zones d'emploi) and vocational lycées"></svg>
+      <div id="lp-panel"><p class="small">Choose a lycée or an area on the map, or search for your town.</p></div>
+    </div>
+    <p class="src" id="lp-src"></p>
+    <p class="golink"><a href="#debouches" data-go="affelnet">Search for a lycée and its outcomes (Affelnet)</a></p>
+  </section>
+
+  <section class="card" id="e2" aria-labelledby="h2-">
+    <div class="step-h"><span class="step-n">3</span><h2 id="h2-">Which bac?</h2></div>
+    <div class="tiles">
+      <div class="tile"><div class="num">80%</div><div class="lab">of a generation obtains the bac (2025)</div></div>
+      <div class="tile"><div class="num">43 · 16 · 21</div><div class="lab">% of a generation: general · technological · vocational bac</div></div>
+      <div class="tile"><div class="num">96 · 90 · 84</div><div class="lab">% exam pass rate in 2026: general · technological · vocational</div></div>
+    </div>
+    <p class="small">DEPP, final results 2025 (note 26.05) and provisional results of June 2026 (note 26.33).</p>
+    <div class="choice" id="bac-choice">
+      <h3 id="bac-title">Choose your bac</h3>
+      <div class="chips" id="bac"></div>
+      <div id="bac-detail"></div>
+    </div>
+    <p class="golink"><a href="#debouches" data-go="psup">See the outcomes of each course after the bac (Parcoursup)</a></p>
+  </section>
+
+  <section class="card" id="e3" aria-labelledby="h3-">
+    <div class="step-h"><span class="step-n">4</span><h2 id="h3-">After the bac: which course?</h2></div>
+    <p id="e3-intro" class="small"></p>
+    <div class="tools">
+      <label for="q" hidden>Search</label>
+      <input id="q" type="search" placeholder="Search (French terms): infirmier (nurse), droit (law), informatique (computing), cuisine (cooking)…">
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="list" id="list"></div>
+    <p class="small" id="count"></p>
+    <p class="golink"><a href="#debouches" data-go="psup">Search for a specific course and its outcomes (Parcoursup)</a></p>
+  </section>
+
+  <section class="card" id="debouches" aria-labelledby="h-deb">
+    <div class="step-h"><span class="step-n">⌕</span><h2 id="h-deb">Each course and its outcomes</h2></div>
+    <p>Before making your choices, look at what becomes of the pupils of the specific course: how many are in work, how many continue their studies, how much they earn. Search for an institution, a town or a course.</p>
+    <div class="chips" id="dsel" role="group" aria-label="Platform">
+      <button class="chip" type="button" data-k="affelnet" aria-pressed="false">Affelnet · after Year 10 (3e)</button>
+      <button class="chip" type="button" data-k="psup" aria-pressed="true">Parcoursup · after the bac</button>
+      <button class="chip" type="button" data-k="master" aria-pressed="false">Mon Master · after the bachelor's degree (licence)</button>
+    </div>
+    <div class="tools"><label for="dq" hidden>Institution, town or course</label><input id="dq" type="search" placeholder="Institution, town or course (French names): Lyon informatique, BTS Rennes, droit Lille…"></div>
+    <div class="dres" id="dres"></div>
+    <p class="small" id="dnote"></p>
+  </section>
+
+  <section class="card" id="e4" aria-labelledby="h4-">
+    <div class="step-h"><span class="step-n">5</span><h2 id="h4-">Succeeding in the first year, then in the degree</h2></div>
+    <p>This is the step that pupils forget most often. In the licence (bachelor's degree at university), only half of new bac holders move up to the second year at the first attempt, and four in ten have the degree in three or four years. It all depends on the bac and on the grade.</p>
+    <div class="twrap"><table class="t">
+      <tr><th>Course</th><th class="n">Move up to year 2</th><th class="n">Get the degree</th><th class="n">General bac</th><th class="n">Technological bac</th><th class="n">Vocational bac</th></tr>
+      <tr><td>Licence (university, 3 years)</td><td class="n">49%</td><td class="n">40% in 3 or 4 years</td><td class="n">46%</td><td class="n">14%</td><td class="n">6.5%</td></tr>
+      <tr><td>BTS (2 years)</td><td class="n">n/a</td><td class="n">75% at the exam</td><td class="n">84%</td><td class="n">76%</td><td class="n">65%</td></tr>
+      <tr><td>BUT (3 years)</td><td class="n">n/a</td><td class="n">55% in 3 years</td><td class="n" colspan="3"></td></tr>
+      <tr><td>Science preparatory classes (CPGE, 2 years)</td><td class="n">n/a</td><td class="n">70% in an engineering school 4 years after entry</td><td class="n" colspan="3"></td></tr>
+      <tr><td>Medicine (PASS and LAS)</td><td class="n">37% without losing a year</td><td class="n">n/a</td><td class="n" colspan="3"></td></tr>
+    </table></div>
+    <p class="small">Licence: 2023 bac holders enrolled in the first year (move-up) and 2020 bac holders (degree), SIES, Note Flash 2025-29; with a very good grade (mention très bien) at the bac, 70% get the licence in 3 or 4 years, with a pass grade, 22%. BTS: 2024 session, RERS 2025 (8.10). BUT: 2021 bac holders, SIES. Preparatory classes: SIES, November 2025. Medicine: 2020 reform, SIES. The cards in step 4 give these figures family by family, and according to your specialisms.</p>
+    <p class="golink"><a href="#debouches" data-go="psup">See employment after each licence, BUT or BTS, institution by institution</a></p>
+  </section>
+
+  
+<section class="card new" id="uni-success" aria-labelledby="h-us">
+  <h2 id="h-us">Course by course: who moves up, who finishes, and what AI changes in the target jobs</h2>
+  <p>Before looking at AI, there is a simpler question: will you finish the course? Each row shows the share of new bac holders who pass into year 2 on their first try (open circle) and the share who get the degree (filled circle). On the right, you see the AI exposure of the course&#x27;s target jobs out of 100, and the change in permanent hires of 21 to 29 year olds in those jobs. In university computer science, 43% pass into year 2 in one year and 35% get the licence, while hires in the target jobs fell 39%.</p>
+  <div class="ctl" id="succ-sort">Sort by <button type="button" class="chip" data-s="dip">degree</button><button type="button" class="chip" data-s="l2">year 2</button><button type="button" class="chip" data-s="expo">AI exposure</button></div>
+  <div class="legend"><span><i style="background:#fff;border:2px solid #2F5DB8;box-sizing:border-box"></i>Move up to year 2 in one year</span><span><i style="background:#2F5DB8"></i>Degree in 3 or 4 years (DUT: diploma)</span><span>Right: exposure of target jobs /100 · change in permanent hires, 21-29</span></div>
+  <div id="ch-success"></div><div id="tv-success"></div>
+  <h3>The latest national figures, by broad discipline</h3>
+  <p class="src">These are the latest course-by-course figures published as open data (licence: students entering in 2012 and 2014; DUT: 2013 and 2014). Below are the ministry&#x27;s latest national figures by broad subject, for students entering a licence in 2023 (year 2) and 2020 (degree). Your bac grade matters more than the subject. In law, 15% of pass-grade bac holders get the licence in three or four years, compared with 81% of those with a very good grade.</p>
+  <div class="tblw" id="tb-nat"></div>
+  <p class="src">Sources: MESR-SIES, open data « Parcours et réussite des bacheliers en licence » and « en DUT »; SIES, Note Flash 2025-29; LIFT (HEC Paris). Courses are grouped into the Boussole's families.</p>
+</section>
+<section class="card new" id="uni-selection" aria-labelledby="h-sel">
+  <h2 id="h-sel">Who enters which course? Background of admitted students, 2021 to 2025</h2>
+  <p>Who gets into each course? For every course, Parcoursup publishes the background of the students it admits. From 2021 to 2025, 23.5% of admitted new bac holders had a needs-based grant (bourse). In two-year office management diplomas, which lead to some of the jobs most exposed to AI, 39.6% had a grant, and 81.6% came from a vocational or technological bac. In science preparatory classes, 11.6% had a grant and 39.8% held the top bac grade.</p>
+  <div class="chips" id="sel-chips"></div>
+  <div class="legend" id="sel-legend"></div>
+  <div id="ch-selection"></div><div id="tv-selection"></div>
+  <p>Across all courses, the link between AI exposure and the share of grant holders is weak (rank correlation 0.22). The clear pattern is in short courses. The most exposed two-year diplomas in office work, accounting, banking and sales take in more grant holders and more vocational bac holders than average. Prep classes and engineering schools are also exposed, but take in very few. Grant holders are more often in exposed courses that offer the fewest ways around the entry-level tasks AI does well. Because the share of grant holders fell across all courses in 2025 (from 24.0% to 20.4%), you should compare courses within the same year rather than between 2024 and 2025.</p>
+  <div class="tblw" id="tb-sel-trend"></div>
+  <p class="src">Source: Parcoursup open data, sessions 2021 to 2025 (admitted students by course), Ministry of Higher Education, Licence Ouverte; courses grouped into Boussole families with the Boussole's rules; families with at least 5,000 new bac holders admitted over the five years. Grant holders, bac type and grade are among admitted new bac holders; women among all admitted. Exposure: LIFT (HEC Paris). Descriptive.</p>
+</section>
+<section class="card" id="e45" aria-labelledby="h45-">
+    <div class="step-h"><span class="step-n">6</span><h2 id="h45-">After the licence: continue to a master's or start work?</h2></div>
+    <p>Today, almost all graduates of a general licence continue their studies, and those who stop find a job less often than after a master's. But a vocational licence (licence professionnelle) or a master's taken as a work-study apprenticeship (alternance) does as well as the average master's, or better.</p>
+    <div class="tiles" id="mtiles"></div>
+    <p class="small" id="mtiles-src"></p>
+    <h3>Your licence: stop or continue?</h3>
+    <div class="tools"><label for="lsel" hidden>Your licence</label><select id="lsel"><option value="">Choose your licence…</option></select></div>
+    <div id="lres"></div>
+    <h3>Each master's and its outcomes</h3>
+    <p>A master's is not a guarantee: two and a half years after graduating, one master's in ten has fewer than 49% of graduates in salaried employment in France, and one in ten more than 86% (median: 71%). Before choosing, look at the specific master's, not the average.</p>
+    <div class="tools"><label for="mq" hidden>Master's or university</label><input id="mq" type="search" placeholder="Search for a master's or a university (French names): droit des affaires, Lyon, informatique…" style="flex:1;min-width:240px"></div>
+    <div class="twrap" id="mres"></div>
+    <p class="small" id="mnote"></p>
+<p class="golink"><a href="#debouches" data-go="master">Search for a master's in the outcomes search (Mon Master)</a></p>
+    <h3>Looking for a first job or a work-study placement</h3>
+    <p class="small">Job offers for young people, including jobs open with a licence: <a href="https://www.1jeune1solution.gouv.fr/">1jeune1solution</a> (State); master's and licence work-study placements, paid and often followed by a job offer: <a href="https://labonnealternance.apprentissage.beta.gouv.fr/">La bonne alternance</a>; entry-level managerial offers: <a href="https://www.apec.fr/">Apec</a>; all offers: <a href="https://candidat.francetravail.fr/offres/recherche">France Travail</a>.</p>
+  </section>
+
+  <section class="card" id="e5" aria-labelledby="h5-">
+    <div class="step-h"><span class="step-n">7</span><h2 id="h5-">Finding a job, and what AI changes</h2></div>
+    <div class="tiles">
+      <div class="tile"><div class="num">27 · 43 · 59</div><div class="lab">% in work 6 months after leaving: CAP · bac pro · BTS (2023 leavers)</div></div>
+      <div class="tile"><div class="num">76%</div><div class="lab">of vocational licence (licence professionnelle) graduates in work at 6 months</div></div>
+      <div class="tile"><div class="num">60%</div><div class="lab">of master's graduates in work at 6 months (83% of vocational licences at 12 months)</div></div>
+      <div class="tile"><div class="num">21.6%</div><div class="lab">unemployment among 15-24 year olds in France in mid-2026, against 7.5% for 25-49 year olds</div></div>
+    </div>
+    <p class="small">DEPP, InserJeunes (RERS 2025, 8.19); MESR, InserSup (RERS 2025); Insee, 2nd quarter 2026.</p>
+    <h3>What AI is already changing</h3>
+    <p>Since ChatGPT arrived at the end of 2022, firms have been hiring fewer 21 to 29 year olds on permanent contracts (CDI) in occupations where AI can do many things.</p>
+    <div class="bars" id="bars"></div>
+    <p class="small">Change in permanent-contract (CDI) hires of 21-29 year olds, November 2022 to March 2026 (Palladino, Bergeaud, Bertheau, Bunel and Degos, HEC Paris and Banque de France, 2026). On each card, "AI can do x tasks out of 10" measures the share of the tasks of the first jobs that an AI can do almost on its own today (Hosseini and Lichtinger, Harvard, 2026). This is not a forecast: in France, the most exposed courses (accounting, computing) still place graduates very well.</p>
+<p class="golink"><a href="#debouches" data-go="psup">Compare the outcomes of each course</a></p>
+    <h3>What protects</h3>
+    <p class="small">Maths and human contact at the same time (Deming, 2017); an occupation made of several tasks, decisions and responsibilities rather than of an isolated task (Garicano, 2026); a broad education that teaches you how to learn (Deming, 2025).</p>
+  </section>
+
+  <section class="card" id="words" aria-labelledby="h-words">
+    <h2 id="h-words">Words to know</h2>
+    <div class="words">
+      <div><b>The bac</b>: the end-of-lycée exam, at 18. General (specialisms of your choice), technological (series: STMG, STI2D, ST2S…) or vocational (an occupation).</div>
+      <div><b>Specialisms</b>: in the general bac, you choose 3 subjects in the first year (première) and keep 2 in the final year (terminale). This choice weighs on the courses that will accept you afterwards.</div>
+      <div><b>BTS and BUT</b>: 2 or 3 years after the bac, in a lycée or a university technology institute (IUT), to learn a specific occupation.</div>
+      <div><b>The licence</b>: 3 years at university. <b>The master's</b>: 2 more years, so 5 years in all.</div>
+      <div><b>The prépa (preparatory classes, CPGE)</b>: 2 very intense years after the bac to enter a grande école (engineering, business, humanities).</div>
+      <div><b>Affelnet</b>: the software that assigns you to a lycée at the end of Year 10 (3e). <b>Parcoursup</b>: the website where, in the final year, you apply for your courses.</div>
+      <div><b>"Find a job"</b>: the share of graduates in salaried employment in France 30 months after graduating (InserSup 2026, 2021 graduates), or 6 months after for bac pro (InserJeunes).</div>
+      <div><b>"AI can do"</b>: the share of the tasks of the first jobs that an AI can do almost on its own today (Harvard, 2026).</div>
+    </div>
+  </section>
+
+  <details>
+    <summary>How the compass is calculated</summary>
+    <p>Each family of courses is linked to the first jobs of its graduates. The grade from A to E comes half from the share of tasks that AI can already do almost on its own (Hosseini and Lichtinger, Harvard, 2026: 19,000 tasks in 920 occupations, AI capabilities of December 2025, US occupations matched to French occupations), a quarter from the type of occupation (isolated tasks, linked tasks, relationships and responsibilities: Garicano, 2026) and a quarter from the product maths × human contact (Deming, 2017), these last two coded by hand.</p>
+    <ul>
+      <li><strong>Who enters</strong>: Parcoursup 2025, accepted offers by pair of general-bac specialisms (MESR, dataset "specialist subjects of general bac holders").</li>
+      <li><strong>Success</strong>: SIES, Note Flash 2025-29 (move-up to year 2 for 2023 bac holders, licence in 3 or 4 years for 2020 bac holders, by broad field and by pair of specialisms) and national cohorts by type of licence and BUT; for BTS, DEPP (see step 5). The figures by pair describe who succeeds, not the effect of a specialism on its own.</li>
+      <li><strong>Work</strong>: InserSup 2026_S1 (salaried employment and median net salary 30 months after graduating, at the level indicated, 2021 graduates; no figure by family for BTS and BUT, which have no national line in InserSup); InserJeunes (bac pro, employment at 6 and 12 months, average of lycées 2021-2024); Métiers 2030 (France Stratégie and Dares, employment growth of the family's occupations).</li>
+      <li><strong>Chinese competition</strong> (industrial courses: industry and mechanics, electricity and electronics in BTS and BUT, laboratory, bac pro in industrial maintenance, machining and boilermaking, fashion and textiles, wood): rise in French imports from China between 2018 and 2024 in the industries where these graduates work, relative to French employment in these industries in 2015-2017 (Comext, Eurostat; Urssaf), compared with the industry average. For each training location, exposure of its local labour market area (zone d'emploi) following the method of Autor, Dorn and Hanson (2013), ranked among the 287 areas of mainland France; industrial classes with fewer than 10,000 employees take the value of their group, to prevent a small industry (batteries, 2,700 employees) from weighing too heavily. This is a measure of exposure, not a proven effect on employment.</li>
+      <li><strong>The target occupations</strong>: median net salary of employees in each occupation, all ages (Dares and France Travail, tensions 2024, table B; Insee, Labour Force Survey 2024), as an employment-weighted average when the course leads to several occupations; planned hires excluding seasonal jobs (France Travail, BMO 2026; the France Travail catchment areas are linked to local labour market areas (zones d'emploi) by the name of their town, otherwise the figure is that of the département); vacancies and young entrants per year, occupation by occupation (France Stratégie and Dares, Les métiers en 2030, projection 2019-2030 published in 2022); salary quartiles at the start (InserSup 2026_S1, 2021 graduates); later, income at 3 and 6 years by level of qualification (Céreq, Génération 2017). The occupations of each family are chosen by hand; those of the CAP and bac pro specialisms come from the ROME records. Detail: <code>scripts/build_marche.py</code>.</li>
+      <li><strong>Updates</strong>: the figures by course (Parcoursup, InserSup, InserJeunes) are published once a year: Parcoursup after each campaign, InserSup twice a year but with graduates followed for two and a half years, so figures that describe the cohorts of two to three years ago. They cannot be tracked in real time. The national indicators (youth unemployment, job offers asking for AI) change every quarter.</li>
+      <li><strong>Courses</strong>: Parcoursup 2025, <span id="psup-count"></span>; vocational lycées 2023-2024.</li>
+      <li><strong>Outcomes of each course</strong>: InserSup 2026_S1 (licences and BUT by university and subject, schools), InserJeunes cumulated 2023-2024 (BTS, bac pro and CAP by lycée and specialism), master's by university (InserSup). Each card says at what level the figure is measured: the course, the institution, or the whole of France. When a course has too few leavers, the sources do not publish its figure: the card then shows the closest figure, and says so.</li>
+    </ul>
+    <p>Limits: that AI "can do" a task does not mean the occupation will disappear. In Denmark, no effect on wages can yet be seen. The number of years after the bac is indicative.</p>
+    <p class="src">Sources: Hosseini, S. M. and G. Lichtinger (2026), "Generative AI and Occupational Entry Barriers: The Labor Supply Channel of Technological Change", Harvard University, <a href="https://papers.ssrn.com/abstract=6059674">SSRN 6059674</a>, data <a href="https://github.com/s-mahdihosseini/GenAI_Expertise">GenAI_Expertise</a>; Palladino et al. (2026), <a href="https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf">LIFT WP 2026-02</a>; Deming (2017), <a href="https://scholar.harvard.edu/sites/scholar.harvard.edu/files/ddeming/files/deming_socialskills_qje.pdf">The Growing Importance of Social Skills</a>; Deming (2025), <a href="https://forklightning.substack.com/p/shorting-the-ai-jobs-apocalypse">Shorting the AI jobs apocalypse</a>; Garicano, Li and Wu (2026), Messy Jobs; DEPP, notes 25.59, 26.05, 26.06, 26.33 and <a href="https://www.education.gouv.fr/sites/default/files/2025-09/rers2025-chapitre-8-version-corrig-e-le-25-septembre-2025-441735.pdf">RERS 2025, chapter 8</a>; SIES, <a href="https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2025-11/nf-sies-2025-29-38293.pdf">Note Flash 2025-29</a>; MESR, <a href="https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-insersup">InserSup</a>, <a href="https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-parcoursup">Parcoursup 2025</a> and <a href="https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-parcoursup-enseignements-de-specialite-bacheliers-generaux-2">specialisms</a>; DEPP, <a href="https://data.education.gouv.fr/explore/dataset/fr-en-inserjeunes-lycee_pro">InserJeunes</a>. <a href="https://politiques-educatives.github.io/boussole/v1/">Previous version of the compass</a>.</p>
+  </details>
+<p class="foot">Boussole des formations, GT Éducation, November 2026. Data and method: <a href="https://politiques-educatives.github.io/boussole/">French version</a>. New sections built on 30 November 2026 from the LIFT tracker (HEC Paris, CC BY 4.0), Parcoursup 2021 to 2025 and MESR-SIES open data.</p>
+</div>
+<script src="https://politiques-educatives.github.io/boussole/data.js"></script>
+<script src="https://politiques-educatives.github.io/boussole/projections.js"></script>
+<script src="https://politiques-educatives.github.io/boussole/reussite.js"></script>
+<script src="https://politiques-educatives.github.io/boussole/masters.js"></script>
+<script src="https://politiques-educatives.github.io/boussole/chinashock.js"></script>
+<script src="https://politiques-educatives.github.io/boussole/ze-geo.js"></script>
+<script src="https://politiques-educatives.github.io/boussole/lycees-pro.js"></script>
+<script src="https://politiques-educatives.github.io/boussole/debouches.js"></script>
+<script src="https://politiques-educatives.github.io/boussole/marche.js"></script>
+<script>
+const D = window.BOUSSOLE;
+const RE = window.BOUSSOLE_REUSSITE || { adm: {}, succ: {}, spec_totals: {}, nat: {}, disc: {}, disc_fr: {}, meta: {} };
+const P = window.BOUSSOLE_PROJ || { fams: {} };
+// Labour market (scripts/build_marche.py): salary of the occupation, BMO hiring, places vs openings, income later
+const MK = window.BOUSSOLE_MARCHE || { fam: {}, sp: {}, ze: {}, dep: {}, zdep: {}, later: {}, meta: {} };
+// BMO 2026 of a zone d'emploi, or of its département when no BMO bassin was matched to the zone (see build_marche.py)
+function mkArea(z, d) {
+  if (z && MK.ze[z]) return { a: MK.ze[z], zone: true };
+  const dd = d ? (/^\d$/.test(d) ? "0" + d : d) : MK.zdep[z];
+  return dd && MK.dep[dd] ? { a: MK.dep[dd], zone: false } : null;
+}
+function mkSpec(lab, z, d) {
+  const sp = MK.sp[lab]; if (!sp) return null;
+  const ar = mkArea(z, d);
+  let n = null, dif = 0;
+  if (ar) { n = 0; sp.f.forEach((fp) => { const v = ar.a.f[fp]; if (v) { n += v[0]; dif += v[1]; } }); }
+  return { sal: sp.sal, n, dif: n ? Math.round(100 * dif / n) : null, zone: ar ? ar.zone : null };
+}
+function mkDetail(f) {
+  const m = MK.fam[f.k]; if (!m) return "";
+  const nfr = (n) => n.toLocaleString("en-GB");
+  let h = `<h3>The target occupations</h3>`;
+  if (m.sal) h += `<p>Median net salary in these occupations, <b>all ages</b>, not converted to full-time: <b>${euro(m.sal[0])}</b> per month${m.sal[3] > 1 ? ` (from ${euro(m.sal[1])} to ${euro(m.sal[2])} depending on the occupation)` : ""}. This is the median of all employees in the occupation, beginners and experienced, whatever their qualification.</p>`;
+  if (m.q && m.q["30"]) { const q = m.q["30"]; h += `<p>At the start, 30 months after graduating: half of 2021 graduates earn more than <b>${euro(q[1])}</b>; 1 in 4 earns less than about <b>${euro(q[0])}</b>, 1 in 4 more than about <b>${euro(q[2])}</b> (net per month, full-time equivalent, those in salaried employment in France).</p>`; }
+  const bm = m.bmo;
+  if (bm && bm[0] && !f.ij) h += `<p>In 2026, employers plan <b>${nfr(bm[0])}</b> hires in these occupations in France (excluding seasonal jobs), of which <b>${bm[1]}%</b> are judged difficult.</p>`;
+  if (m.m30 && m.m30.length) {
+    const W = { plus: "more vacancies than young people arriving", moins: "fewer vacancies than young people arriving", autant: "about as many vacancies as young people arriving" };
+    h += `<p><b>Vacancies and young people arriving</b>, each year from 2019 to 2030 (projection published in 2022):</p><ul class="small">${m.m30.map(([t, b, d, v]) => `<li>${esc(t)} : ${W[v]} (${nfr(b)} vacancies for ${nfr(d)} young entrants)</li>`).join("")}</ul>
+      <p class="small">Vacancies: jobs created and retirements, all qualifications combined. Young entrants: young people who enter these occupations on leaving education. When there are more vacancies than young people, employers also recruit adults changing occupation. When there are fewer vacancies than young people, many young people start there and then change occupation: it is harder to get in, but the door is not closed.</p>`;
+  }
+  const c = MK.cq[m.cq], z = MK.cq["200"], g = MK.cq["340"];
+  if (c) h += `<p><b>And later?</b> Young people who left education in 2017 with ${esc(c[0])}: 3 years later (October 2020, during the Covid crisis), <b>${c[1][1]}%</b> had a job, for a median income of <b>${euro(c[1][0])}</b> net per month; 6 years later (autumn 2023), <b>${c[2][1]}%</b> and <b>${euro(c[2][0])}</b>. At 6 years, ${c[2][2]}% of those who worked were on permanent contracts (CDI), civil servants or self-employed.${z ? ` For comparison, those who left with no qualification: ${euro(z[1][0])} then ${euro(z[2][0])}${g && !f.bp ? `; with only a general bac: ${euro(g[1][0])} then ${euro(g[2][0])}` : ""}.` : ""}</p>
+    <p class="small">Median net monthly earnings, bonuses included, of everyone in a job, part-time included (this is not a full-time equivalent, unlike the "at the start" figure). A past generation, by level of qualification and not by course: not a forecast.</p>`;
+  h += `<p class="small">Sources: occupation salary, Dares and France Travail, tensions 2024, table B (Insee, Labour Force Survey 2024: net monthly salary, not converted to full-time)${m.q ? "; start of career, MESR, InserSup 2026_S1, 2021 graduates" : ""}; hires, France Travail, BMO 2026; vacancies and entrants, France Stratégie and Dares, Les métiers en 2030 (2022); later, Céreq, Génération 2017 survey (waves of 2020 and 2023). Occupations: Dares occupational families linked by hand to the first jobs of the course.</p>`;
+  return h;
+}
+// Second source of exposure for technical programmes: Chinese import competition 2018-2024 (scripts/build_chinashock.py)
+const CN = window.BOUSSOLE_CHINE || { fam: {}, ze: {}, com: {}, meta: {} };
+const cnNorm = (t) => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/sainte-/g, "ste ").replace(/saint-/g, "st ").replace(/[-']/g, " ").replace(/\s+/g, " ").trim();
+function cnLevel(r) { return r < 0 ? ["Falling", "--a"] : r < 0.8 ? ["Low", "--b"] : r < 1.2 ? ["Medium", "--c"] : r < 2 ? ["High", "--d"] : ["Very high", "--e"]; }
+function cnTile(f) {
+  const c = CN.fam[f.k]; if (!c) return "";
+  const [w, col] = cnLevel(c.r);
+  const comp = c.r < 0 ? "Chinese imports falling in these industries" : `${fr(Math.round(c.r * 10) / 10)} times the manufacturing average`;
+  return `<div class="tile ia" style="--band:var(${col})"><div class="num">${w}</div><div class="lab">Chinese competition, 2018-2024 (${comp})</div></div>`;
+}
+function cnZone(o) {
+  const z = CN.ze[CN.com[cnNorm(o[3]) + "|" + cnNorm(o[2])]]; if (!z) return "";
+  const t = z[2] >= 80 ? "among the 20% most exposed areas" : z[2] <= 20 ? "among the 20% least exposed" : `average exposure (${z[2]} out of 100)`;
+  return ` · local labour market area (zone d'emploi) ${esc(z[0])}: Chinese competition ${t}, industry ${z[3]}% of jobs`;
+}
+function cnDetail(f) {
+  const c = CN.fam[f.k]; if (!c) return "";
+  return `<h3>Two exposures: AI and Chinese competition</h3>
+    <p><b>AI</b> can do ${f.sur10} tasks out of 10 of the first jobs in this family. <b>Chinese competition</b> affects the factories where these occupations are practised: from 2018 to 2024, French imports from China in these industries ${c.sh >= 0 ? "rose" : "fell"} by ${fr(Math.abs(Math.round(c.sh * 10) / 10))} thousand euros per French employee in the sector, against +${fr(CN.meta.all_mfg)} on average in manufacturing. ${c.divs.map(([n, v]) => `${n} : ${v >= 0 ? "+" : ""}${fr(v)}`).join(" ; ")}.</p>
+    <p class="small">This is the "second China shock" (electric cars, batteries, solar panels, machinery). A measure of exposure only: its effect on employment in France is not yet established (work in progress). For each lycée or course below, the local labour market area (zone d'emploi) shows whether local industry is itself exposed. Sources: Comext (Eurostat), Urssaf, method of Autor, Dorn and Hanson (2013).</p>`;
+}
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const BANDS = [["A", 65, "--a", "Very protected"], ["B", 52, "--b", "Fairly protected"], ["C", 40, "--c", "Half exposed"], ["D", 28, "--d", "Exposed"], ["E", -1, "--e", "Very exposed"]];
+const TIER = { 1: "tasks done one by one", 2: "several linked tasks", 3: "relationships and responsibilities" };
+const psupLink = (cod) => `https://dossierappel.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=${cod}&typeBac=0&originePc=0`;
+const euro = (n) => "€" + n.toLocaleString("en-GB");
+const fr = (n) => String(n);
+const doubLabel = (d) => d.replace("|", " + ");
+
+// Years after the bac, by family (indicative).
+const YEARS = { maths: "3 to 5", info: "3 to 5", info_court: "2 or 3", actuariat: "5", inge: "5", physique: "3 to 5", eco: "3 to 5", commerce_pge: "5", bachelor: "3", compta: "2 or 3", vente: "2 or 3", banque: "2 or 3", admin: "2 or 3", droit: "5", iep: "5", socio_psy: "3 to 5", lettres: "3 to 5", langues: "3 to 5", journalisme: "3 to 5", arts: "3 to 5", cpes: "3 to 5", prepa_sci: "2 + 3", prepa_eco: "2 + 3", prepa_lit: "2 + 3", infirmier: "3", sante: "6 to 11", paramedical: "3 to 5", bio: "3 to 5", labo: "2 or 3", social: "3", aide: "2 or 3", meef: "5", staps: "3 to 5", elec: "2 or 3", industrie: "2 or 3", btp: "2 or 3", agri: "2 or 3", tourisme: "2 or 3", logistique: "2 or 3" };
+const BTS_BY_BAC = { gen: 84.0, techno: 75.8, pro: 64.8 };
+const LIC_BY_BAC = { gen: 46.1, techno: 14.0, pro: 6.5 };
+
+// Bac technologique series: candidates and success, June 2026 session (DEPP 26.33); BTS success by série, session 2024 (RERS 2025, 8.10); usual families after.
+const SERIES = [
+  ["STMG", "Management and business studies", 80284, 89.0, 73.1, ["compta", "vente", "banque", "admin", "bachelor", "eco", "logistique", "tourisme"]],
+  ["STI2D", "Industry and sustainable development", 27600, 90.6, 82.2, ["info_court", "elec", "industrie", "btp", "inge", "labo"]],
+  ["ST2S", "Health and social care", 22702, 91.2, 73.5, ["aide", "infirmier", "paramedical", "social", "socio_psy"]],
+  ["STL", "Laboratory", 6369, 90.0, 78.0, ["labo", "bio", "physique", "industrie"]],
+  ["STAV", "Agronomy and living world", 4561, 97.5, 81.4, ["agri", "labo", "bio"]],
+  ["STD2A", "Design and applied arts", 4028, 97.8, 82.2, ["arts", "btp"]],
+  ["STHR", "Hotels and catering", 2230, 96.1, 89.8, ["tourisme", "vente"]],
+  ["S2TMD", "Music, dance, theatre", 557, 98.9, 81.4, ["arts"]],
+];
+
+D.fams.forEach((f, i) => {
+  f.i = i; f.bp = !!f.ij;
+  const e = 1 - Math.min(f.expo, 0.8) / 0.8, m = (f.tier - 1) / 2, d = (f.math * f.social - 1) / 24;
+  f.score = Math.round(100 * (0.5 * e + 0.25 * m + 0.25 * d));
+  f.band = BANDS.find((b) => f.score > b[1]);
+  f.sur10 = Math.max(0, Math.round(f.expo * 10));
+  const a = RE.adm[f.k];
+  if (a && a.d) {
+    f.admTop = Object.entries(a.d).map(([k, v]) => [k, v[2]]).filter((x) => x[1] > 0).sort((x, y) => y[1] - x[1]);
+    f.admTot = f.admTop.reduce((s, x) => s + x[1], 0);
+  }
+});
+
+// Pairs of spécialités of the bac général: share of Parcoursup 2025 bacheliers généraux (spec_totals)
+const specSum = Object.values(RE.spec_totals || {}).reduce((s, v) => s + v, 0) || 1;
+const DOUBS = Object.entries(RE.spec_totals || {}).sort((a, b) => b[1] - a[1]).slice(0, 14).map(([d, n]) => [d, n, Math.round(1000 * n / specSum) / 10]);
+
+const S = { voie: null, bac: null, doub: null, serie: null, open: null };
+
+const FR = [["Occupations where AI can do the most (translators, journalists, banking…)", -28.3], ["Occupations where AI can do the least (nurses, nursery teaching, construction…)", -7.5], ["Young software developers", -42]];
+$("bars").innerHTML = FR.map(([l, v]) => `<div class="barrow"><div class="lab"><span>${l}</span><b>${fr(v)}%</b></div><div class="track"><i style="width:${Math.abs(v) / 45 * 100}%;background:var(${v < -20 ? "--e" : "--c"})"></i></div></div>`).join("");
+$("legend").innerHTML = BANDS.map((b) => `<span><i class="dot" style="background:var(${b[2]})"></i>${b[0]}: ${b[3]}</span>`).join("");
+$("psup-count").textContent = `${D.meta.psup_classees.toLocaleString("en-GB")} courses out of ${D.meta.psup_total.toLocaleString("en-GB")} linked to a family`;
+
+// Step 1
+$("voie").querySelectorAll(".chip").forEach((b) => b.onclick = () => {
+  S.voie = S.voie === b.dataset.v ? null : b.dataset.v; S.bac = null; S.doub = null; S.serie = null;
+  $("voie").querySelectorAll(".chip").forEach((x) => x.setAttribute("aria-pressed", x.dataset.v === S.voie));
+  renderBac(); renderList();
+  if (S.voie) $("e2").scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+// Step 2
+function renderBac() {
+  const opts = S.voie === "pro" ? [["pro", "Vocational bac (bac pro, 3 years)"], ["cap", "CAP (2 years)"]] : S.voie === "gt" ? [["gen", "General bac"], ["techno", "Technological bac"]] : [["gen", "General bac"], ["techno", "Technological bac"], ["pro", "Vocational bac"], ["cap", "CAP"]];
+  $("bac").innerHTML = opts.map(([k, l]) => `<button class="chip big" type="button" data-b="${k}" aria-pressed="${S.bac === k}">${l}</button>`).join("");
+  $("bac").querySelectorAll(".chip").forEach((b) => b.onclick = () => {
+    S.bac = S.bac === b.dataset.b ? null : b.dataset.b; S.doub = null; S.serie = null;
+    renderBac(); renderList();
+  });
+  $("bac-detail").innerHTML = bacDetail();
+  const dd = $("doubs"); if (dd) dd.querySelectorAll(".chip").forEach((b) => b.onclick = () => { S.doub = S.doub === b.dataset.d ? null : b.dataset.d; renderBac(); renderList(); });
+  const ss = $("series"); if (ss) ss.querySelectorAll(".chip").forEach((b) => b.onclick = () => { S.serie = S.serie === b.dataset.s ? null : b.dataset.s; renderBac(); renderList(); });
+}
+function bacDetail() {
+  if (S.bac === "gen") {
+    return `<div class="panel">
+      <p><strong>General bac: 2 specialisms in the final year (terminale).</strong> 96% exam pass rate in 2026. Mathematics is the most-kept specialism (45% of 2025 final-year pupils), ahead of economics and social sciences (SES, 35%), physics-chemistry (33%), life and earth sciences (SVT, 25%) and history, geography, geopolitics and political science (HGGSP, 24%) (DEPP, note 26.06). Choose your pair of specialisms to see where it leads:</p>
+      <div class="chips" id="doubs">${DOUBS.map(([d, n, p]) => `<button class="chip" type="button" data-d="${esc(d)}" aria-pressed="${S.doub === d}">${esc(doubLabel(d))} <b>${fr(p)}%</b></button>`).join("")}</div>
+      <p class="small">Share of general bac holders registered on Parcoursup 2025 with this pair.</p>
+      ${S.doub ? doubPanel(S.doub) : ""}</div>`;
+  }
+  if (S.bac === "techno") {
+    return `<div class="panel">
+      <p><strong>Technological bac: 8 series.</strong> 90% pass rate in 2026. Each series prepares for specific BTS and BUT courses, and for a few licences. Choose your series:</p>
+      <div class="chips" id="series">${SERIES.map(([k, l, n]) => `<button class="chip" type="button" data-s="${k}" aria-pressed="${S.serie === k}">${k} · ${l} <b>${n.toLocaleString("en-GB")}</b></button>`).join("")}</div>
+      <p class="small">Number of candidates present at the June 2026 session (DEPP, note 26.33).</p>
+      ${S.serie ? seriePanel(S.serie) : ""}</div>`;
+  }
+  if (S.bac === "pro") {
+    return `<div class="panel">
+      <p><strong>Vocational bac (bac pro): an occupation in 3 years after Year 10 (3e)</strong>, in a vocational lycée or as an apprenticeship, with work placements. 84% exam pass rate in 2026; 27% of bac holders are vocational bac holders.</p>
+      <div class="tiles">
+        <div class="tile"><div class="num">57%</div><div class="lab">continue their studies after the bac pro (mostly in a BTS)</div></div>
+        <div class="tile"><div class="num">43%</div><div class="lab">of those who stop are in work 6 months later (46% with the qualification, 35% without)</div></div>
+        <div class="tile"><div class="num">65%</div><div class="lab">of bac pro holders who take a BTS obtain it (84% of general bac holders)</div></div>
+      </div>
+      <p class="small">DEPP, InserJeunes, 2023 leavers (RERS 2025, 8.19); BTS 2024 session (RERS 2025, 8.10). The 21 bac pro families are in step 4, with employment at 6 and 12 months for each.</p></div>`;
+  }
+  if (S.bac === "cap") {
+    return `<div class="panel">
+      <p><strong>CAP (vocational certificate): an occupation in 2 years after Year 10 (3e)</strong>, often as an apprenticeship (part at school, the rest in a firm). 10% of young people go through a CAP, 4% as apprentices and 6% at lycée (DEPP).</p>
+      <div class="tiles">
+        <div class="tile"><div class="num">51%</div><div class="lab">continue their studies after the CAP (bac pro, additional certificate)</div></div>
+        <div class="tile"><div class="num">27%</div><div class="lab">of those who stop are in work 6 months later (30% with the qualification, 18% without)</div></div>
+        <div class="tile"><div class="num">25%</div><div class="lab">unemployment three years after leaving for a CAP or BEP, against 9% for a master's</div></div>
+      </div>
+      <p class="small">DEPP, InserJeunes, 2023 leavers (RERS 2025, 8.19); Céreq, Génération 2021. The families in step 4 are those of the bac pro: a CAP often leads to the same occupation, one year sooner.</p></div>`;
+  }
+  return "";
+}
+function doubPanel(d) {
+  const rows = D.fams.filter((f) => f.admTop).map((f) => [f, (RE.adm[f.k].d[d] || [0, 0, 0])[2]]).filter((r) => r[1] > 0);
+  const tot = rows.reduce((s, r) => s + r[1], 0) || 1;
+  rows.sort((a, b) => b[1] - a[1]);
+  const top = rows.slice(0, 8);
+  const l2s = Object.entries(RE.nat || {}).map(([disc, v]) => [disc, v.by_d && v.by_d[d] ? v.by_d[d].l2 : null]).filter((x) => x[1] != null);
+  return `<div class="choice"><h3>With ${esc(doubLabel(d))}, 2025 bac holders mostly went to:</h3>
+    <div class="bars">${top.map(([f, n]) => `<div class="barrow"><div class="lab"><span>${esc(f.s)} <span class="small">(${esc(f.g)})</span></span><b>${Math.round(100 * n / tot)}%</b></div><div class="track"><i style="width:${100 * n / tot}%"></i></div></div>`).join("")}</div>
+    <p class="small">Share of offers accepted on Parcoursup 2025 by bac holders with this pair, among the 39 families. Step 4 is now ranked for this pair: first the families it enters most.</p>
+    ${l2s.length ? `<p class="small"><strong>Success in the first year of a licence with this pair</strong> (share moving up to year 2): ${l2s.map(([disc, v]) => `${esc(RE.disc_fr[disc] || disc)} ${v}%`).join(" · ")} (SIES, 2023 bac holders).</p>` : ""}</div>`;
+}
+function seriePanel(k) {
+  const s = SERIES.find((x) => x[0] === k);
+  return `<div class="choice"><h3>After a ${k} bac (${esc(s[1])})</h3>
+    <div class="tiles">
+      <div class="tile"><div class="num">${fr(s[3])}%</div><div class="lab">pass rate for the ${k} bac in 2026</div></div>
+      <div class="tile"><div class="num">${fr(s[4])}%</div><div class="lab">of ${k} bac holders who take a BTS obtain it (2024)</div></div>
+      <div class="tile"><div class="num">14%</div><div class="lab">of technological bac holders enrolled in a licence get the degree in 3 or 4 years</div></div>
+    </div>
+    <p class="small">BTS and BUT courses are the normal route after a technological bac: this is where success is highest. Step 4 first shows the usual families for this series.</p></div>`;
+}
+
+// Step 3
+function succ(f) {
+  const r = { l2: null, dip: null, l2lab: "move up to year 2", diplab: "get the degree" };
+  const s = RE.succ[f.k];
+  if (s && s.all) { r.l2 = s.all.l2 + "%"; r.dip = s.all.dip + "%"; r.diplab = s.type === "dut" ? "get the DUT or BUT in 2 or 3 years" : "get the licence in 3 or 4 years"; }
+  else if (f.sies) { r.l2 = f.sies.l2 + "%"; r.dip = f.sies.lic + "%"; r.diplab = "get the licence in 3 or 4 years"; }
+  if (!r.dip) {
+    if (f.g === "BTS / BUT") { const b = S.bac === "gen" ? BTS_BY_BAC.gen : S.bac === "techno" ? BTS_BY_BAC.techno : (S.bac === "pro" || S.bac === "cap") ? BTS_BY_BAC.pro : 74.7; r.dip = fr(b) + "%"; r.diplab = "pass the BTS exam" + (S.bac ? ", with your bac" : ""); }
+    else if (f.k === "prepa_sci") { r.dip = "70%"; r.diplab = "in an engineering school 4 years after entry"; }
+    else if (f.k === "sante") { r.l2 = "37%"; r.l2lab = "move up without losing a year"; }
+    else if (f.g === "Université" && S.bac && S.bac !== "cap") { const b = S.bac === "gen" ? LIC_BY_BAC.gen : S.bac === "techno" ? LIC_BY_BAC.techno : LIC_BY_BAC.pro; r.dip = fr(b) + "%"; r.diplab = "of holders of your bac get the licence in 3 or 4 years"; }
+  }
+  return r;
+}
+function tilesHtml(f) {
+  if (f.bp) {
+    return `<div class="tiles">
+      <div class="tile"><div class="num">3 years</div><div class="lab">after Year 10 (3e)</div></div>
+      <div class="tile"><div class="num">${f.ij.pe}%</div><div class="lab">continue their studies (BTS, another bac pro)</div></div>
+      <div class="tile"><div class="num">${f.ij.e6}%</div><div class="lab">in work 6 months later (those who stop)</div></div>
+      <div class="tile"><div class="num">${f.ij.e12}%</div><div class="lab">in work 12 months later</div></div>
+      ${MK.fam[f.k] && MK.fam[f.k].sal ? `<div class="tile"><div class="num">${euro(MK.fam[f.k].sal[0])}</div><div class="lab">net per month: median for the occupation, all ages, not converted to full-time</div></div>` : ""}
+      <div class="tile ia" style="--band:var(${f.band[2]})"><div class="num">${f.sur10} out of 10</div><div class="lab">tasks that AI can do</div></div>
+      ${cnTile(f)}
+    </div>`;
+  }
+  const r = succ(f);
+  const ent = f.admTop && f.admTot ? `${Math.round(100 * f.admTop[0][1] / f.admTot)}% of entrants have ${esc(doubLabel(f.admTop[0][0]))}` : "entry: no figure";
+  return `<div class="tiles">
+    <div class="tile"><div class="num">${YEARS[f.k] || "3 to 5"} years</div><div class="lab">after the bac</div></div>
+    <div class="tile"><div class="num">${r.dip || r.l2 || "?"}</div><div class="lab">${r.dip ? r.diplab : r.l2 ? r.l2lab : "success: no national figure"}</div></div>
+    <div class="tile"><div class="num">${f.ins ? Math.round(f.ins.emploi / 10) + " out of 10" : "?"}</div><div class="lab">${f.ins ? `find a job (30 months ${esc(f.ins.niveau)}, 2021 graduates)` : f.g === "BTS / BUT" ? "employment: no national figure by family (see each BTS below)" : "employment: no figure yet"}</div></div>
+    ${f.ins ? `<div class="tile"><div class="num">${euro(f.ins.salaire)}</div><div class="lab">net per month, 30 months later (2021 graduates)${MK.fam[f.k] && MK.fam[f.k].sal ? `<br>${euro(MK.fam[f.k].sal[0])} : median for the occupation, all ages, not converted to full-time` : ""}</div></div>` : MK.fam[f.k] && MK.fam[f.k].sal ? `<div class="tile"><div class="num">${euro(MK.fam[f.k].sal[0])}</div><div class="lab">median salary for the occupation, all ages, not converted to full-time (no figure at the start)</div></div>` : `<div class="tile"><div class="num">?</div><div class="lab">salary: no figure yet</div></div>`}
+    <div class="tile ia" style="--band:var(${f.band[2]})"><div class="num">${f.sur10} out of 10</div><div class="lab">tasks that AI can do</div></div>
+    ${cnTile(f)}
+  </div>
+  <p class="small">${S.doub && f.admTop ? admLine(f) : `Who enters: ${ent}.`}</p>`;
+}
+function admLine(f) {
+  const x = RE.adm[f.k].d[S.doub];
+  if (!x || !x[0]) return `With ${esc(doubLabel(S.doub))}, almost nobody enters.`;
+  return `With ${esc(doubLabel(S.doub))}: <b>${Math.round(100 * x[1] / x[0])}%</b> of applicants received an offer (${x[0].toLocaleString("en-GB")} applicants in 2025).`;
+}
+function relevance(f) {
+  if (S.doub && f.admTop) { const x = RE.adm[f.k].d[S.doub]; return x ? x[2] : 0; }
+  if (S.doub) return 0;
+  if (S.serie) { const s = SERIES.find((x) => x[0] === S.serie); const i = s[5].indexOf(f.k); return i < 0 ? 0 : 100 - i; }
+  return f.score;
+}
+function renderList() {
+  const q = $("q").value.trim().toLowerCase();
+  const wantBp = S.voie === "pro" || S.bac === "pro" || S.bac === "cap";
+  const all = !S.voie && !S.bac;
+  let rows = D.fams.filter((f) => (all || (wantBp ? f.bp : !f.bp)) && (!q || (f.n + " " + f.s + " " + f.jobs + " " + f.note).toLowerCase().includes(q)));
+  rows = rows.map((f) => [f, relevance(f)]).sort((a, b) => b[1] - a[1] || b[0].score - a[0].score);
+  if (S.doub || S.serie) rows = rows.filter((r) => r[1] > 0);
+  const fams = rows.map((r) => r[0]);
+  $("e3-intro").textContent = S.doub ? `Families ranked by what bac holders with ${doubLabel(S.doub)} do: first those they enter most.` : S.serie ? `The usual families after a ${S.serie} bac, in order of frequency.` : wantBp ? `The 21 bac pro families, from the most protected against AI to the most exposed. Tap a card to find a lycée near you.` : `The 39 broad families of courses after the bac and the 21 bac pro families, from the most protected against AI to the most exposed. Each card shows the full chain: duration, success, work, salary, AI. Tap a card for details and to find where to take it near you.`;
+  $("list").innerHTML = fams.map((f) => `<div class="fam" role="button" tabindex="0" data-i="${f.i}" aria-expanded="${S.open === f.i}">
+      <div class="fam-head">
+        <div class="letter" style="background:var(${f.band[2]})" aria-label="Grade ${f.band[0]}">${f.band[0]}</div>
+        <div style="min-width:0"><div class="name">${esc(f.s)}${f.bp ? ' <span class="small">· bac pro</span>' : ""}</div><div class="word">Occupations: ${esc(f.jobs)}</div></div>
+      </div>
+      ${tilesHtml(f)}
+      ${S.open === f.i ? detailHtml(f) : ""}</div>`).join("") || `<p>Nothing matches. Try another word.</p>`;
+  $("count").textContent = `${fams.length} ${fams.length > 1 ? "families" : "family"}.`;
+  $("list").querySelectorAll(".fam").forEach((el) => {
+    const toggle = (e) => { if (e.target.closest(".detail")) return; const i = +el.dataset.i; S.open = S.open === i ? null : i; renderList(); };
+    el.onclick = toggle;
+    el.onkeydown = (e) => { if ((e.key === "Enter" || e.key === " ") && !e.target.closest(".detail")) { e.preventDefault(); toggle(e); } };
+  });
+  const oq = $("oq");
+  if (oq) { oq.oninput = () => renderOffers(D.fams[S.open], oq.value); renderOffers(D.fams[S.open], ""); }
+}
+function detailHtml(f) {
+  const pj = P.fams[f.k];
+  let h = `<div class="detail"><p><strong>${esc(f.n)}.</strong> ${esc(f.note)}</p>
+    <p>In these occupations, the work consists mostly of ${TIER[f.tier]}. Maths: ${f.math}/5, human contact: ${f.social}/5. Grade: ${f.band[0]}, ${f.band[3].toLowerCase()} (${f.score}/100).${pj && pj.m_g != null ? ` Jobs in these occupations in France by 2030: ${pj.m_g > 0 ? "+" : ""}${fr(pj.m_g)}% (Métiers 2030, France Stratégie and Dares).` : ""}</p>`;
+  if (f.admTop && f.admTop.length) {
+    h += `<h3>Who enters (general bac)</h3><div class="bars">${f.admTop.slice(0, 5).map(([d, n]) => `<div class="barrow"><div class="lab"><span>${esc(doubLabel(d))}</span><b>${Math.round(100 * n / f.admTot)}%</b></div><div class="track"><i style="width:${100 * n / f.admTot}%"></i></div></div>`).join("")}</div>
+      <p class="small">Share of offers accepted on Parcoursup 2025 by pair of final-year specialisms. Technological and vocational bac holders also enter, mostly in BTS and BUT courses.</p>`;
+  }
+  const s = RE.succ[f.k];
+  if (s && s.all) {
+    const men = [["TB", "very good"], ["B", "good"], ["AB", "fairly good"], ["P", "no"]].filter(([m]) => s[m]);
+    h += `<h3>Succeeding</h3><p>Out of 100 new bac holders enrolled: <b>${s.all.l2}</b> move up to year 2 a year later, <b>${s.all.red}</b> repeat, and <b>${s.all.dip}</b> get the degree ${s.type === "dut" ? "in 2 or 3 years" : "in 3 or 4 years"}.</p>
+      <div class="bars">${men.map(([m, l]) => `<div class="barrow"><div class="lab"><span>${l} grade at the bac: move up to year 2</span><b>${s[m].l2}%</b></div><div class="track"><i style="width:${s[m].l2}%;background:var(--b)"></i></div></div>`).join("")}</div>
+      <p class="small">SIES, national cohorts for this type of licence or BUT (move-up: bac holders of ${s.type === "dut" ? RE.meta.dut_l2 : RE.meta.lic_l2}; degree: bac holders of ${s.type === "dut" ? RE.meta.dut_dip : RE.meta.lic_dip}).</p>`;
+  }
+  if (f.sies && f.sies.bac) {
+    h += `<h3>According to your bac specialisms</h3><p class="small">Share of new bac holders who move up to year 2, in a licence in ${esc(f.sies.disc)} (SIES, 2023 bac holders):</p>
+      <div class="bars">${f.sies.bac.slice(0, 10).map(([lab, v, n, spe]) => `<div class="barrow"><div class="lab"><span>${esc(lab)}</span><b>${v}%</b></div><div class="track"><i style="width:${v}%;background:var(${spe ? "--b" : "--d"})"></i></div></div>`).join("")}</div>`;
+  }
+  if (f.ins) h += `<h3>Work afterwards</h3><p>${f.ins.emploi}% of graduates are in salaried employment in France 30 months ${esc(f.ins.niveau)}, for a median net salary of ${euro(f.ins.salaire)} per month in full-time equivalent (InserSup 2026_S1, 2021 graduates, ${f.ins.n.toLocaleString("en-GB")} followed).</p>`;
+  if (f.ij) h += `<h3>Work afterwards</h3><p>Among pupils who stop after this bac pro, ${f.ij.e6}% are in work 6 months later and ${f.ij.e12}% 12 months later; ${f.ij.pe}% continue their studies (DEPP, InserJeunes, 2021 to 2024 leavers).${MK.fam[f.k] && MK.fam[f.k].bmo[0] ? ` In France, ${MK.fam[f.k].bmo[0].toLocaleString("en-GB")} hiring plans a year in these occupations, of which ${MK.fam[f.k].bmo[1]}% are judged difficult by employers (France Travail, BMO 2026).` : ""}</p>`;
+  h += mkDetail(f);
+  h += cnDetail(f);
+  h += f.ij ? `<h3>Where to prepare this bac pro (${f.nb.toLocaleString("en-GB")} lycées × specialisms)</h3>
+    <div class="offers-tools"><label for="oq" hidden>Town or département</label><input id="oq" type="search" placeholder="Your town or département"></div><div class="offers" id="offers"></div>`
+    : f.nb ? `<h3>Where to take this course (${f.nb.toLocaleString("en-GB")} on Parcoursup)</h3>
+    <div class="offers-tools"><label for="oq" hidden>Town or institution</label><input id="oq" type="search" placeholder="Your town, your département or an institution"></div><div class="offers" id="offers"></div>`
+    : `<p class="small">This course is not found directly on Parcoursup: you enter it after a licence or a competitive exam.</p>`;
+  return h + `</div>`;
+}
+function findOffers(f, q, n) {
+  q = (q || "").trim().toLowerCase();
+  if (f.ij) return (D.bp || []).filter((o) => o[0] === f.i && (!q || (o[1] + " " + o[2] + " " + o[3] + " " + o[4]).toLowerCase().includes(q))).slice(0, n);
+  return D.offers.filter((o) => o[0] === f.i && (!q || (o[1] + " " + o[2] + " " + o[3] + " " + o[4]).toLowerCase().includes(q))).sort((a, b) => b[5] - a[5]).slice(0, n);
+}
+function renderOffers(f, q) {
+  const el = $("offers"); if (!el || !f) return;
+  const list = findOffers(f, q, 10);
+  if (f.ij) { el.innerHTML = list.map((o) => `<div class="offer"><b>${esc(o[4].charAt(0).toUpperCase() + o[4].slice(1))}</b><span class="meta">${esc(o[1])} · ${esc(o[2])} (${esc(o[3])}) · ${o[5] ? "public" : "private"}${o[6] >= 0 ? ` · all its bac pro courses: ${o[6]}% in work 6 months later` : ""}${CN.fam[f.k] ? cnZone(o) : ""}</span></div>`).join("") || `<p class="small">No lycée found here. Try the name of your département.</p>`; return; }
+  el.innerHTML = list.map((o) => `<div class="offer"><a href="${psupLink(o[7])}" target="_blank" rel="noopener">${esc(o[4])}</a><span class="meta">${esc(o[1])} · ${esc(o[2])} (${esc(o[3])}) · ${o[8] ? "public" : "private"} · ${o[5]} places${o[6] >= 0 ? ` · ${o[6]}% of applicants received an offer` : ""}${o.length > 9 && o[9] != null ? ` · ${o[9]}% move up to year 2 here` : ""}${window.debLine ? window.debLine(o) : ""}${CN.fam[f.k] ? cnZone(o) : ""}</span></div>`).join("") || `<p class="small">No course found here. Try the name of your département.</p>`;
+}
+$("q").oninput = renderList;
+renderBac();
+renderList();
+
+// Chaque master, ses débouchés (InserSup 2026_S1, built by scripts/build_masters.py)
+(function () {
+  const M = window.BOUSSOLE_MASTERS;
+  if (!M || !$("mq")) return;
+  const norm = (s) => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const pct = (v) => v === null || v === undefined ? "n/a" : v + "%";
+  const cap = (s) => s.charAt(0) + s.slice(1).toLowerCase();
+  M.p.forEach((r) => { r.k = norm(r.t + " " + r.u + " " + r.a + " " + r.d); });
+  function render() {
+    const words = norm($("mq").value).split(/\s+/).filter((w) => w.length > 1);
+    if (!words.length) { $("mres").innerHTML = ""; return; }
+    const hits = M.p.filter((r) => words.every((w) => r.k.includes(w)));
+    hits.sort((a, b) => b.e - a.e);
+    const shown = hits.slice(0, 40);
+    let h = `<p class="small">${hits.length.toLocaleString("en-GB")} master's found${hits.length > 40 ? ", the first 40 by employment rate" : ""}.</p>`;
+    if (shown.length) {
+      h += `<table class="t"><thead><tr><th>Master's</th><th>University</th><th class="n">In salaried employment at 30 months</th><th class="n">National average for the same master's</th><th class="n">Stable employment</th><th class="n">Median net salary</th><th class="n">Graduates followed</th><th class="n">Still studying</th></tr></thead><tbody>`;
+      shown.forEach((r) => {
+        const n = M.nat[r.t];
+        h += `<tr><td>${esc(cap(r.t))}</td><td>${esc(r.u)}</td><td class="n"><b>${pct(r.e)}</b></td><td class="n">${n ? pct(n.e) : "n/a"}</td><td class="n">${pct(r.s)}</td><td class="n">${r.w ? euro(r.w) : "n/a"}</td><td class="n">${r.n}${r.c !== "2023" ? " *" : ""}</td><td class="n">${r.q === null ? "n/a" : r.q}</td></tr>`;
+      });
+      h += `</tbody></table>`;
+    }
+    $("mres").innerHTML = h;
+  }
+  $("mq").addEventListener("input", render);
+  $("mnote").innerHTML = `${M.meta.n_programmes.toLocaleString("en-GB")} university master's programmes. Salaried employment in France 30 months after graduating, 2023 graduates (*: 2022 and 2023 combined for small programmes); stable employment: permanent contract (CDI) or civil servant, among those who work; median net salary in full-time equivalent, 2021 graduates (the only figure published). A low rate does not always mean failure: employment abroad, self-employment or continuing to a PhD are not counted (see the last column). "n/a": not published, too few graduates. Source: MESR, <a href="https://data.enseignementsup-recherche.gouv.fr/explore/dataset/fr-esr-insersup">InserSup</a>, version 2026_S1.`;
+})();
+
+
+// Carte des lycées professionnels (scripts/build_lycees_pro.py) : IA et concurrence chinoise
+(function () {
+  const L = window.LYCEES_PRO, G = window.ZE_GEO, svg = document.getElementById("lp-svg");
+  if (!L || !G || !svg) return;
+  const NS = "http://www.w3.org/2000/svg", esc2 = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+  const [x0, y0, x1, y1] = G.bbox;
+  svg.setAttribute("viewBox", `${x0} ${y0} ${x1 - x0} ${y1 - y0}`);
+  const RAMP = ["#e8eef7", "#c6d6ec", "#f2c98a", "#e8894a", "#c23b3b"];
+  const bin = (v, cuts) => v == null ? -1 : cuts.findIndex((c) => v < c) < 0 ? cuts.length : cuts.findIndex((c) => v < c);
+  const LAYERS = {
+    cn: { cuts: [20, 40, 60, 80], val: (z) => z.pct, leg: ["20% least exposed", "", "average", "", "20% most exposed"], dot: (l) => l.cn },
+    ai: { cuts: [20, 35, 50, 65], val: (z) => z.ai, leg: ["< 20%", "20-35%", "35-50%", "50-65%", "≥ 65%"], dot: (l) => l.ai },
+    mfg: { cuts: [10, 15, 20, 30], val: (z) => z.mfg, leg: ["< 10%", "10-15%", "15-20%", "20-30%", "≥ 30%"], dot: () => null }
+  };
+  const gz = document.createElementNS(NS, "g"), gl = document.createElementNS(NS, "g");
+  svg.append(gz, gl);
+  const paths = {};
+  for (const [code, d] of Object.entries(G.units)) {
+    const p = document.createElementNS(NS, "path"); p.setAttribute("d", d); p.dataset.z = code;
+    const t = document.createElementNS(NS, "title"); t.textContent = (L.ze[code] || {}).n || code; p.append(t);
+    p.addEventListener("click", () => showZone(code)); gz.append(p); paths[code] = p;
+  }
+  const dots = L.l.map((l, i) => {
+    const c = document.createElementNS(NS, "circle"); c.setAttribute("cx", l.x); c.setAttribute("cy", l.y); c.setAttribute("r", 2.6);
+    const t = document.createElementNS(NS, "title"); t.textContent = `${l.n}, ${l.c}`; c.append(t);
+    c.addEventListener("click", (e) => { e.stopPropagation(); showLycee(i); }); gl.append(c); return c;
+  });
+  // specialties list (by pupils)
+  const sp = {}; L.l.forEach((l) => l.s.forEach((s) => { sp[s[0]] = (sp[s[0]] || 0) + s[1]; }));
+  const spSel = document.getElementById("lp-spec");
+  Object.entries(sp).sort((a, b) => b[1] - a[1]).forEach(([k, n]) => { const o = document.createElement("option"); o.value = k; o.textContent = `${cap(k)} (${n.toLocaleString("en-GB")} pupils)`; spSel.append(o); });
+  const dl = document.getElementById("lp-dl"); const seen = new Set();
+  L.l.forEach((l) => { [l.c, l.n].forEach((v) => { if (!seen.has(v)) { seen.add(v); const o = document.createElement("option"); o.value = v; dl.append(o); } }); });
+  const state = { layer: "cn", spec: "" };
+  const cnWord = (r) => r == null ? "n/a" : r < 0 ? "falling" : r < 0.8 ? "low" : r < 1.2 ? "medium" : r < 2 ? "high" : "very high";
+  const cnCol = (r) => r == null ? "var(--ink-3)" : r < 0 ? "var(--a)" : r < 0.8 ? "var(--b)" : r < 1.2 ? "var(--c)" : r < 2 ? "var(--d)" : "var(--e)";
+  const aiCol = (v) => v == null ? "var(--ink-3)" : v < 2 ? "var(--a)" : v < 3 ? "var(--b)" : v < 4 ? "var(--c)" : v < 5 ? "var(--d)" : "var(--e)";
+  function render() {
+    const Ly = LAYERS[state.layer];
+    for (const [code, p] of Object.entries(paths)) { const z = L.ze[code]; const b = z ? bin(Ly.val(z), Ly.cuts) : -1; p.setAttribute("fill", b < 0 ? "#d9dce3" : RAMP[b]); }
+    L.l.forEach((l, i) => {
+      const has = !state.spec || l.s.some((s) => s[0] === state.spec);
+      dots[i].style.display = has ? "" : "none";
+      let v = Ly.dot(l);
+      if (state.spec) { const s = l.s.find((x) => x[0] === state.spec); v = s ? (state.layer === "ai" ? (s[3] != null ? s[3] * 10 : null) : s[4] != null ? s[4] * 50 : null) : null; }
+      dots[i].setAttribute("fill", v == null ? "#2a3550" : v >= 50 ? "#7a1420" : v >= 25 ? "#b5532a" : "#2a3550");
+      dots[i].setAttribute("r", state.spec ? 3.6 : 2.6);
+    });
+    document.getElementById("lp-legend").innerHTML = "<span>Areas:</span>" + RAMP.map((c, i) => `<i style="background:${c}"></i><span>${Ly.leg[i]}</span>`).join(" ") +
+      ` <span>· Dots (lycées): <b style="color:#7a1420">●</b> more than half of pupils in exposed specialisms, <b style="color:#b5532a">●</b> a quarter to a half, <b style="color:#2a3550">●</b> fewer</span>`;
+  }
+  function zoneHtml(code) {
+    const z = L.ze[code]; if (!z) return "";
+    return `<p><b>Local labour market area (zone d'emploi) of ${esc2(z.n)}</b> · ${z.emp.toLocaleString("en-GB")} private-sector employees${z.mfg != null ? `, of whom ${z.mfg}% in industry (2017 base)` : ""}.</p>
+      ${z.pct != null ? `<p>Chinese competition on the area's industry: <b>${z.pct >= 80 ? "among the 20% most exposed areas" : z.pct <= 20 ? "among the 20% least exposed" : `rank ${z.pct} out of 100`}</b> (rise in Chinese imports 2018-2024 in its industries, per employee).</p>` : ""}
+      ${(() => { const ar = mkArea(code); if (!ar || !ar.a.p) return ""; const a = ar.a;
+        return `<p>Planned hires in 2026 ${ar.zone ? "in the area" : "in the département (no France Travail catchment area is linked to this zone)"}: <b>${a.p.toLocaleString("en-GB")}</b> excluding seasonal jobs, of which <b>${a.d}%</b> are judged difficult. The most numerous: ${a.top.slice(0, 4).map(([n, v]) => `${esc2(n.toLowerCase())} (${v.toLocaleString("en-GB")})`).join(", ")}.</p>`; })()}
+      ${z.ai != null ? `<p>AI: <b>${z.ai}%</b> of the area's final-year vocational pupils are in a specialism where AI can do at least 4 tasks out of 10 of the first jobs.</p>` : ""}
+      ${z.ind.length ? `<table><tr><th>Industries in the area (2024)</th><th>Employees</th><th>Chinese competition</th></tr>${z.ind.map(([n, e, r]) => `<tr><td>${esc2(cap(n))}</td><td>${e.toLocaleString("en-GB")}</td><td><span class="pill" style="background:${cnCol(r)}">${cnWord(r)}</span>${r != null ? ` ×${String(r)}` : ""}</td></tr>`).join("")}</table>` : ""}`;
+  }
+  function showZone(code) {
+    Object.values(paths).forEach((p) => p.classList.remove("on")); if (paths[code]) paths[code].classList.add("on");
+    const ly = L.l.map((l, i) => [l, i]).filter(([l]) => l.z === code);
+    document.getElementById("lp-panel").innerHTML = zoneHtml(code) + `<p><b>${ly.length} vocational lycée${ly.length > 1 ? "s" : ""} in the area</b></p><ul>${ly.map(([l, i]) => `<li><button class="link" data-i="${i}">${esc2(l.n)}</button>, ${esc2(l.c)} · AI ${l.ai}% · China ${l.cn}%</li>`).join("")}</ul>`;
+    document.querySelectorAll("#lp-panel button.link").forEach((b) => b.onclick = () => showLycee(+b.dataset.i));
+  }
+  function showLycee(i) {
+    const l = L.l[i]; dots.forEach((d) => d.classList.remove("on")); dots[i].classList.add("on");
+    Object.values(paths).forEach((p) => p.classList.remove("on")); if (paths[l.z]) paths[l.z].classList.add("on");
+    document.getElementById("lp-panel").innerHTML = `<p><b>${esc2(l.n)}</b><br><span class="small">${l.a ? esc2(l.a) : esc2(l.c) + " (" + esc2(l.d) + ")"} · ${l.pub ? "public" : "private"} · UAI ${esc2(l.u)}</span></p>
+      <p><b>${l.ai}%</b> of its final-year pupils are in a specialism where AI can do at least 4 tasks out of 10; <b>${l.cn}%</b> in an industrial specialism highly exposed to Chinese competition.</p>
+      <table><tr><th>Specialism</th><th title="Final-year pupils, start of 2023 school year">Pupils</th><th title="In work 6 months after leaving">Employment at 6 months</th><th title="Tasks of the first jobs that AI can do, out of 10">AI /10</th><th title="Chinese competition on the factories where these graduates work">China</th><th title="Median net salary of the occupation, all ages, not converted to full-time (Dares, 2024); planned hires in 2026 in the area, excluding seasonal jobs (France Travail, BMO)">The occupation</th></tr>
+      ${l.s.map((s) => `<tr><td>${esc2(cap(s[0]))}</td><td>${s[1] || "n/a"}</td><td>${s[2] != null ? s[2] + "%" : "n/a"}</td><td><span class="pill" style="background:${aiCol(s[3])}">${s[3] != null ? String(s[3]) : "n/a"}</span></td><td>${s[4] != null ? `<span class="pill" style="background:${cnCol(s[4])}">${cnWord(s[4])}</span>` : '<span class="small">non-industrial</span>'}</td><td>${(() => { const m = mkSpec(s[0], l.z, l.d); if (!m) return "n/a"; return `${m.sal ? euro(m.sal) : "n/a"}${m.n != null ? `<br><span class="small">${m.n.toLocaleString("en-GB")} hires${m.n && m.dif != null ? `, ${m.dif}% difficult` : ""}</span>` : ""}`; })()}</td></tr>`).join("")}</table>
+      <p class="small">The occupation: median net salary of employees in the occupation, all ages, not converted to full-time (Dares and Insee, 2024); planned hires in 2026 ${mkArea(l.z, l.d) && mkArea(l.z, l.d).zone ? "in the local labour market area (zone d'emploi)" : "in the département"}, excluding seasonal jobs (France Travail, BMO). Target occupations of the specialism according to the ROME records.</p>` + zoneHtml(l.z);
+  }
+  document.getElementById("lp-layer").onchange = (e) => { state.layer = e.target.value; render(); };
+  spSel.onchange = (e) => { state.spec = e.target.value; render(); };
+  document.getElementById("lp-q").addEventListener("change", (e) => {
+    const q = e.target.value.trim().toLowerCase(); if (!q) return;
+    const i = L.l.findIndex((l) => l.n.toLowerCase() === q) >= 0 ? L.l.findIndex((l) => l.n.toLowerCase() === q) : L.l.findIndex((l) => l.c.toLowerCase().startsWith(q));
+    if (i >= 0) { const l = L.l[i]; if (l.n.toLowerCase() === q) showLycee(i); else showZone(l.z); }
+  });
+  svg.addEventListener("click", (e) => { if (e.target === svg) document.getElementById("lp-panel").innerHTML = '<p class="small">Choose a lycée or an area on the map, or search for your town.</p>'; });
+  const m = L.meta;
+  document.getElementById("lp-src").textContent = `${m.n_lycees.toLocaleString("en-GB")} lycées in mainland France, ${m.n_specs.toLocaleString("en-GB")} specialisms. Sources: InserJeunes (${m.inserjeunes}), final-year enrolments (start of ${m.effectifs} school year), Annuaire de l'éducation; AI: share of the tasks of the first jobs that an AI can do (Hosseini and Lichtinger, 2026, via the ROME records); Chinese competition: rise in French imports from China 2018-2024 per employee of the industries concerned, relative to the manufacturing average (Comext, Eurostat; Urssaf), and exposure of the areas following Autor, Dorn and Hanson (2013). Measures of exposure, not forecasts: their effect on employment is not established.`;
+  render();
+})();
+
+// Chaque formation, ses débouchés (debouches.js built by scripts/build_debouches.py; lycees-pro.js; masters.js)
+(function () {
+  const X = window.BOUSSOLE_DEBOUCHES, L = window.LYCEES_PRO, M = window.BOUSSOLE_MASTERS;
+  if (!X || !$("dq")) return;
+  const norm = (t) => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[-'’]/g, " ");
+  const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+  const capM = (t) => t.charAt(0) + t.slice(1).toLowerCase();
+  const nf = (n) => n.toLocaleString("en-GB");
+  const LVL = { f: "Figure for this course", e: "Figure for the institution", n: "National figure for the same qualification", t: "National figure for the type of qualification", fam: "National figure for the family", x: "No figure published" };
+  // National BTS figure already on the page (step 7): DEPP, InserJeunes, sortants 2023 (RERS 2025, 8.19)
+  const BTS_NAT = { e: 59, src: "DEPP, InserJeunes, 2023 leavers (RERS 2025, 8.19)" };
+  const isSrc = (r) => `MESR, InserSup 2026_S1, ${r.c} graduates${r.w ? ", salary: 2021 graduates" : ""}`;
+  const ijSrc = (r) => `DEPP, InserJeunes, ${r.c || "2023 and 2024"} leavers (cumulated)`;
+  function nums(r) {
+    if (r.src === "IS") {
+      const after = r.h === 30 ? "30 months" : r.h + " months";
+      return `<span><b>${r.e}%</b> in salaried employment in France ${after} after graduating</span>` +
+        (r.s != null ? `<span><b>${r.s}%</b> in stable employment (permanent contract (CDI), civil servant), among those who work</span>` : "") +
+        (r.w ? `<span><b>${euro(r.w)}</b> median net salary</span>` : "") +
+        `<span><b>${nf(r.n)}</b> graduates who entered working life${r.pool ? ` (${r.pool} subjects combined)` : ""}</span>` +
+        (r.q != null ? `<span><b>${nf(r.q)}</b> continued their studies</span>` : "");
+    }
+    return (r.e != null ? `<span><b>${r.e}%</b> in salaried employment in France 6 months after leaving</span>` : `<span>Employment at 6 months: not published</span>`) +
+      (r.e12 != null ? `<span><b>${r.e12}%</b> 12 months after</span>` : "") +
+      (r.pe != null ? `<span><b>${r.pe}%</b> of final-year pupils continue their studies</span>` : "") +
+      `<span class="small">Numbers not published by InserJeunes.</span>`;
+  }
+  function scope(r, lvl) {
+    if (lvl === "f") return r.src === "IS" ? `${esc(cap(r.lib))}, ${esc(r.sc)}${/BUT/.test(r.lib) ? " (all its IUTs)" : ""}` : `${esc(cap(r.lib))}, ${esc(r.sc)}`;
+    if (lvl === "e") return `${esc(r.sc)}: ${esc(r.lib)}`;
+    return `Whole of France: ${esc(r.lib)}`;
+  }
+  // ---- Parcoursup
+  const PS = D.offers.map((o) => ({ o, k: norm(o[1] + " " + o[2] + " " + o[3] + " " + o[4] + " " + D.fams[o[0]].s) }));
+  const LO = { f: 0, e: 1, n: 2, t: 3, fam: 4 };
+  function psCard(o) {
+    const v = X.o[o[7]] || ["fam", -1, -1];
+    const r = v[1] >= 0 ? X.r[v[1]] : null, c = v[2] >= 0 ? X.r[v[2]] : null, f = D.fams[o[0]];
+    let lvl = v[0], body = "", src = "";
+    if (r) { body = nums(r); src = (r.src === "IS" ? isSrc(r) : ijSrc(r)) + " · " + scope(r, lvl); if (c) src += ` · national average for the same qualification: ${c.e}%`; }
+    else if (/^BTS/.test(o[4])) { lvl = "t"; body = `<span><b>${BTS_NAT.e}%</b> in work 6 months after leaving, all BTS in France</span>`; src = BTS_NAT.src + " · figure not published for this lycée (too few leavers or institution outside InserJeunes)"; }
+    else if (f.ins) { body = `<span><b>${f.ins.emploi}%</b> in salaried employment in France 30 months ${esc(f.ins.niveau)}</span><span><b>${euro(f.ins.salaire)}</b> median net salary</span>`; src = `MESR, InserSup 2026, national average for the family "${esc(f.s)}" (2021 graduates, ${nf(f.ins.n)} followed). No figure published for this specific course.`; }
+    else { lvl = "x"; body = `<span>No employment-outcome figure is published for this course or for its family.</span>`; src = "Neither InserSup nor InserJeunes covers these courses (preparatory classes, paramedical and social-work schools, institution-specific courses)."; }
+    return `<div class="dcard"><div><a class="t" href="${psupLink(o[7])}" target="_blank" rel="noopener">${esc(o[4])}</a></div>
+      <div class="meta">${esc(o[1])} · ${esc(o[2])} (${esc(o[3])}) · ${o[8] ? "public" : "private"} · ${o[5]} places</div>
+      <div><span class="lvl ${lvl}">${LVL[lvl]}</span></div><div class="nums">${body}</div><div class="src">${src}</div></div>`;
+  }
+  // ---- Affelnet: lycées pro (lycees-pro.js) + InserJeunes detail (debouches.js aff)
+  const AF = [];
+  if (L) L.l.forEach((l, i) => l.s.forEach((sp, j) => AF.push({ l, sp, a: (X.aff[l.u] || [])[j] || 0, k: norm(l.n + " " + l.c + " " + l.d + " " + sp[0]) })));
+  function afCard(x) {
+    const { l, sp, a } = x;
+    const lvl = a ? a[0] : "x";
+    const r = a ? { src: "IJ", e: a[1], e12: a[2], pe: a[3], c: "2023 and 2024" } : null;
+    return `<div class="dcard"><div class="t">${esc(cap(sp[0]))}</div>
+      <div class="meta">${esc(l.n)} · ${esc(l.c)} (${esc(/^\d$/.test(l.d) ? "0" + l.d : l.d)}) · ${l.pub ? "public" : "private"}${sp[1] ? ` · ${sp[1]} final-year pupils (start of 2023 school year)` : ""}</div>
+      <div><span class="lvl ${lvl}">${lvl === "e" ? "Figure for the lycée, all its " + (/^cap/i.test(sp[0]) ? "CAP" : "bac pro courses") : LVL[lvl]}</span></div>
+      <div class="nums">${r ? nums(r) : "<span>Figure not published: too few leavers in this specialism and this lycée.</span>"}${(() => { const m = mkSpec(sp[0], l.z, l.d); if (!m) return ""; return (m.sal ? `<span><b>${euro(m.sal)}</b> median net salary of the occupation, all ages, not converted to full-time</span>` : "") + (m.n != null ? `<span><b>${m.n.toLocaleString("en-GB")}</b> planned hires in 2026 ${m.zone ? "in the local labour market area (zone d'emploi)" : "in the département"}${m.n && m.dif != null ? `, ${m.dif}% difficult` : ""}</span>` : ""); })()}</div>
+      <div class="src">DEPP, InserJeunes, 2023 and 2024 leavers (cumulated), school-based route${MK.sp[sp[0]] ? " · occupation: Dares and Insee, 2024; France Travail, BMO 2026" : ""}</div></div>`;
+  }
+  const SECONDE = `<div class="dcard"><div class="t">General and technological seconde</div>
+    <div><span class="lvl x">No direct outcomes</span></div>
+    <div class="nums"><span>You do not leave the general lycée with an occupation: outcomes depend on the bac, then on the course followed. Look at <a href="#e2">step 3 (the bac)</a> then at the Parcoursup outcomes.</span></div></div>`;
+  // ---- Mon Master
+  const MS = M ? M.p.map((r) => ({ r, k: norm(r.t + " " + r.u + " " + r.a + " " + r.d) })) : [];
+  function msCard(r) {
+    const n = M.nat[r.t];
+    const rec = { src: "IS", e: r.e, h: 30, s: r.s, w: r.w, n: r.n, c: r.c, q: r.q };
+    return `<div class="dcard"><div class="t">Master's ${esc(capM(r.t))}</div><div class="meta">${esc(r.u)} · ${esc(r.a)} academy (académie)</div>
+      <div><span class="lvl f">${LVL.f}</span></div><div class="nums">${nums(rec)}</div>
+      <div class="src">${isSrc(rec)}${n ? ` · national average for the same master's: ${n.e}%` : ""}</div></div>`;
+  }
+  let mode = "psup";
+  function render() {
+    const words = norm($("dq").value).split(/\s+/).filter((w) => w.length > 1);
+    const MAX = 30, lvlOf = (x) => x.a ? (x.a[0] === "f" ? 0 : 1) : 2;
+    let hits = [], cards = "";
+    if (words.length && mode === "affelnet") {
+      hits = AF.filter((x) => words.every((w) => x.k.includes(w)));
+      hits.sort((a, b) => lvlOf(a) - lvlOf(b) || (b.sp[1] || 0) - (a.sp[1] || 0));
+      cards = hits.slice(0, MAX).map(afCard).join("");
+    } else if (words.length && mode === "psup") {
+      hits = PS.filter((x) => words.every((w) => x.k.includes(w))).map((x) => x.o);
+      hits.sort((a, b) => LO[(X.o[a[7]] || ["fam"])[0]] - LO[(X.o[b[7]] || ["fam"])[0]] || b[5] - a[5]);
+      cards = hits.slice(0, MAX).map(psCard).join("");
+    } else if (words.length) {
+      hits = MS.filter((x) => words.every((w) => x.k.includes(w))).map((x) => x.r);
+      hits.sort((a, b) => b.e - a.e);
+      cards = hits.slice(0, MAX).map(msCard).join("");
+    }
+    const lab = mode === "affelnet" ? ["specialism found", "specialisms found"] : mode === "psup" ? ["course found", "courses found"] : ["master's found", "master's found"];
+    const more = hits.length > MAX ? (mode === "master" ? `, the first ${MAX} by employment rate` : `, the first ${MAX}, starting with the most precise figures`) : "";
+    const cnt = words.length ? `<p class="small">${nf(hits.length)} ${lab[hits.length > 1 ? 1 : 0]}${more}.</p>` : `<p class="small">Type at least one word: an institution, a town or a course.</p>`;
+    $("dres").innerHTML = (mode === "affelnet" ? SECONDE : "") + cnt + cards;
+  }
+  const R = X.meta.rates;
+  const pct = (g) => R[g] ? Math.round(100 * R[g].f / R[g].total) : 0;
+  const NOTES = {
+    psup: `${nf(D.offers.length)} courses on Parcoursup 2025. Licences and BUT: InserSup 2026_S1, by university and subject (salaried employment in France 30 months after graduating, 2023 graduates; BUT: 18 months, 2024 graduates, first graduates). BTS: InserJeunes, cumulated 2023 and 2024 leavers, by lycée and specialism (6 and 12 months). Engineering and business schools: InserSup, the whole school. Figure for the course itself: ${pct("Licence")}% of licences, ${pct("BUT")}% of BUT, ${pct("BTS")}% of BTS; the others have the institution's figure or the national figure, and the card says so. Preparatory classes, PASS, paramedical and social-work schools: no source publishes a figure by institution.`,
+    affelnet: `${L ? nf(L.meta.n_lycees) : ""} vocational lycées in mainland France, bac pro and CAP in the school-based route. Salaried employment in France 6 and 12 months after leaving, among pupils who stop their studies; continuing studies among final-year pupils. DEPP, InserJeunes, cumulated 2023-2024 (July 2026 update). Figure for the specialism in the lycée for ${nf(X.meta.affelnet.f || 0)} specialisms out of ${nf((X.meta.affelnet.f || 0) + (X.meta.affelnet.e || 0) + (X.meta.affelnet.none || 0))}; otherwise the figure for the whole lycée. Apprenticeships (CFA) are not on Affelnet.`,
+    master: M ? `${nf(M.meta.n_programmes)} university master's programmes. Salaried employment in France 30 months after graduating, 2023 graduates (2022 and 2023 combined for small programmes); median net salary of 2021 graduates. MESR, InserSup 2026_S1. School-run master's are not in InserSup by programme.` : "",
+  };
+  function setMode(k) {
+    if (!k) return; mode = k;
+    $("dsel").querySelectorAll(".chip").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.k === k)));
+    $("dnote").textContent = NOTES[k]; render();
+  }
+  window.setDebouches = setMode;
+  $("dsel").querySelectorAll(".chip").forEach((b) => b.onclick = () => setMode(b.dataset.k));
+  $("dq").addEventListener("input", render);
+  document.querySelectorAll("a[data-go]").forEach((a) => a.addEventListener("click", () => setMode(a.dataset.go)));
+  setMode("psup");
+  // Step 4 offer lists: one line of outcome per Parcoursup offer
+  window.debLine = function (o) {
+    const v = X.o[o[7]]; if (!v || v[1] < 0) return "";
+    const r = X.r[v[1]];
+    if (r.e == null) return "";
+    const when = r.src === "IS" ? (r.h === 30 ? "30 months" : r.h + " months") + " after graduating" : "6 months after leaving";
+    return ` · <b>${r.e}%</b> in work ${when} (${v[0] === "f" ? "this course" : v[0] === "e" ? "whole institution" : "national average"})`;
+  };
+})();
+
+// Où en es-tu ? (profil) : montre le parcours utile, du collège au premier emploi.
+(function () {
+  const PROFILS = {
+    college: { show: ["e0", "e1", "carte", "debouches", "e2", "e3", "e4", "e45", "e5"], msg: "In Years 8 and 9 (5e and 4e) there is nothing to choose: explore (step 1). In Year 10 (3e) you choose your route (step 2): look at the outcomes of each lycée." },
+    lycee: { show: ["e2", "e3", "debouches", "e4", "e45", "e5"], msg: "From the bac onwards: choose your bac, then a course, and see where it leads up to your first job." },
+    sup: { show: ["debouches", "e45", "e5"], msg: "Continue to a master's or start work: compare your licence and each master's, then look for a job or a work-study placement." },
+    tout: { show: ["e0", "e1", "carte", "e2", "e3", "debouches", "e4", "e45", "e5"], msg: "The whole journey." }
+  };
+  const ALL = ["e0", "e1", "carte", "e2", "e3", "debouches", "e4", "e45", "e5"];
+  const FIRST = { college: "e0" };
+  function setProfil(k, scroll) {
+    const P = PROFILS[k]; if (!P) return;
+    ALL.forEach((id) => { const el = $(id); if (el) el.hidden = !P.show.includes(id); });
+    document.querySelectorAll("#profil .chip").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.p === k)));
+    $("profil-msg").textContent = P.msg;
+    try { history.replaceState(null, "", "?profil=" + k + location.hash); } catch (e) {}
+    if (scroll) $(FIRST[k] || P.show[0]).scrollIntoView({ behavior: "smooth", block: "start" });
+    if (window.setDebouches) window.setDebouches(k === "sup" ? "master" : k === "lycee" ? "psup" : k.startsWith("college") ? "affelnet" : null);
+  }
+  document.querySelectorAll("#profil .chip").forEach((b) => b.addEventListener("click", () => setProfil(b.dataset.p, true)));
+  let q = new URLSearchParams(location.search).get("profil");
+  if (q === "college5") q = "college";
+  if (q && PROFILS[q]) setProfil(q, false);
+})();
+
+// Après la licence : comparaison nationale licence / master (InserSup 2026_S1)
+(function () {
+  const M = window.BOUSSOLE_MASTERS;
+  if (!M || !M.totals || !$("mtiles")) return;
+  const T = M.totals, fr = (n) => n.toLocaleString("en-GB");
+  const tile = (v, lab) => `<div class="tile"><div class="num">${v}%</div><div class="lab">${lab}</div></div>`;
+  $("mtiles").innerHTML = tile(T.lg.e, "after a general licence") + tile(T.lp.e, "after a vocational licence (licence professionnelle)") +
+    tile(T.m.e, "after a master's") + tile(T.ma.e, "after a work-study master's (alternance)");
+  $("mtiles-src").textContent = `Share of 2023 graduates in salaried employment in France 30 months after graduating, among those who stopped their studies. After a general licence, ${fr(T.lg.n)} graduates stopped and ${fr(T.lg.q)} continued. Median net salary (2021 graduates): €${fr(T.lg.w)} after a general licence, €${fr(T.lp.w)} after a vocational licence, €${fr(T.m.w)} after a master's, €${fr(T.ma.w)} after a work-study master's. MESR, InserSup 2026.`;
+  const cap = (s) => s.charAt(0) + s.slice(1).toLowerCase();
+  M.lic.forEach((r, i) => { const o = document.createElement("option"); o.value = i; o.textContent = cap(r.t); $("lsel").appendChild(o); });
+  $("lsel").addEventListener("change", () => {
+    const r = M.lic[$("lsel").value];
+    if (!r) { $("lres").innerHTML = ""; return; }
+    const w = (v) => v ? "€" + fr(v) : "not published";
+    $("lres").innerHTML = `<div class="tiles">
+      <div class="tile"><div class="num">${r.le}%</div><div class="lab">in work 30 months later, if you stop after the licence (median salary: ${w(r.lw)})</div></div>
+      <div class="tile"><div class="num">${r.me}%</div><div class="lab">after a master's of the same name (median salary: ${w(r.mw)})</div></div>
+      <div class="tile"><div class="num">${fr(r.ln)} · ${r.lq === null ? "n/a" : fr(r.lq)}</div><div class="lab">graduates of this licence who stop · who continue</div></div>
+    </div><p class="small">Those who stop after the licence are few and not necessarily like those who continue: the gap does not only measure what the master's adds. 2023 graduates (or 2022 and 2023 combined), salaries of 2021 graduates; whole of France.</p>`;
+  });
+})();
+</script>
+<script src="insights.js?v=202611301642"></script>
+<script src="insights-en.js?v=202611301642"></script>
+<script src="origin-en.js?v=202611301642"></script>
+<script src="tutor-config.js?v=202611301642"></script>
+<script src="tutor-en.js?v=202611301642"></script>
+</body>
+</html>
